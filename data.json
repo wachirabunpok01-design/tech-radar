@@ -1,58 +1,58 @@
 {
- "updated": "2026-11-28T17:30+00:00",
+ "updated": "2026-11-28T23:39+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00",
+   "time": "2026-11-28T23:39+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "PocketBase has moved off GitHub",
+    "https://github.com/pocketbase/pocketbase/issues/7872",
+    "57 คะแนน"
+   ],
+   [
+    "Show HN: I made a tiny live replica of SFO",
+    "https://tinysfo.com/",
+    "204 คะแนน"
+   ],
+   [
     "Audible removes download option for purchased audiobooks",
     "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "472 คะแนน"
+    "985 คะแนน"
    ],
    [
-    "Claude Code sabotage: preliminary benchmarking",
-    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "516 คะแนน"
-   ],
-   [
-    "Physics Breakthrough Simulator",
-    "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-    "83 คะแนน"
-   ],
-   [
-    "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "142 คะแนน"
-   ],
-   [
-    "Farewell",
-    "https://github.com/p-e-w/heretic/issues/601",
-    "791 คะแนน"
-   ],
-   [
-    "Silently degrading the model's capabilities IS sabotage",
-    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "104 คะแนน"
-   ],
-   [
-    "Show HN: Luciole Mono – terminal font designed for legibility",
-    "https://scriptor-pro.github.io/luciole-mono/",
-    "105 คะแนน"
-   ],
-   [
-    "Computer Disease",
+    "Computer Disease (2020)",
     "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-    "5 คะแนน"
+    "178 คะแนน"
    ],
    [
-    "Essential Reading in the Age of Math 2.0",
-    "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
-    "12 คะแนน"
+    "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "883 คะแนน"
    ],
    [
-    "10x faster than Spark on a laptop",
-    "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-    "10 คะแนน"
+    "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "139 คะแนน"
    ],
    [
-    "Diablo II",
-    "https://www.filfre.net/2026/11/diablo-ii/",
-    "143 คะแนน"
+    "Silently degrading the model's capabilities is sabotage",
+    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "557 คะแนน"
    ],
    [
-    "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "https://unkernel.dev",
-    "502 คะแนน"
+    "Gmail \"Send as\" ends January 2027",
+    "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "205 คะแนน"
+   ],
+   [
+    "What Changes When You Upgrade from PostgreSQL 18 to 19",
+    "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+    "35 คะแนน"
+   ],
+   [
+    "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+    "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+    "60 คะแนน"
+   ],
+   [
+    "Tilapia are multi-jawed monsters",
+    "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+    "20 คะแนน"
+   ],
+   [
+    "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "https://trost.co/venndetta/",
+    "20 คะแนน"
    ]
   ],
   "gh": {
@@ -431,12 +431,12 @@
     [
      "Marvisak/VIctory",
      "https://github.com/Marvisak/VIctory",
-     "★14,081 Rust"
+     "★14,162 Rust"
     ],
     [
      "trustno1-coder/VIctory-NVIDIA",
      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★6,104 Rust"
+     "★6,853 Rust"
     ],
     [
      "fxceless/victory-fork",
@@ -446,37 +446,37 @@
     [
      "ProjectLeonida/mandy",
      "https://github.com/ProjectLeonida/mandy",
-     "★3,190 Python"
+     "★3,256 Python"
     ],
     [
      "nexu-io/opengame",
      "https://github.com/nexu-io/opengame",
-     "★2,838 TypeScript"
+     "★2,953 TypeScript"
     ],
     [
      "alesha-pro/llm.asm",
      "https://github.com/alesha-pro/llm.asm",
-     "★2,692 Assembly"
+     "★2,931 Assembly"
     ],
     [
      "Reukix/Reloc",
      "https://github.com/Reukix/Reloc",
-     "★2,472 Swift"
+     "★2,603 Swift"
     ],
     [
      "os6/nospeaker",
      "https://github.com/os6/nospeaker",
-     "★2,013 Swift"
+     "★2,018 Swift"
     ],
     [
      "crhywun/g1-acq",
      "https://github.com/crhywun/g1-acq",
-     "★1,850 JavaScript"
+     "★1,861 JavaScript"
     ],
     [
-     "Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "★1,774 Rust"
+     "Leaf82770/windows-mica-backdrop-customizer",
+     "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+     "★1,800 C#"
     ]
    ],
    "by_lang": {
@@ -484,66 +484,66 @@
      [
       "ProjectLeonida/mandy",
       "https://github.com/ProjectLeonida/mandy",
-      "★3,190"
+      "★3,256"
      ],
      [
       "quartzdev666/windows-pdf-editor",
       "https://github.com/quartzdev666/windows-pdf-editor",
-      "★1,553"
+      "★1,772"
      ],
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★1,190"
+      "★1,329"
      ],
      [
       "stellarr-studio/kelvaroq",
       "https://github.com/stellarr-studio/kelvaroq",
-      "★548"
+      "★581"
      ],
      [
       "eelbaz/Recursive-Self-Improving-Loopers",
       "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-      "★521"
+      "★539"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opengame",
       "https://github.com/nexu-io/opengame",
-      "★2,838"
+      "★2,953"
      ],
      [
       "Basil0879/steam-game-idler",
       "https://github.com/Basil0879/steam-game-idler",
-      "★1,224"
+      "★1,223"
      ],
      [
       "linjiejim/ohmwork",
       "https://github.com/linjiejim/ohmwork",
-      "★610"
+      "★617"
      ],
      [
       "mattpocock/cookout",
       "https://github.com/mattpocock/cookout",
-      "★360"
+      "★362"
      ],
      [
       "SilverFeit/StikSound",
       "https://github.com/SilverFeit/StikSound",
-      "★283"
+      "★287"
      ]
     ],
     "Rust": [
      [
       "Marvisak/VIctory",
       "https://github.com/Marvisak/VIctory",
-      "★14,081"
+      "★14,162"
      ],
      [
       "trustno1-coder/VIctory-NVIDIA",
       "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★6,104"
+      "★6,853"
      ],
      [
       "fxceless/victory-fork",
@@ -553,51 +553,51 @@
      [
       "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "★1,774"
+      "★1,794"
      ],
      [
       "ZigZagBoi1/ScarlettPort",
       "https://github.com/ZigZagBoi1/ScarlettPort",
-      "★1,519"
+      "★1,575"
      ]
     ],
     "Go": [
      [
       "sergeijang/windows-11-activator",
       "https://github.com/sergeijang/windows-11-activator",
-      "★378"
+      "★377"
      ],
      [
       "lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
       "https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
-      "★359"
-     ],
-     [
-      "ryu61903/rpcs3-pro-patcher-installer",
-      "https://github.com/ryu61903/rpcs3-pro-patcher-installer",
-      "★344"
-     ],
-     [
-      "Ruiz481/totk-optimizer-nx-pro-patcher-installer",
-      "https://github.com/Ruiz481/totk-optimizer-nx-pro-patcher-installer",
-      "★343"
+      "★358"
      ],
      [
       "agentnativeinc/v2",
       "https://github.com/agentnativeinc/v2",
-      "★288"
+      "★344"
+     ],
+     [
+      "ryu61903/rpcs3-pro-patcher-installer",
+      "https://github.com/ryu61903/rpcs3-pro-patcher-installer",
+      "★343"
+     ],
+     [
+      "Ruiz481/totk-optimizer-nx-pro-patcher-installer",
+      "https://github.com/Ruiz481/totk-optimizer-nx-pro-patcher-installer",
+      "★342"
      ]
     ],
     "Swift": [
      [
       "Reukix/Reloc",
       "https://github.com/Reukix/Reloc",
-      "★2,472"
+      "★2,603"
      ],
      [
       "os6/nospeaker",
       "https://github.com/os6/nospeaker",
-      "★2,013"
+      "★2,018"
      ],
      [
       "swipt-automation/Swipterm",
@@ -607,7 +607,7 @@
      [
       "diegobruegger-prog/cablepeek",
       "https://github.com/diegobruegger-prog/cablepeek",
-      "★93"
+      "★97"
      ],
      [
       "jakobhviid/verso",
@@ -621,52 +621,52 @@
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥6557"
+    "♥6603"
    ],
    [
     "unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1652"
+    "♥1687"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥687"
+    "♥733"
    ],
    [
     "SulphurAI/Sulphur-3",
     "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1421"
+    "♥1449"
    ],
    [
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "♥1064"
+    "♥1103"
    ],
    [
     "inworld/voice-isolator",
     "https://huggingface.co/inworld/voice-isolator",
-    "♥1024"
+    "♥1053"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13799"
+    "♥13849"
    ],
    [
     "llamaindex/OCRia-nano-1",
     "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "♥381"
+    "♥406"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥327"
+    "♥364"
    ],
    [
     "nvidia/Nemotron-Labs-Image-30B-A3B",
     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥355"
+    "♥388"
    ]
   ],
   "npm": [
@@ -979,15 +979,15 @@
   "items": [
    {
     "kind": "hn",
+    "text": "HN ใหม่ในท็อป: PocketBase has moved off GitHub"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Show HN: I made a tiny live replica of SFO"
+   },
+   {
+    "kind": "hn",
     "text": "HN ใหม่ในท็อป: Audible removes download option for purchased audiobooks"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Claude Code sabotage: preliminary benchmarking"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Physics Breakthrough Simulator"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1025,11 +1025,11 @@
     "Thinking Machines: Inkling 2 Mini"
    ],
    "hn_top": [
+    "PocketBase has moved off GitHub",
+    "Show HN: I made a tiny live replica of SFO",
     "Audible removes download option for purchased audiobooks",
-    "Claude Code sabotage: preliminary benchmarking",
-    "Physics Breakthrough Simulator",
-    "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "Farewell"
+    "Computer Disease (2020)",
+    "Does Task Framing Change How Claude Code Works? A Preliminary Study"
    ]
   },
   "year": 2026,

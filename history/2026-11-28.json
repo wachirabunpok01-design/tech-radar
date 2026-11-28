@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:30+00:00",
+ "updated": "2026-11-28T23:39+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -32,11 +32,11 @@
    "Thinking Machines: Inkling 2 Mini"
   ],
   "hn_top": [
+   "PocketBase has moved off GitHub",
+   "Show HN: I made a tiny live replica of SFO",
    "Audible removes download option for purchased audiobooks",
-   "Claude Code sabotage: preliminary benchmarking",
-   "Physics Breakthrough Simulator",
-   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "Farewell"
+   "Computer Disease (2020)",
+   "Does Task Framing Change How Claude Code Works? A Preliminary Study"
   ]
  },
  "trends": {
@@ -189,56 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00",
+   "time": "2026-11-28T23:39+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-28T17:30+00:00"
+   "time": "2026-11-28T23:39+00:00"
   }
  }
 }
