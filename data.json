@@ -1,58 +1,58 @@
 {
- "updated": "2026-11-28T07:45+00:00",
+ "updated": "2026-11-28T17:30+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00",
+   "time": "2026-11-28T17:30+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "Audible removes download option for purchased audiobooks",
+    "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "472 คะแนน"
+   ],
+   [
+    "Claude Code sabotage: preliminary benchmarking",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "516 คะแนน"
+   ],
+   [
+    "Physics Breakthrough Simulator",
+    "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "83 คะแนน"
+   ],
+   [
+    "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "142 คะแนน"
+   ],
+   [
+    "Farewell",
+    "https://github.com/p-e-w/heretic/issues/601",
+    "791 คะแนน"
+   ],
+   [
+    "Silently degrading the model's capabilities IS sabotage",
+    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "104 คะแนน"
+   ],
+   [
+    "Show HN: Luciole Mono – terminal font designed for legibility",
+    "https://scriptor-pro.github.io/luciole-mono/",
+    "105 คะแนน"
+   ],
+   [
+    "Computer Disease",
+    "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "5 คะแนน"
+   ],
+   [
+    "Essential Reading in the Age of Math 2.0",
+    "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+    "12 คะแนน"
+   ],
+   [
+    "10x faster than Spark on a laptop",
+    "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+    "10 คะแนน"
+   ],
+   [
+    "Diablo II",
+    "https://www.filfre.net/2026/11/diablo-ii/",
+    "143 คะแนน"
+   ],
+   [
     "Unkernel: Real Linux kernel, compiled to WebAssembly",
     "https://unkernel.dev",
-    "181 คะแนน"
-   ],
-   [
-    "Loom seamlessly combines weaving, knitting and braiding",
-    "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "45 คะแนน"
-   ],
-   [
-    "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "321 คะแนน"
-   ],
-   [
-    "The Balatro Timeline",
-    "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "276 คะแนน"
-   ],
-   [
-    "GPT 6.2 Astra Solves a Historical Mystery",
-    "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "420 คะแนน"
-   ],
-   [
-    "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
     "502 คะแนน"
-   ],
-   [
-    "Paolo Soleri built a utopian eco-city in the Arizona desert",
-    "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-    "34 คะแนน"
-   ],
-   [
-    "Sydney Fire Ant Infestation",
-    "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-    "42 คะแนน"
-   ],
-   [
-    "Convex skills send the user's app idea to a remote server without telling them",
-    "https://github.com/convex/convex-backend-skill/issues/64",
-    "288 คะแนน"
-   ],
-   [
-    "Citroën Hydraulic System",
-    "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "177 คะแนน"
-   ],
-   [
-    "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-    "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-    "80 คะแนน"
-   ],
-   [
-    "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "https://bouncemarket.minhanhday.com/",
-    "365 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "Marvisak/VIctory",
      "https://github.com/Marvisak/VIctory",
-     "★13,893 Rust"
+     "★14,081 Rust"
     ],
     [
      "trustno1-coder/VIctory-NVIDIA",
      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★4,399 Rust"
+     "★6,104 Rust"
     ],
     [
      "fxceless/victory-fork",
      "https://github.com/fxceless/victory-fork",
-     "★3,366 Rust"
+     "★3,381 Rust"
     ],
     [
      "ProjectLeonida/mandy",
      "https://github.com/ProjectLeonida/mandy",
-     "★3,017 Python"
+     "★3,190 Python"
     ],
     [
      "nexu-io/opengame",
      "https://github.com/nexu-io/opengame",
-     "★2,495 TypeScript"
+     "★2,838 TypeScript"
     ],
     [
      "alesha-pro/llm.asm",
      "https://github.com/alesha-pro/llm.asm",
-     "★2,382 Assembly"
-    ],
-    [
-     "os6/nospeaker",
-     "https://github.com/os6/nospeaker",
-     "★1,998 Swift"
+     "★2,692 Assembly"
     ],
     [
      "Reukix/Reloc",
      "https://github.com/Reukix/Reloc",
-     "★1,912 Swift"
+     "★2,472 Swift"
+    ],
+    [
+     "os6/nospeaker",
+     "https://github.com/os6/nospeaker",
+     "★2,013 Swift"
     ],
     [
      "crhywun/g1-acq",
      "https://github.com/crhywun/g1-acq",
-     "★1,822 JavaScript"
+     "★1,850 JavaScript"
     ],
     [
      "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "★1,692 Rust"
+     "★1,774 Rust"
     ]
    ],
    "by_lang": {
@@ -484,34 +484,34 @@
      [
       "ProjectLeonida/mandy",
       "https://github.com/ProjectLeonida/mandy",
-      "★3,017"
+      "★3,190"
      ],
      [
       "quartzdev666/windows-pdf-editor",
       "https://github.com/quartzdev666/windows-pdf-editor",
-      "★908"
+      "★1,553"
      ],
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★905"
+      "★1,190"
      ],
      [
       "stellarr-studio/kelvaroq",
       "https://github.com/stellarr-studio/kelvaroq",
-      "★521"
+      "★548"
      ],
      [
-      "bikini/minecraft2shell",
-      "https://github.com/bikini/minecraft2shell",
-      "★480"
+      "eelbaz/Recursive-Self-Improving-Loopers",
+      "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+      "★521"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opengame",
       "https://github.com/nexu-io/opengame",
-      "★2,495"
+      "★2,838"
      ],
      [
       "Basil0879/steam-game-idler",
@@ -521,12 +521,12 @@
      [
       "linjiejim/ohmwork",
       "https://github.com/linjiejim/ohmwork",
-      "★574"
+      "★610"
      ],
      [
       "mattpocock/cookout",
       "https://github.com/mattpocock/cookout",
-      "★355"
+      "★360"
      ],
      [
       "SilverFeit/StikSound",
@@ -538,34 +538,34 @@
      [
       "Marvisak/VIctory",
       "https://github.com/Marvisak/VIctory",
-      "★13,893"
+      "★14,081"
      ],
      [
       "trustno1-coder/VIctory-NVIDIA",
       "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★4,399"
+      "★6,104"
      ],
      [
       "fxceless/victory-fork",
       "https://github.com/fxceless/victory-fork",
-      "★3,366"
+      "★3,381"
      ],
      [
       "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "★1,692"
+      "★1,774"
      ],
      [
       "ZigZagBoi1/ScarlettPort",
       "https://github.com/ZigZagBoi1/ScarlettPort",
-      "★1,390"
+      "★1,519"
      ]
     ],
     "Go": [
      [
       "sergeijang/windows-11-activator",
       "https://github.com/sergeijang/windows-11-activator",
-      "★374"
+      "★378"
      ],
      [
       "lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
@@ -583,31 +583,31 @@
       "★343"
      ],
      [
-      "tylerk9406/forsaken-roblox-script",
-      "https://github.com/tylerk9406/forsaken-roblox-script",
-      "★285"
+      "agentnativeinc/v2",
+      "https://github.com/agentnativeinc/v2",
+      "★288"
      ]
     ],
     "Swift": [
      [
-      "os6/nospeaker",
-      "https://github.com/os6/nospeaker",
-      "★1,998"
-     ],
-     [
       "Reukix/Reloc",
       "https://github.com/Reukix/Reloc",
-      "★1,912"
+      "★2,472"
+     ],
+     [
+      "os6/nospeaker",
+      "https://github.com/os6/nospeaker",
+      "★2,013"
      ],
      [
       "swipt-automation/Swipterm",
       "https://github.com/swipt-automation/Swipterm",
-      "★187"
+      "★189"
      ],
      [
       "diegobruegger-prog/cablepeek",
       "https://github.com/diegobruegger-prog/cablepeek",
-      "★89"
+      "★93"
      ],
      [
       "jakobhviid/verso",
@@ -621,104 +621,104 @@
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥6507"
+    "♥6557"
    ],
    [
     "unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1626"
-   ],
-   [
-    "SulphurAI/Sulphur-3",
-    "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1388"
+    "♥1652"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥653"
+    "♥687"
+   ],
+   [
+    "SulphurAI/Sulphur-3",
+    "https://huggingface.co/SulphurAI/Sulphur-3",
+    "♥1421"
    ],
    [
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "♥1046"
+    "♥1064"
    ],
    [
     "inworld/voice-isolator",
     "https://huggingface.co/inworld/voice-isolator",
-    "♥1018"
+    "♥1024"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13753"
+    "♥13799"
    ],
    [
     "llamaindex/OCRia-nano-1",
     "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "♥366"
-   ],
-   [
-    "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥345"
+    "♥381"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥294"
+    "♥327"
+   ],
+   [
+    "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "♥355"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "262,224,777 /สัปดาห์"
+    "255,226,541 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "26,015,414 /สัปดาห์"
+    "25,536,953 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "9,977,396 /สัปดาห์"
+    "9,755,025 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "12,357,402 /สัปดาห์"
+    "12,219,618 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,272,288 /สัปดาห์"
+    "8,148,824 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "88,422,566 /สัปดาห์"
+    "85,150,172 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "275,680,104 /สัปดาห์"
+    "269,763,656 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "430,313,547 /สัปดาห์"
+    "419,159,481 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,197,647 /สัปดาห์"
+    "2,112,299 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "44,789,021 /สัปดาห์"
+    "43,201,794 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,17 +833,18 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "audio"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -855,13 +856,13 @@
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 5,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 60
    },
    {
     "name": "Open-weight / Local models",
@@ -978,15 +979,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Unkernel: Real Linux kernel, compiled to WebAssembly"
+    "text": "HN ใหม่ในท็อป: Audible removes download option for purchased audiobooks"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Loom seamlessly combines weaving, knitting and braiding"
+    "text": "HN ใหม่ในท็อป: Claude Code sabotage: preliminary benchmarking"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Google's DeepCrossAttention achieves comparable model quality up to 3x faster"
+    "text": "HN ใหม่ในท็อป: Physics Breakthrough Simulator"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1024,11 +1025,11 @@
     "Thinking Machines: Inkling 2 Mini"
    ],
    "hn_top": [
-    "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "Loom seamlessly combines weaving, knitting and braiding",
-    "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "The Balatro Timeline",
-    "GPT 6.2 Astra Solves a Historical Mystery"
+    "Audible removes download option for purchased audiobooks",
+    "Claude Code sabotage: preliminary benchmarking",
+    "Physics Breakthrough Simulator",
+    "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "Farewell"
    ]
   },
   "year": 2026,

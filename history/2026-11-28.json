@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:45+00:00",
+ "updated": "2026-11-28T17:30+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -32,11 +32,11 @@
    "Thinking Machines: Inkling 2 Mini"
   ],
   "hn_top": [
-   "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "Loom seamlessly combines weaving, knitting and braiding",
-   "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "The Balatro Timeline",
-   "GPT 6.2 Astra Solves a Historical Mystery"
+   "Audible removes download option for purchased audiobooks",
+   "Claude Code sabotage: preliminary benchmarking",
+   "Physics Breakthrough Simulator",
+   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "Farewell"
   ]
  },
  "trends": {
@@ -45,17 +45,18 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "audio"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -67,13 +68,13 @@
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 5,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 60
    },
    {
     "name": "Open-weight / Local models",
@@ -188,56 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00",
+   "time": "2026-11-28T17:30+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-28T07:45+00:00"
+   "time": "2026-11-28T17:30+00:00"
   }
  }
 }
