@@ -1,58 +1,58 @@
 {
- "updated": "2026-11-28T23:39+00:00",
+ "updated": "2026-11-29T07:23+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00",
+   "time": "2026-11-29T07:23+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-28T23:39+00:00"
+   "time": "2026-11-29T07:23+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-11-28",
+   "date": "ดึงเมื่อ 2026-11-29",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "Attention Kmart shoppers – music played over the store PA",
+    "https://www.attentionshoppers.net/",
+    "213 คะแนน"
+   ],
+   [
+    "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "25 คะแนน"
+   ],
+   [
+    "Optimizing Rustc's next trait solver",
+    "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "89 คะแนน"
+   ],
+   [
+    "People who refuse to let their gadgets die",
+    "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+    "21 คะแนน"
+   ],
+   [
     "PocketBase has moved off GitHub",
     "https://github.com/pocketbase/pocketbase/issues/7872",
-    "57 คะแนน"
+    "289 คะแนน"
    ],
    [
     "Show HN: I made a tiny live replica of SFO",
     "https://tinysfo.com/",
-    "204 คะแนน"
+    "436 คะแนน"
    ],
    [
-    "Audible removes download option for purchased audiobooks",
-    "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "985 คะแนน"
+    "The importance of understanding what the fuck is going on",
+    "https://blog.jsbarretto.com/post/understanding",
+    "310 คะแนน"
    ],
    [
-    "Computer Disease (2020)",
-    "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-    "178 คะแนน"
+    "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "64 คะแนน"
    ],
    [
-    "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "883 คะแนน"
+    "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "https://github.com/petabyt/clanker-rkqemu",
+    "21 คะแนน"
    ],
    [
-    "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-    "139 คะแนน"
-   ],
-   [
-    "Silently degrading the model's capabilities is sabotage",
-    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "557 คะแนน"
+    "The Rise of Low Precision Floating Point",
+    "https://arxiv.org/abs/2611.00301",
+    "24 คะแนน"
    ],
    [
     "Gmail \"Send as\" ends January 2027",
     "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "205 คะแนน"
+    "383 คะแนน"
    ],
    [
-    "What Changes When You Upgrade from PostgreSQL 18 to 19",
-    "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-    "35 คะแนน"
-   ],
-   [
-    "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-    "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-    "60 คะแนน"
-   ],
-   [
-    "Tilapia are multi-jawed monsters",
-    "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-    "20 คะแนน"
-   ],
-   [
-    "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-    "https://trost.co/venndetta/",
-    "20 คะแนน"
+    "Guitar Hero, but for Hand Bells",
+    "https://dingdonghero.com",
+    "18 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "Marvisak/VIctory",
      "https://github.com/Marvisak/VIctory",
-     "★14,162 Rust"
+     "★14,214 Rust"
     ],
     [
      "trustno1-coder/VIctory-NVIDIA",
      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★6,853 Rust"
+     "★7,481 Rust"
     ],
     [
      "fxceless/victory-fork",
      "https://github.com/fxceless/victory-fork",
-     "★3,381 Rust"
+     "★3,390 Rust"
     ],
     [
      "ProjectLeonida/mandy",
      "https://github.com/ProjectLeonida/mandy",
-     "★3,256 Python"
-    ],
-    [
-     "nexu-io/opengame",
-     "https://github.com/nexu-io/opengame",
-     "★2,953 TypeScript"
+     "★3,356 Python"
     ],
     [
      "alesha-pro/llm.asm",
      "https://github.com/alesha-pro/llm.asm",
-     "★2,931 Assembly"
+     "★3,205 Assembly"
+    ],
+    [
+     "nexu-io/opengame",
+     "https://github.com/nexu-io/opengame",
+     "★3,108 TypeScript"
     ],
     [
      "Reukix/Reloc",
      "https://github.com/Reukix/Reloc",
-     "★2,603 Swift"
+     "★2,850 Swift"
     ],
     [
-     "os6/nospeaker",
-     "https://github.com/os6/nospeaker",
-     "★2,018 Swift"
-    ],
-    [
-     "crhywun/g1-acq",
-     "https://github.com/crhywun/g1-acq",
-     "★1,861 JavaScript"
+     "DeadInternetStudios/100x-engineer-skill",
+     "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "★1,921 JavaScript"
     ],
     [
      "Leaf82770/windows-mica-backdrop-customizer",
      "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
      "★1,800 C#"
+    ],
+    [
+     "quartzdev666/windows-pdf-editor",
+     "https://github.com/quartzdev666/windows-pdf-editor",
+     "★1,773 Python"
     ]
    ],
    "by_lang": {
@@ -484,34 +484,34 @@
      [
       "ProjectLeonida/mandy",
       "https://github.com/ProjectLeonida/mandy",
-      "★3,256"
+      "★3,356"
      ],
      [
       "quartzdev666/windows-pdf-editor",
       "https://github.com/quartzdev666/windows-pdf-editor",
-      "★1,772"
+      "★1,773"
      ],
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★1,329"
+      "★1,481"
      ],
      [
       "stellarr-studio/kelvaroq",
       "https://github.com/stellarr-studio/kelvaroq",
-      "★581"
+      "★586"
      ],
      [
       "eelbaz/Recursive-Self-Improving-Loopers",
       "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-      "★539"
+      "★573"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opengame",
       "https://github.com/nexu-io/opengame",
-      "★2,953"
+      "★3,108"
      ],
      [
       "Basil0879/steam-game-idler",
@@ -521,98 +521,98 @@
      [
       "linjiejim/ohmwork",
       "https://github.com/linjiejim/ohmwork",
-      "★617"
+      "★654"
      ],
      [
-      "mattpocock/cookout",
-      "https://github.com/mattpocock/cookout",
-      "★362"
+      "xuliang2024/video-watermark-remover",
+      "https://github.com/xuliang2024/video-watermark-remover",
+      "★292"
      ],
      [
       "SilverFeit/StikSound",
       "https://github.com/SilverFeit/StikSound",
-      "★287"
+      "★290"
      ]
     ],
     "Rust": [
      [
       "Marvisak/VIctory",
       "https://github.com/Marvisak/VIctory",
-      "★14,162"
+      "★14,214"
      ],
      [
       "trustno1-coder/VIctory-NVIDIA",
       "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★6,853"
+      "★7,481"
      ],
      [
       "fxceless/victory-fork",
       "https://github.com/fxceless/victory-fork",
-      "★3,381"
-     ],
-     [
-      "Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "★1,794"
+      "★3,390"
      ],
      [
       "ZigZagBoi1/ScarlettPort",
       "https://github.com/ZigZagBoi1/ScarlettPort",
-      "★1,575"
+      "★1,623"
+     ],
+     [
+      "solv4626/steam-achievement-manager-windows",
+      "https://github.com/solv4626/steam-achievement-manager-windows",
+      "★1,236"
      ]
     ],
     "Go": [
      [
-      "sergeijang/windows-11-activator",
-      "https://github.com/sergeijang/windows-11-activator",
-      "★377"
-     ],
-     [
-      "lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
-      "https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
-      "★358"
-     ],
-     [
       "agentnativeinc/v2",
       "https://github.com/agentnativeinc/v2",
-      "★344"
+      "★394"
      ],
      [
-      "ryu61903/rpcs3-pro-patcher-installer",
-      "https://github.com/ryu61903/rpcs3-pro-patcher-installer",
-      "★343"
+      "fzakaria/tabc",
+      "https://github.com/fzakaria/tabc",
+      "★286"
      ],
      [
-      "Ruiz481/totk-optimizer-nx-pro-patcher-installer",
-      "https://github.com/Ruiz481/totk-optimizer-nx-pro-patcher-installer",
-      "★342"
+      "fzakaria/tabernetes",
+      "https://github.com/fzakaria/tabernetes",
+      "★226"
+     ],
+     [
+      "byJoey/dun",
+      "https://github.com/byJoey/dun",
+      "★170"
+     ],
+     [
+      "CodeGeek04/agent-desktop-fleet",
+      "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "★161"
      ]
     ],
     "Swift": [
      [
       "Reukix/Reloc",
       "https://github.com/Reukix/Reloc",
-      "★2,603"
-     ],
-     [
-      "os6/nospeaker",
-      "https://github.com/os6/nospeaker",
-      "★2,018"
-     ],
-     [
-      "swipt-automation/Swipterm",
-      "https://github.com/swipt-automation/Swipterm",
-      "★189"
+      "★2,850"
      ],
      [
       "diegobruegger-prog/cablepeek",
       "https://github.com/diegobruegger-prog/cablepeek",
-      "★97"
+      "★102"
      ],
      [
       "jakobhviid/verso",
       "https://github.com/jakobhviid/verso",
       "★82"
+     ],
+     [
+      "zxfccmm4/tamio",
+      "https://github.com/zxfccmm4/tamio",
+      "★79"
+     ],
+     [
+      "inokoru/yuyue",
+      "https://github.com/inokoru/yuyue",
+      "★79"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥6603"
+    "♥6640"
    ],
    [
     "unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1687"
+    "♥1699"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥733"
+    "♥751"
    ],
    [
     "SulphurAI/Sulphur-3",
     "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1449"
+    "♥1465"
    ],
    [
     "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "♥1103"
+    "♥1113"
    ],
    [
     "inworld/voice-isolator",
     "https://huggingface.co/inworld/voice-isolator",
-    "♥1053"
+    "♥1056"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13849"
+    "♥13873"
    ],
    [
     "llamaindex/OCRia-nano-1",
     "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "♥406"
+    "♥417"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥364"
+    "♥372"
    ],
    [
     "nvidia/Nemotron-Labs-Image-30B-A3B",
     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥388"
+    "♥396"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "255,226,541 /สัปดาห์"
+    "252,877,364 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "25,536,953 /สัปดาห์"
+    "25,481,372 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "9,755,025 /สัปดาห์"
+    "9,755,815 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "12,219,618 /สัปดาห์"
+    "12,200,326 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,148,824 /สัปดาห์"
+    "8,137,424 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "85,150,172 /สัปดาห์"
+    "83,733,861 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "269,763,656 /สัปดาห์"
+    "268,027,757 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "419,159,481 /สัปดาห์"
+    "416,002,589 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,112,299 /สัปดาห์"
+    "2,077,130 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "43,201,794 /สัปดาห์"
+    "42,711,300 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,18 +833,18 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 16,
     "hits": [
      "multimodal",
      "vision",
      "image",
-     "audio"
+     "video"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
@@ -856,13 +856,13 @@
    },
    {
     "name": "Coding assistants",
-    "score": 5,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 60
+    "heat": 72
    },
    {
     "name": "Open-weight / Local models",
@@ -979,15 +979,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: PocketBase has moved off GitHub"
+    "text": "HN ใหม่ในท็อป: Attention Kmart shoppers – music played over the store PA"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Show HN: I made a tiny live replica of SFO"
+    "text": "HN ใหม่ในท็อป: Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Audible removes download option for purchased audiobooks"
+    "text": "HN ใหม่ในท็อป: Optimizing Rustc's next trait solver"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1025,11 +1025,11 @@
     "Thinking Machines: Inkling 2 Mini"
    ],
    "hn_top": [
-    "PocketBase has moved off GitHub",
-    "Show HN: I made a tiny live replica of SFO",
-    "Audible removes download option for purchased audiobooks",
-    "Computer Disease (2020)",
-    "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+    "Attention Kmart shoppers – music played over the store PA",
+    "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "Optimizing Rustc's next trait solver",
+    "People who refuse to let their gadgets die",
+    "PocketBase has moved off GitHub"
    ]
   },
   "year": 2026,
