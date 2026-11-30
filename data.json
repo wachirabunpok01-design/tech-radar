@@ -1,58 +1,58 @@
 {
- "updated": "2026-11-29T17:48+00:00",
+ "updated": "2026-11-30T00:10+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00",
+   "time": "2026-11-30T00:10+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-29T17:48+00:00"
+   "time": "2026-11-30T00:10+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-11-29",
+   "date": "ดึงเมื่อ 2026-11-30",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -366,233 +366,233 @@
   ],
   "hn": [
    [
-    "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "https://arxiv.org/abs/2611.27425",
-    "62 คะแนน"
+    "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "248 คะแนน"
+   ],
+   [
+    "Banned from Google?",
+    "https://bannedfromgoogle.com/",
+    "108 คะแนน"
+   ],
+   [
+    "Why I can't sell you a €1 email inbox",
+    "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "617 คะแนน"
+   ],
+   [
+    "Cyanobacterium can adapt to simulated Martian conditions",
+    "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "17 คะแนน"
+   ],
+   [
+    "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+    "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+    "39 คะแนน"
+   ],
+   [
+    "Claude and I Found a Dwarf Planet Candidate",
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "15 คะแนน"
    ],
    [
     "If you want failover to work well, use it often",
     "https://bencane.com/posts/2026-11-25-failover-often/",
-    "24 คะแนน"
+    "267 คะแนน"
    ],
    [
-    "Your family should have a shared two-factor authentication code",
-    "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-    "180 คะแนน"
+    "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "https://arxiv.org/abs/2611.27425",
+    "182 คะแนน"
    ],
    [
-    "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "464 คะแนน"
+    "Nearly 2B credentials exposed in a publicly accessible database",
+    "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "176 คะแนน"
    ],
    [
-    "Borland's DOS compilers, rebuilt from their own binaries",
-    "https://github.com/abedegno/borland-reborn",
-    "122 คะแนน"
+    "Self-hosted software development factory",
+    "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "9 คะแนน"
    ],
    [
-    "An exhaustive review of design tool hover areas",
-    "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-    "87 คะแนน"
+    "Increased Capacity Amplifies Direction",
+    "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+    "9 คะแนน"
    ],
    [
-    "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-    "https://bbenchoff.com/pages/Salesforce.html",
-    "17 คะแนน"
-   ],
-   [
-    "The Math Behind Counter-Strike Surfing",
-    "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-    "113 คะแนน"
-   ],
-   [
-    "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-    "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-    "53 คะแนน"
-   ],
-   [
-    "Perplexity and Cloudflare decision models carry China bias",
-    "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-    "71 คะแนน"
-   ],
-   [
-    "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-    "https://arxiv.org/abs/2609.37693",
-    "183 คะแนน"
-   ],
-   [
-    "Disk Utility needs loving care and attention",
-    "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-    "121 คะแนน"
+    "Post-Quantum Encryption Adoption",
+    "https://radar.cloudflare.com/post-quantum",
+    "5 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "Marvisak/VIctory",
-     "https://github.com/Marvisak/VIctory",
-     "★14,325 Rust"
-    ],
-    [
      "trustno1-coder/VIctory-NVIDIA",
      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★8,711 Rust"
+     "★9,370 Rust"
     ],
     [
      "alesha-pro/llm.asm",
      "https://github.com/alesha-pro/llm.asm",
-     "★3,544 Assembly"
-    ],
-    [
-     "ProjectLeonida/mandy",
-     "https://github.com/ProjectLeonida/mandy",
-     "★3,485 Python"
-    ],
-    [
-     "fxceless/victory-fork",
-     "https://github.com/fxceless/victory-fork",
-     "★3,402 Rust"
+     "★3,691 Python"
     ],
     [
      "nexu-io/opengame",
      "https://github.com/nexu-io/opengame",
-     "★3,373 TypeScript"
+     "★3,537 TypeScript"
+    ],
+    [
+     "fxceless/victory-fork",
+     "https://github.com/fxceless/victory-fork",
+     "★3,400 Rust"
     ],
     [
      "Reukix/Reloc",
      "https://github.com/Reukix/Reloc",
-     "★3,146 Swift"
+     "★3,293 Swift"
     ],
     [
-     "DeadInternetStudios/100x-engineer-skill",
-     "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "★2,200 JavaScript"
+     "gary23w/f-ck_data_brokers",
+     "https://github.com/gary23w/f-ck_data_brokers",
+     "★1,940 Python"
     ],
     [
      "Leaf82770/windows-mica-backdrop-customizer",
      "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "★1,810 C#"
+     "★1,837 C#"
     ],
     [
      "quartzdev666/windows-pdf-editor",
      "https://github.com/quartzdev666/windows-pdf-editor",
-     "★1,779 Python"
+     "★1,803 Python"
+    ],
+    [
+     "Codelab781/windows-clipboard-sync-manager",
+     "https://github.com/Codelab781/windows-clipboard-sync-manager",
+     "★1,766 C#"
+    ],
+    [
+     "ZigZagBoi1/ScarlettPort",
+     "https://github.com/ZigZagBoi1/ScarlettPort",
+     "★1,722 Rust"
     ]
    ],
    "by_lang": {
     "Python": [
      [
-      "ProjectLeonida/mandy",
-      "https://github.com/ProjectLeonida/mandy",
-      "★3,485"
-     ],
-     [
-      "quartzdev666/windows-pdf-editor",
-      "https://github.com/quartzdev666/windows-pdf-editor",
-      "★1,779"
+      "alesha-pro/llm.asm",
+      "https://github.com/alesha-pro/llm.asm",
+      "★3,691"
      ],
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★1,675"
+      "★1,940"
+     ],
+     [
+      "quartzdev666/windows-pdf-editor",
+      "https://github.com/quartzdev666/windows-pdf-editor",
+      "★1,803"
      ],
      [
       "stellarr-studio/kelvaroq",
       "https://github.com/stellarr-studio/kelvaroq",
-      "★614"
+      "★650"
      ],
      [
       "eelbaz/Recursive-Self-Improving-Loopers",
       "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-      "★602"
+      "★613"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opengame",
       "https://github.com/nexu-io/opengame",
-      "★3,373"
-     ],
-     [
-      "Basil0879/steam-game-idler",
-      "https://github.com/Basil0879/steam-game-idler",
-      "★1,236"
+      "★3,537"
      ],
      [
       "linjiejim/ohmwork",
       "https://github.com/linjiejim/ohmwork",
-      "★768"
+      "★788"
      ],
      [
       "xuliang2024/video-watermark-remover",
       "https://github.com/xuliang2024/video-watermark-remover",
-      "★391"
+      "★393"
      ],
      [
       "SilverFeit/StikSound",
       "https://github.com/SilverFeit/StikSound",
-      "★293"
+      "★294"
+     ],
+     [
+      "matheusmongarde/garimpo",
+      "https://github.com/matheusmongarde/garimpo",
+      "★271"
      ]
     ],
     "Rust": [
      [
-      "Marvisak/VIctory",
-      "https://github.com/Marvisak/VIctory",
-      "★14,325"
-     ],
-     [
       "trustno1-coder/VIctory-NVIDIA",
       "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★8,711"
+      "★9,370"
      ],
      [
       "fxceless/victory-fork",
       "https://github.com/fxceless/victory-fork",
-      "★3,402"
+      "★3,400"
      ],
      [
       "ZigZagBoi1/ScarlettPort",
       "https://github.com/ZigZagBoi1/ScarlettPort",
-      "★1,695"
+      "★1,722"
      ],
      [
-      "zortos293/XSEmu",
-      "https://github.com/zortos293/XSEmu",
-      "★1,310"
+      "DoubleGhosty/cool_fox",
+      "https://github.com/DoubleGhosty/cool_fox",
+      "★1,197"
+     ],
+     [
+      "sol1560/Captae",
+      "https://github.com/sol1560/Captae",
+      "★1,172"
      ]
     ],
     "Go": [
      [
-      "agentnativeinc/v2",
-      "https://github.com/agentnativeinc/v2",
-      "★449"
-     ],
-     [
       "fzakaria/tabc",
       "https://github.com/fzakaria/tabc",
-      "★306"
+      "★321"
      ],
      [
       "fzakaria/tabernetes",
       "https://github.com/fzakaria/tabernetes",
-      "★252"
+      "★271"
+     ],
+     [
+      "Nwflower/Reims-Go",
+      "https://github.com/Nwflower/Reims-Go",
+      "★219"
      ],
      [
       "CodeGeek04/agent-desktop-fleet",
       "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "★199"
+      "★210"
      ],
      [
       "byJoey/dun",
       "https://github.com/byJoey/dun",
-      "★174"
+      "★175"
      ]
     ],
     "Swift": [
      [
       "Reukix/Reloc",
       "https://github.com/Reukix/Reloc",
-      "★3,146"
+      "★3,293"
      ],
      [
       "diegobruegger-prog/cablepeek",
@@ -621,52 +621,52 @@
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥6703"
+    "♥6758"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥809"
+    "♥857"
    ],
    [
     "unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1725"
+    "♥1751"
    ],
    [
     "SulphurAI/Sulphur-3",
     "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1488"
+    "♥1517"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13930"
-   ],
-   [
-    "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "♥1127"
-   ],
-   [
-    "inworld/voice-isolator",
-    "https://huggingface.co/inworld/voice-isolator",
-    "♥1063"
+    "♥13971"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥392"
+    "♥427"
+   ],
+   [
+    "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "♥1156"
    ],
    [
     "llamaindex/OCRia-nano-1",
     "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "♥427"
+    "♥455"
    ],
    [
-    "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥406"
+    "kandinskylab/Kandinsky-ImageSR-2.0",
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "♥395"
+   ],
+   [
+    "inworld/voice-isolator",
+    "https://huggingface.co/inworld/voice-isolator",
+    "♥1087"
    ]
   ],
   "npm": [
@@ -844,7 +844,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 14,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -979,15 +979,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
+    "text": "HN ใหม่ในท็อป: MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: If you want failover to work well, use it often"
+    "text": "HN ใหม่ในท็อป: Banned from Google?"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Your family should have a shared two-factor authentication code"
+    "text": "HN ใหม่ในท็อป: Why I can't sell you a €1 email inbox"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1025,11 +1025,11 @@
     "Thinking Machines: Inkling 2 Mini"
    ],
    "hn_top": [
-    "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "If you want failover to work well, use it often",
-    "Your family should have a shared two-factor authentication code",
-    "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "Borland's DOS compilers, rebuilt from their own binaries"
+    "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "Banned from Google?",
+    "Why I can't sell you a €1 email inbox",
+    "Cyanobacterium can adapt to simulated Martian conditions",
+    "Are atmospheric CO2 levels lowering our intelligence and making us anxious?"
    ]
   },
   "year": 2026,
