@@ -1,58 +1,58 @@
 {
- "updated": "2026-11-30T22:30+00:00",
+ "updated": "2026-12-01T16:02+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00",
+   "time": "2026-12-01T16:02+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-11-30T22:30+00:00"
+   "time": "2026-12-01T16:02+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-11-30",
+   "date": "ดึงเมื่อ 2026-12-01",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -314,6 +314,11 @@
  "live": {
   "or": [
    [
+    "ScaleDown: Toolcall (free)",
+    "https://openrouter.ai/scaledown/toolcall:free",
+    "2026-12-01 · context 1,000,000 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
+   [
     "Google: Gemini Hydrogen Latest",
     "https://openrouter.ai/~google/gemini-hydrogen-latest",
     "2026-11-30 · context 1,048,576 · $1.50 / $7.50 ต่อล้าน tokens"
@@ -321,7 +326,7 @@
    [
     "Google: Gemini Carbon Latest",
     "https://openrouter.ai/~google/gemini-carbon-latest",
-    "2026-11-30 · context 1,048,576 · $2.00 / $10.00 ต่อล้าน tokens"
+    "2026-11-30 · context 1,048,576 · $4.00 / $20.00 ต่อล้าน tokens"
    ],
    [
     "Google: Gemini Neon Latest",
@@ -357,73 +362,68 @@
     "Upstage: Solar Pro 4 Contributor",
     "https://openrouter.ai/upstage/solar-pro-4-contributor",
     "2026-11-24 · context 524,288 · $0.09 / $0.36 ต่อล้าน tokens"
-   ],
-   [
-    "Xiaomi: MiMo-V2.6-Flash-MOPD",
-    "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-    "2026-11-23 · context 1,048,576 · $0.50 / $1.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "CrowdGPT – A Collaboratively Trained AI",
-    "https://www.crowdgpt.net/",
-    "153 คะแนน"
+    "Advent of Code 2026",
+    "https://adventofcode.com/2026",
+    "380 คะแนน"
    ],
    [
-    "Cryptanalytic result from Anthropic: paper title leaked",
-    "https://twitter.com/justalexoki/status/2127397764250456277",
-    "428 คะแนน"
+    "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+    "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "184 คะแนน"
    ],
    [
-    "Writing a paper is no longer a signal",
-    "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-    "43 คะแนน"
+    "Micromorts – visualizing your chances of dying doing everyday activities",
+    "https://hugo0.com/micromorts",
+    "84 คะแนน"
    ],
    [
-    "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "https://github.com/QuixiAI/nvdriver",
-    "736 คะแนน"
+    "Goals don't work. Rely on your values",
+    "https://adam.ci/train/goals-do-not-work/",
+    "192 คะแนน"
    ],
    [
-    "Quantum Quasi-polynomial algorithms for lattice problems",
-    "https://scottaaronson.blog/?p=10405",
-    "92 คะแนน"
+    "Show HN: A GUI for polishing the text your coding agent writes",
+    "https://draftmux.raine.dev/",
+    "126 คะแนน"
    ],
    [
-    "Behringer shuts down its German development center after 37 Years",
-    "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-    "164 คะแนน"
+    "Bob's Company",
+    "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "366 คะแนน"
    ],
    [
-    "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "https://weights-as-code.pages.dev/",
-    "453 คะแนน"
+    "Nuclear magnetic resonance on a single atom with a local probe",
+    "https://www.nature.com/articles/s41467-026-78801-5",
+    "46 คะแนน"
    ],
    [
-    "We Must Pace the Frontier, Part 2",
-    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "289 คะแนน"
+    "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+    "44 คะแนน"
    ],
    [
-    "Usb2shell: Root on Linux from a USB Plug-In",
-    "https://usb2shell.com/",
-    "20 คะแนน"
+    "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "https://cirg.org/statements/1/",
+    "748 คะแนน"
    ],
    [
-    "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "127 คะแนน"
+    "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+    "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "588 คะแนน"
    ],
    [
-    "A 5090 has more transistors than existed on the planet in 1972",
-    "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-    "263 คะแนน"
+    "Baggins End",
+    "https://www.bagginsend.net/",
+    "49 คะแนน"
    ],
    [
-    "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-    "101 คะแนน"
+    "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+    "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+    "99 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "trustno1-coder/VIctory-NVIDIA",
      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★10,815 Rust"
+     "★11,342 Rust"
     ],
     [
      "alesha-pro/llm.asm",
      "https://github.com/alesha-pro/llm.asm",
-     "★4,168 Assembly"
+     "★4,484 Assembly"
     ],
     [
      "nexu-io/opengame",
      "https://github.com/nexu-io/opengame",
-     "★4,091 TypeScript"
+     "★4,454 TypeScript"
     ],
     [
      "Reukix/Reloc",
      "https://github.com/Reukix/Reloc",
-     "★4,004 Swift"
-    ],
-    [
-     "fxceless/victory-fork",
-     "https://github.com/fxceless/victory-fork",
-     "★3,397 Rust"
+     "★4,443 Swift"
     ],
     [
      "gary23w/f-ck_data_brokers",
      "https://github.com/gary23w/f-ck_data_brokers",
-     "★3,268 Python"
+     "★3,481 Python"
+    ],
+    [
+     "QuixiAI/nvdriver",
+     "https://github.com/QuixiAI/nvdriver",
+     "★3,096 Rust"
+    ],
+    [
+     "readmet3xt-lab/foxhound",
+     "https://github.com/readmet3xt-lab/foxhound",
+     "★2,445 Rust"
     ],
     [
      "Leaf82770/windows-mica-backdrop-customizer",
      "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "★2,101 C#"
+     "★2,134 C#"
     ],
     [
      "quartzdev666/windows-pdf-editor",
      "https://github.com/quartzdev666/windows-pdf-editor",
-     "★2,065 Python"
+     "★2,114 Python"
     ],
     [
      "hollow-445/windows-keyboard-manager",
      "https://github.com/hollow-445/windows-keyboard-manager",
-     "★1,979 Haskell"
-    ],
-    [
-     "Quill400/windows-image-viewer",
-     "https://github.com/Quill400/windows-image-viewer",
-     "★1,969 C++"
+     "★2,033 Haskell"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★3,268"
+      "★3,481"
      ],
      [
       "quartzdev666/windows-pdf-editor",
       "https://github.com/quartzdev666/windows-pdf-editor",
-      "★2,065"
-     ],
-     [
-      "Lab27682/rimworld-mod-manager-windows",
-      "https://github.com/Lab27682/rimworld-mod-manager-windows",
-      "★697"
+      "★2,114"
      ],
      [
       "Glyph209/multiworld-game-randomizer-windows",
       "https://github.com/Glyph209/multiworld-game-randomizer-windows",
-      "★695"
+      "★1,263"
      ],
      [
       "Nest5599/windows-pdf-editor",
       "https://github.com/Nest5599/windows-pdf-editor",
-      "★690"
+      "★1,260"
+     ],
+     [
+      "Lab27682/rimworld-mod-manager-windows",
+      "https://github.com/Lab27682/rimworld-mod-manager-windows",
+      "★1,226"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opengame",
       "https://github.com/nexu-io/opengame",
-      "★4,091"
+      "★4,454"
      ],
      [
-      "linjiejim/ohmwork",
-      "https://github.com/linjiejim/ohmwork",
-      "★1,056"
-     ],
-     [
-      "umbra527/windows-multi-store-game-launcher",
-      "https://github.com/umbra527/windows-multi-store-game-launcher",
-      "★738"
+      "willow58-lab/path-of-exile-price-checker",
+      "https://github.com/willow58-lab/path-of-exile-price-checker",
+      "★1,272"
      ],
      [
       "loop474/league-of-legends-client-toolkit",
       "https://github.com/loop474/league-of-legends-client-toolkit",
-      "★719"
+      "★1,263"
      ],
      [
-      "grid576/windows-game-mod-manager",
-      "https://github.com/grid576/windows-game-mod-manager",
-      "★706"
+      "umbra527/windows-multi-store-game-launcher",
+      "https://github.com/umbra527/windows-multi-store-game-launcher",
+      "★1,255"
+     ],
+     [
+      "elkar5334/thunderstore-mod-manager",
+      "https://github.com/elkar5334/thunderstore-mod-manager",
+      "★1,254"
      ]
     ],
     "Rust": [
      [
       "trustno1-coder/VIctory-NVIDIA",
       "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★10,815"
+      "★11,342"
      ],
      [
-      "fxceless/victory-fork",
-      "https://github.com/fxceless/victory-fork",
-      "★3,397"
-     ],
-     [
-      "ZigZagBoi1/ScarlettPort",
-      "https://github.com/ZigZagBoi1/ScarlettPort",
-      "★1,880"
+      "QuixiAI/nvdriver",
+      "https://github.com/QuixiAI/nvdriver",
+      "★3,096"
      ],
      [
       "readmet3xt-lab/foxhound",
       "https://github.com/readmet3xt-lab/foxhound",
-      "★1,613"
+      "★2,445"
      ],
      [
       "sol1560/Captae",
       "https://github.com/sol1560/Captae",
-      "★1,516"
+      "★1,640"
+     ],
+     [
+      "beautifulrem/tdl-next",
+      "https://github.com/beautifulrem/tdl-next",
+      "★1,423"
      ]
     ],
     "Go": [
      [
       "Nwflower/Reims-Go",
       "https://github.com/Nwflower/Reims-Go",
-      "★1,014"
+      "★1,376"
      ],
      [
       "fzakaria/tabc",
       "https://github.com/fzakaria/tabc",
-      "★362"
+      "★373"
      ],
      [
       "fzakaria/tabernetes",
       "https://github.com/fzakaria/tabernetes",
-      "★307"
+      "★328"
      ],
      [
       "CodeGeek04/agent-desktop-fleet",
       "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "★227"
+      "★240"
      ],
      [
       "byJoey/dun",
       "https://github.com/byJoey/dun",
-      "★180"
+      "★190"
      ]
     ],
     "Swift": [
      [
       "Reukix/Reloc",
       "https://github.com/Reukix/Reloc",
-      "★4,004"
+      "★4,443"
      ],
      [
-      "stepn1k/CapyBar",
-      "https://github.com/stepn1k/CapyBar",
-      "★142"
+      "maam00/fujikit",
+      "https://github.com/maam00/fujikit",
+      "★198"
      ],
      [
-      "diegobruegger-prog/cablepeek",
-      "https://github.com/diegobruegger-prog/cablepeek",
-      "★118"
-     ],
-     [
-      "zxfccmm4/tamio",
-      "https://github.com/zxfccmm4/tamio",
-      "★94"
+      "mariuszostrowski/rain",
+      "https://github.com/mariuszostrowski/rain",
+      "★90"
      ],
      [
       "odilovicc/peek",
       "https://github.com/odilovicc/peek",
       "★89"
+     ],
+     [
+      "ios151/wloc-ios-source",
+      "https://github.com/ios151/wloc-ios-source",
+      "★63"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥6930"
+    "♥7048"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥996"
+    "♥1061"
+   ],
+   [
+    "baidu/Unlimited-SVG",
+    "https://huggingface.co/baidu/Unlimited-SVG",
+    "♥582"
    ],
    [
     "SulphurAI/Sulphur-3",
     "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1574"
-   ],
-   [
-    "unsloth/Inkling-2-Mini-GGUF",
-    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1818"
+    "♥1600"
    ],
    [
     "kandinskylab/Kandinsky-ImageSR-2.0",
     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥508"
+    "♥554"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥14109"
+    "♥14197"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥485"
+    "♥502"
    ],
    [
-    "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "♥1206"
+    "unsloth/Inkling-2-Mini-GGUF",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "♥1841"
    ],
    [
     "nvidia/Nemotron-Labs-Image-30B-A3B",
     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥507"
+    "♥529"
    ],
    [
-    "llamaindex/OCRia-nano-1",
-    "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "♥503"
+    "ibm-granite/granite-docling-v2-2b",
+    "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "♥207"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "252,317,765 /สัปดาห์"
+    "252,477,519 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "25,538,645 /สัปดาห์"
+    "25,710,381 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "9,755,622 /สัปดาห์"
+    "9,744,145 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "12,231,029 /สัปดาห์"
+    "12,376,634 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,142,923 /สัปดาห์"
+    "8,205,724 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "82,768,646 /สัปดาห์"
+    "81,903,486 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "268,461,666 /สัปดาห์"
+    "269,979,103 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "415,439,552 /สัปดาห์"
+    "416,637,331 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,060,368 /สัปดาห์"
+    "2,134,467 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "42,498,252 /สัปดาห์"
+    "42,512,459 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -780,49 +780,49 @@
     "EPSS 0.008"
    ],
    [
+    "CVE-2026-99997",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99997",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99996",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99996",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99995",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99995",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99994",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99994",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99993",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99993",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99992",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99992",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99991",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99991",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2026-99990",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-99990",
+    "EPSS 0.003"
+   ],
+   [
     "CVE-2026-9999",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-9999",
-    "EPSS 0.004"
-   ],
-   [
-    "CVE-2026-9998",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9998",
-    "EPSS 0.004"
-   ],
-   [
-    "CVE-2026-9997",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9997",
     "EPSS 0.003"
-   ],
-   [
-    "CVE-2026-9996",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9996",
-    "EPSS 0.003"
-   ],
-   [
-    "CVE-2026-9995",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9995",
-    "EPSS 0.005"
-   ],
-   [
-    "CVE-2026-9994",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9994",
-    "EPSS 0.003"
-   ],
-   [
-    "CVE-2026-9993",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9993",
-    "EPSS 0.003"
-   ],
-   [
-    "CVE-2026-9992",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9992",
-    "EPSS 0.004"
-   ],
-   [
-    "CVE-2026-9991",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-9991",
-    "EPSS 0.002"
    ]
   ]
  },
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 16,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
@@ -843,7 +843,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
@@ -865,13 +865,11 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 3,
+    "score": 1,
     "hits": [
-     "open-source",
-     "llama",
      "qwen"
     ],
-    "heat": 36
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -979,15 +977,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: CrowdGPT – A Collaboratively Trained AI"
+    "text": "HN ใหม่ในท็อป: Advent of Code 2026"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Cryptanalytic result from Anthropic: paper title leaked"
+    "text": "HN ใหม่ในท็อป: Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Writing a paper is no longer a signal"
+    "text": "HN ใหม่ในท็อป: Micromorts – visualizing your chances of dying doing everyday activities"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1018,18 +1016,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "ScaleDown: Toolcall (free)",
     "Google: Gemini Hydrogen Latest",
     "Google: Gemini Carbon Latest",
     "Google: Gemini Neon Latest",
-    "MoonshotAI: Kimi Pro Latest",
-    "StepFun: Step 5"
+    "MoonshotAI: Kimi Pro Latest"
    ],
    "hn_top": [
-    "CrowdGPT – A Collaboratively Trained AI",
-    "Cryptanalytic result from Anthropic: paper title leaked",
-    "Writing a paper is no longer a signal",
-    "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "Quantum Quasi-polynomial algorithms for lattice problems"
+    "Advent of Code 2026",
+    "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+    "Micromorts – visualizing your chances of dying doing everyday activities",
+    "Goals don't work. Rely on your values",
+    "Show HN: A GUI for polishing the text your coding agent writes"
    ]
   },
   "year": 2026,
@@ -1700,104 +1698,104 @@
     "use": "สรุปเอกสาร, contract, PDF",
     "tip": "งานเอกสารยาว — ดูถ้าใช้ AI กับรายงาน/สัญญา/คู่มือ",
     "score_kind": "elo",
-    "date": "2026-11-09",
+    "date": "2026-11-30",
     "leader": "Claude Fable 5.1 (Max)",
     "items": [
      {
       "rank": 1,
       "name": "Claude Fable 5.1 (Max)",
       "org": "anthropic",
-      "score": 1514.8444232134589,
-      "votes": 1453,
-      "date": "2026-11-09",
+      "score": 1513.9514954747979,
+      "votes": 1443,
+      "date": "2026-11-30",
       "license": "Proprietary",
-      "score_label": "1515",
+      "score_label": "1514",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~1,453"
+      "meta": "โหวต/สังเกต ~1,443"
      },
      {
       "rank": 2,
       "name": "Claude Opus 5 (High)",
       "org": "anthropic",
-      "score": 1508.6625833274056,
-      "votes": 16189,
-      "date": "2026-11-09",
+      "score": 1508.5983016168864,
+      "votes": 16105,
+      "date": "2026-11-30",
       "license": "Proprietary",
       "score_label": "1509",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~16,189"
+      "meta": "โหวต/สังเกต ~16,105"
      },
      {
       "rank": 3,
       "name": "Claude Opus 4.6 (High)",
       "org": "anthropic",
-      "score": 1507.60610565217,
-      "votes": 29456,
-      "date": "2026-11-09",
+      "score": 1507.3195242330446,
+      "votes": 29352,
+      "date": "2026-11-30",
       "license": "Proprietary",
-      "score_label": "1508",
+      "score_label": "1507",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~29,456"
+      "meta": "โหวต/สังเกต ~29,352"
      },
      {
       "rank": 4,
       "name": "Claude Opus 4.6",
       "org": "anthropic",
-      "score": 1506.2191931675916,
-      "votes": 47264,
-      "date": "2026-11-09",
+      "score": 1506.248885928786,
+      "votes": 47120,
+      "date": "2026-11-30",
       "license": "Proprietary",
       "score_label": "1506",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~47,264"
+      "meta": "โหวต/สังเกต ~47,120"
      },
      {
       "rank": 5,
       "name": "Claude Fable 5 (High)",
       "org": "anthropic",
-      "score": 1496.6075677227989,
-      "votes": 12357,
-      "date": "2026-11-09",
+      "score": 1496.4792275586403,
+      "votes": 12299,
+      "date": "2026-11-30",
       "license": "Proprietary",
-      "score_label": "1497",
+      "score_label": "1496",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~12,357"
+      "meta": "โหวต/สังเกต ~12,299"
      },
      {
       "rank": 6,
       "name": "Claude Opus 4.7 (High)",
       "org": "anthropic",
-      "score": 1495.6841694268028,
-      "votes": 23327,
-      "date": "2026-11-09",
+      "score": 1495.2281710017635,
+      "votes": 23250,
+      "date": "2026-11-30",
       "license": "Proprietary",
-      "score_label": "1496",
+      "score_label": "1495",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~23,327"
+      "meta": "โหวต/สังเกต ~23,250"
      },
      {
       "rank": 7,
       "name": "Claude Opus 4.7",
       "org": "anthropic",
-      "score": 1494.7864950430023,
-      "votes": 23628,
-      "date": "2026-11-09",
+      "score": 1494.8830254671393,
+      "votes": 23563,
+      "date": "2026-11-30",
       "license": "Proprietary",
       "score_label": "1495",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~23,628"
+      "meta": "โหวต/สังเกต ~23,563"
      },
      {
       "rank": 8,
       "name": "GPT-5.5 (High)",
       "org": "openai",
-      "score": 1484.2928607888468,
-      "votes": 27324,
-      "date": "2026-11-09",
+      "score": 1484.7118763638857,
+      "votes": 27210,
+      "date": "2026-11-30",
       "license": "Proprietary",
-      "score_label": "1484",
+      "score_label": "1485",
       "bar": 98,
-      "meta": "โหวต/สังเกต ~27,324"
+      "meta": "โหวต/สังเกต ~27,210"
      }
     ]
    },
@@ -1978,7 +1976,7 @@
     "short": "Docs",
     "model": "Claude Fable 5.1 (Max)",
     "org": "anthropic",
-    "score_label": "1515",
+    "score_label": "1514",
     "use": "สรุปเอกสาร, contract, PDF",
     "why": "อันดับ 1 บน LMArena · Docs — เหมาะงาน: สรุปเอกสาร, contract, PDF"
    },
