@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-01T16:02+00:00",
+ "updated": "2026-12-02T15:07+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00",
+   "time": "2026-12-02T15:07+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-01T16:02+00:00"
+   "time": "2026-12-02T15:07+00:00"
   }
  },
  "tables": [
@@ -191,54 +191,54 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-01",
+   "date": "ดึงเมื่อ 2026-12-02",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
      "Claude Opus 5.5 (Max, Default Fallback)",
-     "59.1",
+     "59.0",
      "Anthropic",
      "ดูรายละเอียดที่เว็บต้นทาง",
      100
     ],
     [
      "Gemini 4 Carbon (Medium)",
-     "58.4",
+     "58.0",
      "Google",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     99
+     98
     ],
     [
      "GPT-6 Astra (Max)",
-     "56.9",
+     "57.0",
      "OpenAI",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     96
+     97
     ],
     [
      "Claude Fable 5.2 (Medium, Default Fallback)",
-     "56.3",
+     "56.0",
      "Anthropic",
      "ดูรายละเอียดที่เว็บต้นทาง",
      95
     ],
     [
      "GPT-6.2 Sol (Xhigh)",
-     "55.6",
+     "56.0",
      "OpenAI",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     94
+     95
     ],
     [
      "GPT-6 Astra (Xhigh)",
-     "55.4",
+     "55.0",
      "OpenAI",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     94
+     93
     ],
     [
      "Gemini 4 Neon (Medium)",
-     "54.9",
+     "55.0",
      "Google",
      "ดูรายละเอียดที่เว็บต้นทาง",
      93
@@ -314,6 +314,16 @@
  "live": {
   "or": [
    [
+    "Z.ai: GLM 5.4",
+    "https://openrouter.ai/z-ai/glm-5.4",
+    "2026-12-02 · context 1,048,576 · $1.40 / $4.40 ต่อล้าน tokens"
+   ],
+   [
+    "Amazon Ergo",
+    "https://openrouter.ai/amazon/ergo-1.0",
+    "2026-12-01 · context 1,048,576 · $1.00 / $3.00 ต่อล้าน tokens"
+   ],
+   [
     "ScaleDown: Toolcall (free)",
     "https://openrouter.ai/scaledown/toolcall:free",
     "2026-12-01 · context 1,000,000 · $0.00 / $0.00 ต่อล้าน tokens"
@@ -352,131 +362,121 @@
     "inclusionAI: Ling 3.2 Air",
     "https://openrouter.ai/inclusionai/ling-3.2-air",
     "2026-11-25 · context 262,144 · $0.50 / $1.00 ต่อล้าน tokens"
-   ],
-   [
-    "Upstage: Solar Mini 4.5 (Preview)",
-    "https://openrouter.ai/upstage/solar-mini-4-5",
-    "2026-11-24 · context 524,288 · $0.01 / $0.04 ต่อล้าน tokens"
-   ],
-   [
-    "Upstage: Solar Pro 4 Contributor",
-    "https://openrouter.ai/upstage/solar-pro-4-contributor",
-    "2026-11-24 · context 524,288 · $0.09 / $0.36 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "Objections to \"AI\"",
+    "https://eugenrochko.com/robots",
+    "124 คะแนน"
+   ],
+   [
+    "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "https://deepmind.google/models/gemma/cellgemma/",
+    "376 คะแนน"
+   ],
+   [
+    "Don't Trust People Who Talk Like This",
+    "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "328 คะแนน"
+   ],
+   [
+    "Amazon Ergo: A fast, cost-effective open-weights model",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "1651 คะแนน"
+   ],
+   [
+    "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+    "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+    "55 คะแนน"
+   ],
+   [
+    "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "6 คะแนน"
+   ],
+   [
+    "The Bitter Lesson Ate Your AI Factory",
+    "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "182 คะแนน"
+   ],
+   [
+    "TinyGo 0.45.0",
+    "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "252 คะแนน"
+   ],
+   [
     "Advent of Code 2026",
-    "https://adventofcode.com/2026",
-    "380 คะแนน"
+    "https://adventofcode.com/",
+    "623 คะแนน"
    ],
    [
-    "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-    "184 คะแนน"
+    "OpenMono: The open-source mono font",
+    "https://openmono.com/",
+    "283 คะแนน"
    ],
    [
-    "Micromorts – visualizing your chances of dying doing everyday activities",
-    "https://hugo0.com/micromorts",
-    "84 คะแนน"
+    "Code-driven AI illustrations are more useful than images from image models",
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "347 คะแนน"
    ],
    [
-    "Goals don't work. Rely on your values",
-    "https://adam.ci/train/goals-do-not-work/",
-    "192 คะแนน"
-   ],
-   [
-    "Show HN: A GUI for polishing the text your coding agent writes",
-    "https://draftmux.raine.dev/",
-    "126 คะแนน"
-   ],
-   [
-    "Bob's Company",
-    "https://lucumr.pocoo.org/2026/11/28/bob/",
-    "366 คะแนน"
-   ],
-   [
-    "Nuclear magnetic resonance on a single atom with a local probe",
-    "https://www.nature.com/articles/s41467-026-78801-5",
-    "46 คะแนน"
-   ],
-   [
-    "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-    "44 คะแนน"
-   ],
-   [
-    "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-    "https://cirg.org/statements/1/",
-    "748 คะแนน"
-   ],
-   [
-    "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-    "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-    "588 คะแนน"
-   ],
-   [
-    "Baggins End",
-    "https://www.bagginsend.net/",
-    "49 คะแนน"
-   ],
-   [
-    "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
-    "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-    "99 คะแนน"
+    "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+    "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "1 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "trustno1-coder/VIctory-NVIDIA",
-     "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "★11,342 Rust"
-    ],
-    [
-     "alesha-pro/llm.asm",
-     "https://github.com/alesha-pro/llm.asm",
-     "★4,484 Assembly"
-    ],
-    [
-     "nexu-io/opengame",
-     "https://github.com/nexu-io/opengame",
-     "★4,454 TypeScript"
-    ],
-    [
-     "Reukix/Reloc",
-     "https://github.com/Reukix/Reloc",
-     "★4,443 Swift"
+     "QuixiAI/nvdriver",
+     "https://github.com/QuixiAI/nvdriver",
+     "★5,169 Rust"
     ],
     [
      "gary23w/f-ck_data_brokers",
      "https://github.com/gary23w/f-ck_data_brokers",
-     "★3,481 Python"
-    ],
-    [
-     "QuixiAI/nvdriver",
-     "https://github.com/QuixiAI/nvdriver",
-     "★3,096 Rust"
+     "★3,937 Python"
     ],
     [
      "readmet3xt-lab/foxhound",
      "https://github.com/readmet3xt-lab/foxhound",
-     "★2,445 Rust"
+     "★3,139 Rust"
     ],
     [
-     "Leaf82770/windows-mica-backdrop-customizer",
-     "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "★2,134 C#"
+     "sol1560/Captae",
+     "https://github.com/sol1560/Captae",
+     "★1,752 Rust"
     ],
     [
-     "quartzdev666/windows-pdf-editor",
-     "https://github.com/quartzdev666/windows-pdf-editor",
-     "★2,114 Python"
+     "Nwflower/Reims-Go",
+     "https://github.com/Nwflower/Reims-Go",
+     "★1,716 Go"
     ],
     [
-     "hollow-445/windows-keyboard-manager",
-     "https://github.com/hollow-445/windows-keyboard-manager",
-     "★2,033 Haskell"
+     "beautifulrem/tdl-next",
+     "https://github.com/beautifulrem/tdl-next",
+     "★1,686 Rust"
+    ],
+    [
+     "lobomfz/VIctory-xmem",
+     "https://github.com/lobomfz/VIctory-xmem",
+     "★1,345 Rust"
+    ],
+    [
+     "DoubleGhosty/cool_fox",
+     "https://github.com/DoubleGhosty/cool_fox",
+     "★1,262 Rust"
+    ],
+    [
+     "Wangdev0/ebti",
+     "https://github.com/Wangdev0/ebti",
+     "★1,161 TypeScript"
+    ],
+    [
+     "gokayfem/glsl-studies",
+     "https://github.com/gokayfem/glsl-studies",
+     "★1,097 GLSL"
     ]
    ],
    "by_lang": {
@@ -484,241 +484,241 @@
      [
       "gary23w/f-ck_data_brokers",
       "https://github.com/gary23w/f-ck_data_brokers",
-      "★3,481"
+      "★3,937"
      ],
      [
-      "quartzdev666/windows-pdf-editor",
-      "https://github.com/quartzdev666/windows-pdf-editor",
-      "★2,114"
+      "wespreadjam/openaeo",
+      "https://github.com/wespreadjam/openaeo",
+      "★737"
      ],
      [
-      "Glyph209/multiworld-game-randomizer-windows",
-      "https://github.com/Glyph209/multiworld-game-randomizer-windows",
-      "★1,263"
+      "stonemillkeystone33/nsp-box-emulator-x64",
+      "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+      "★658"
      ],
      [
-      "Nest5599/windows-pdf-editor",
-      "https://github.com/Nest5599/windows-pdf-editor",
-      "★1,260"
+      "oatraven/pro-tools-audio-x64",
+      "https://github.com/oatraven/pro-tools-audio-x64",
+      "★652"
      ],
      [
-      "Lab27682/rimworld-mod-manager-windows",
-      "https://github.com/Lab27682/rimworld-mod-manager-windows",
-      "★1,226"
+      "Robbyant/lingbot-map-v2",
+      "https://github.com/Robbyant/lingbot-map-v2",
+      "★633"
      ]
     ],
     "TypeScript": [
      [
-      "nexu-io/opengame",
-      "https://github.com/nexu-io/opengame",
-      "★4,454"
+      "Wangdev0/ebti",
+      "https://github.com/Wangdev0/ebti",
+      "★1,161"
      ],
      [
-      "willow58-lab/path-of-exile-price-checker",
-      "https://github.com/willow58-lab/path-of-exile-price-checker",
-      "★1,272"
+      "antfu/img-auto-parallax",
+      "https://github.com/antfu/img-auto-parallax",
+      "★714"
      ],
      [
-      "loop474/league-of-legends-client-toolkit",
-      "https://github.com/loop474/league-of-legends-client-toolkit",
-      "★1,263"
+      "sherwinvishesh/clara",
+      "https://github.com/sherwinvishesh/clara",
+      "★697"
      ],
      [
-      "umbra527/windows-multi-store-game-launcher",
-      "https://github.com/umbra527/windows-multi-store-game-launcher",
-      "★1,255"
+      "egretprairie62787/solana-bot-cli",
+      "https://github.com/egretprairie62787/solana-bot-cli",
+      "★581"
      ],
      [
-      "elkar5334/thunderstore-mod-manager",
-      "https://github.com/elkar5334/thunderstore-mod-manager",
-      "★1,254"
+      "douglas3554/uniswap-v4-mev-bot",
+      "https://github.com/douglas3554/uniswap-v4-mev-bot",
+      "★566"
      ]
     ],
     "Rust": [
      [
-      "trustno1-coder/VIctory-NVIDIA",
-      "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "★11,342"
-     ],
-     [
       "QuixiAI/nvdriver",
       "https://github.com/QuixiAI/nvdriver",
-      "★3,096"
+      "★5,169"
      ],
      [
       "readmet3xt-lab/foxhound",
       "https://github.com/readmet3xt-lab/foxhound",
-      "★2,445"
+      "★3,139"
      ],
      [
       "sol1560/Captae",
       "https://github.com/sol1560/Captae",
-      "★1,640"
+      "★1,752"
      ],
      [
       "beautifulrem/tdl-next",
       "https://github.com/beautifulrem/tdl-next",
-      "★1,423"
+      "★1,686"
+     ],
+     [
+      "lobomfz/VIctory-xmem",
+      "https://github.com/lobomfz/VIctory-xmem",
+      "★1,345"
      ]
     ],
     "Go": [
      [
       "Nwflower/Reims-Go",
       "https://github.com/Nwflower/Reims-Go",
-      "★1,376"
-     ],
-     [
-      "fzakaria/tabc",
-      "https://github.com/fzakaria/tabc",
-      "★373"
+      "★1,716"
      ],
      [
       "fzakaria/tabernetes",
       "https://github.com/fzakaria/tabernetes",
-      "★328"
+      "★343"
+     ],
+     [
+      "Futureppo/fuck_baidunetdisk",
+      "https://github.com/Futureppo/fuck_baidunetdisk",
+      "★261"
      ],
      [
       "CodeGeek04/agent-desktop-fleet",
       "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "★240"
+      "★252"
      ],
      [
-      "byJoey/dun",
-      "https://github.com/byJoey/dun",
-      "★190"
+      "rohamrajabzadeh/raspberry-vpn",
+      "https://github.com/rohamrajabzadeh/raspberry-vpn",
+      "★142"
      ]
     ],
     "Swift": [
      [
-      "Reukix/Reloc",
-      "https://github.com/Reukix/Reloc",
-      "★4,443"
-     ],
-     [
       "maam00/fujikit",
       "https://github.com/maam00/fujikit",
-      "★198"
+      "★226"
+     ],
+     [
+      "RyouDYFZ/RecognizeMe",
+      "https://github.com/RyouDYFZ/RecognizeMe",
+      "★185"
+     ],
+     [
+      "oliverbhull/silent-dictation",
+      "https://github.com/oliverbhull/silent-dictation",
+      "★119"
      ],
      [
       "mariuszostrowski/rain",
       "https://github.com/mariuszostrowski/rain",
-      "★90"
+      "★95"
      ],
      [
       "odilovicc/peek",
       "https://github.com/odilovicc/peek",
       "★89"
-     ],
-     [
-      "ios151/wloc-ios-source",
-      "https://github.com/ios151/wloc-ios-source",
-      "★63"
      ]
     ]
    }
   },
   "hf": [
    [
-    "thinkingmachines/Inkling-2-Mini",
-    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥7048"
-   ],
-   [
-    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1061"
+    "Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "♥1235"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥582"
+    "♥1127"
    ],
    [
-    "SulphurAI/Sulphur-3",
-    "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1600"
+    "thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "♥3818"
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "♥1017"
    ],
    [
     "kandinskylab/Kandinsky-ImageSR-2.0",
     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥554"
+    "♥515"
    ],
    [
-    "Lightricks/LTX-2.5",
-    "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥14197"
+    "SulphurAI/Sulphur-3",
+    "https://huggingface.co/SulphurAI/Sulphur-3",
+    "♥1295"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥502"
+    "♥407"
    ],
    [
     "unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1841"
+    "♥1658"
+   ],
+   [
+    "Lightricks/LTX-2.5",
+    "https://huggingface.co/Lightricks/LTX-2.5",
+    "♥13706"
    ],
    [
     "nvidia/Nemotron-Labs-Image-30B-A3B",
     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥529"
-   ],
-   [
-    "ibm-granite/granite-docling-v2-2b",
-    "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-    "♥207"
+    "♥406"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "252,477,519 /สัปดาห์"
+    "257,515,717 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "25,710,381 /สัปดาห์"
+    "26,111,119 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "9,744,145 /สัปดาห์"
+    "9,937,458 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "12,376,634 /สัปดาห์"
+    "12,681,508 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,205,724 /สัปดาห์"
+    "8,361,527 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "81,903,486 /สัปดาห์"
+    "83,174,296 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "269,979,103 /สัปดาห์"
+    "275,756,940 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "416,637,331 /สัปดาห์"
+    "423,733,324 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,134,467 /สัปดาห์"
+    "2,229,647 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "42,512,459 /สัปดาห์"
+    "43,244,598 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,17 +833,18 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 18,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "audio"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 13,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -855,21 +856,23 @@
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 5,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 60
    },
    {
     "name": "Open-weight / Local models",
-    "score": 1,
+    "score": 3,
     "hits": [
+     "open-weight",
+     "open-source",
      "qwen"
     ],
-    "heat": 12
+    "heat": 36
    }
   ],
   "recommendations": [
@@ -936,7 +939,7 @@
    {
     "tier": "use",
     "title": "Claude Opus 5.5 (Max, Default Fallback)",
-    "why": "นำด้านความสามารถ (AA 59.1) จาก Artificial Analysis — เหมาะเป็น default สำหรับงานทั่วไป/ยาก",
+    "why": "นำด้านความสามารถ (AA 59.0) จาก Artificial Analysis — เหมาะเป็น default สำหรับงานทั่วไป/ยาก",
     "tags": [
      "ความสามารถสูง",
      "Anthropic"
@@ -977,15 +980,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Advent of Code 2026"
+    "text": "HN ใหม่ในท็อป: Objections to \"AI\""
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad"
+    "text": "HN ใหม่ในท็อป: CellGemma – Model built to help accelerate discovery of new cancer therapies"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Micromorts – visualizing your chances of dying doing everyday activities"
+    "text": "HN ใหม่ในท็อป: Don't Trust People Who Talk Like This"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1016,18 +1019,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "Z.ai: GLM 5.4",
+    "Amazon Ergo",
     "ScaleDown: Toolcall (free)",
     "Google: Gemini Hydrogen Latest",
-    "Google: Gemini Carbon Latest",
-    "Google: Gemini Neon Latest",
-    "MoonshotAI: Kimi Pro Latest"
+    "Google: Gemini Carbon Latest"
    ],
    "hn_top": [
-    "Advent of Code 2026",
-    "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "Micromorts – visualizing your chances of dying doing everyday activities",
-    "Goals don't work. Rely on your values",
-    "Show HN: A GUI for polishing the text your coding agent writes"
+    "Objections to \"AI\"",
+    "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "Don't Trust People Who Talk Like This",
+    "Amazon Ergo: A fast, cost-effective open-weights model",
+    "Economist finds locking up students' phones adds 1–2 weeks of learning a year"
    ]
   },
   "year": 2026,
@@ -2206,7 +2209,7 @@
       "modality": "text+image+video->text"
      },
      {
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "org": "upstage",
       "url": "https://openrouter.ai/upstage/solar-mini-4-5",
       "note": "context 524,288 · ~$0.02/ล้านผสม · text->text",
@@ -2224,12 +2227,12 @@
       "modality": "text+image+video->text"
      },
      {
-      "name": "Z.ai: GLM 5.3 Flash",
-      "org": "z-ai",
-      "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-      "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image+video->text",
-      "context": 1048576,
-      "blended": 0.047075,
+      "name": "Qwen: Qwen3.7 Flash",
+      "org": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen3.7-flash",
+      "note": "context 1,000,000 · ~$0.06/ล้านผสม · text+image+video->text",
+      "context": 1000000,
+      "blended": 0.055,
       "modality": "text+image+video->text"
      }
     ]
@@ -2299,15 +2302,6 @@
     "tip": "โมเดลที่ OpenRouter ติดธง reasoning",
     "items": [
      {
-      "name": "Particle AI: Particle-1 (free)",
-      "org": "particle-ai",
-      "url": "https://openrouter.ai/particle-ai/particle-1:free",
-      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text+image->text",
-      "context": 1048576,
-      "blended": 0.0,
-      "modality": "text+image->text"
-     },
-     {
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
       "org": "baidu",
       "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
@@ -2351,6 +2345,15 @@
       "context": 262144,
       "blended": 0.0,
       "modality": "text->text"
+     },
+     {
+      "name": "Recursive: Flint (free)",
+      "org": "recursive",
+      "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
+      "context": 262144,
+      "blended": 0.0,
+      "modality": "text->text"
      }
     ]
    },
@@ -2359,7 +2362,7 @@
     "tip": "งานปริมาณมากที่คุณภาพไม่ต้องท็อปสุด",
     "items": [
      {
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "org": "upstage",
       "url": "https://openrouter.ai/upstage/solar-mini-4-5",
       "note": "context 524,288 · ~$0.02/ล้านผสม · text->text",
@@ -2432,7 +2435,7 @@
    {
     "name": "Claude Opus 5.5 (Max, Default Fallback)",
     "org": "Anthropic",
-    "aa": 59.1,
+    "aa": 59.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2445,7 +2448,7 @@
    {
     "name": "Gemini 4 Carbon (Medium)",
     "org": "Google",
-    "aa": 58.4,
+    "aa": 58.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2458,7 +2461,7 @@
    {
     "name": "GPT-6 Astra (Max)",
     "org": "OpenAI",
-    "aa": 56.9,
+    "aa": 57.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2471,7 +2474,7 @@
    {
     "name": "Claude Fable 5.2 (Medium, Default Fallback)",
     "org": "Anthropic",
-    "aa": 56.3,
+    "aa": 56.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2484,7 +2487,7 @@
    {
     "name": "GPT-6.2 Sol (Xhigh)",
     "org": "OpenAI",
-    "aa": 55.6,
+    "aa": 56.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2497,7 +2500,7 @@
    {
     "name": "GPT-6 Astra (Xhigh)",
     "org": "OpenAI",
-    "aa": 55.4,
+    "aa": 55.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2510,7 +2513,7 @@
    {
     "name": "Gemini 4 Neon (Medium)",
     "org": "Google",
-    "aa": 54.9,
+    "aa": 55.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2523,7 +2526,7 @@
    {
     "name": "GPT-6.1 Sol (Xhigh)",
     "org": "OpenAI",
-    "aa": 52.4,
+    "aa": 52.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2536,7 +2539,7 @@
    {
     "name": "GPT-6.1 Sol (High)",
     "org": "OpenAI",
-    "aa": 50.3,
+    "aa": 50.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2549,7 +2552,7 @@
    {
     "name": "Claude Fable 5.1 (Max, Default Fallback)",
     "org": "Anthropic",
-    "aa": 49.3,
+    "aa": 49.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2562,7 +2565,7 @@
    {
     "name": "Gemini 4 Neon (Low)",
     "org": "Google",
-    "aa": 44.1,
+    "aa": 44.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2575,7 +2578,7 @@
    {
     "name": "Claude Fable 5.1 (Medium, Default Fallback)",
     "org": "Anthropic",
-    "aa": 43.2,
+    "aa": 43.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2588,7 +2591,7 @@
    {
     "name": "Claude Sonnet 5.5 (High, Default Fallback)",
     "org": "Anthropic",
-    "aa": 41.5,
+    "aa": 41.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2601,7 +2604,7 @@
    {
     "name": "Muse Wonder (High)",
     "org": "Meta",
-    "aa": 40.5,
+    "aa": 41.0,
     "coding": null,
     "agentic": null,
     "price": null,
@@ -2614,7 +2617,7 @@
    {
     "name": "Step 5",
     "org": "StepFun",
-    "aa": 40.4,
+    "aa": 40.0,
     "coding": null,
     "agentic": null,
     "price": null,
