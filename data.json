@@ -1,58 +1,59 @@
 {
- "updated": "2026-12-02T15:07+00:00",
+ "updated": "2026-12-03T17:17+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "lm": {
-   "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "ok": false,
+   "time": "2026-12-03T17:17+00:00",
+   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "dims": {
-   "ok": true,
-   "time": "2026-12-02T15:07+00:00",
-   "msg": "8 boards"
+   "ok": false,
+   "time": "2026-12-03T17:17+00:00",
+   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-02T15:07+00:00"
+   "time": "2026-12-03T17:17+00:00"
   }
  },
  "tables": [
@@ -188,10 +189,68 @@
    ]
   },
   {
+   "id": "lm",
+   "tab": "LMArena",
+   "title": "LMArena Text: ความชอบของผู้ใช้จริง",
+   "date": "ข้อมูลวันที่ 2026-11-22",
+   "why": "ผู้ใช้เปรียบเทียบคำตอบของสองโมเดลแบบไม่รู้ชื่อแล้วโหวต สะท้อนว่าคนชอบคำตอบแบบไหนจริง",
+   "items": [
+    [
+     "Gemini 4 Carbon (High)",
+     "1539",
+     "google",
+     "โหวต/สังเกต ~4,255",
+     100
+    ],
+    [
+     "Gemini 4 Argon (High)",
+     "1528",
+     "google",
+     "โหวต/สังเกต ~28,856",
+     99
+    ],
+    [
+     "Gemini 4 Neon (High)",
+     "1523",
+     "google",
+     "โหวต/สังเกต ~5,611",
+     99
+    ],
+    [
+     "Claude Opus 5.5 (High)",
+     "1514",
+     "anthropic",
+     "โหวต/สังเกต ~18,959",
+     98
+    ],
+    [
+     "Claude Fable 5.1 (Max)",
+     "1512",
+     "anthropic",
+     "โหวต/สังเกต ~22,920",
+     98
+    ],
+    [
+     "Claude Opus 5 (Max)",
+     "1506",
+     "anthropic",
+     "โหวต/สังเกต ~35,495",
+     98
+    ]
+   ],
+   "note": "ดูแท็บมิติโมเดล สำหรับ WebDev / Agent / Vision / Search แยกตามงาน",
+   "src": [
+    [
+     "LMArena leaderboard dataset (CC BY 4.0)",
+     "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+    ]
+   ]
+  },
+  {
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-02",
+   "date": "ดึงเมื่อ 2026-12-03",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -251,68 +310,25 @@
      "https://artificialanalysis.ai/"
     ]
    ]
-  },
-  {
-   "id": "lm",
-   "tab": "LMArena",
-   "title": "LMArena Text: ความชอบของผู้ใช้จริง",
-   "date": "ข้อมูลวันที่ 2026-11-22",
-   "why": "ผู้ใช้เปรียบเทียบคำตอบของสองโมเดลแบบไม่รู้ชื่อแล้วโหวต สะท้อนว่าคนชอบคำตอบแบบไหนจริง",
-   "items": [
-    [
-     "Gemini 4 Carbon (High)",
-     "1539",
-     "google",
-     "โหวต/สังเกต ~4,255",
-     100
-    ],
-    [
-     "Gemini 4 Argon (High)",
-     "1528",
-     "google",
-     "โหวต/สังเกต ~28,856",
-     99
-    ],
-    [
-     "Gemini 4 Neon (High)",
-     "1523",
-     "google",
-     "โหวต/สังเกต ~5,611",
-     99
-    ],
-    [
-     "Claude Opus 5.5 (High)",
-     "1514",
-     "anthropic",
-     "โหวต/สังเกต ~18,959",
-     98
-    ],
-    [
-     "Claude Fable 5.1 (Max)",
-     "1512",
-     "anthropic",
-     "โหวต/สังเกต ~22,920",
-     98
-    ],
-    [
-     "Claude Opus 5 (Max)",
-     "1506",
-     "anthropic",
-     "โหวต/สังเกต ~35,495",
-     98
-    ]
-   ],
-   "note": "ดูแท็บมิติโมเดล สำหรับ WebDev / Agent / Vision / Search แยกตามงาน",
-   "src": [
-    [
-     "LMArena leaderboard dataset (CC BY 4.0)",
-     "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
-    ]
-   ]
   }
  ],
  "live": {
   "or": [
+   [
+    "MiniMax: MiniMax M4",
+    "https://openrouter.ai/minimax/minimax-m4",
+    "2026-12-03 · context 1,000,000 · $0.80 / $3.10 ต่อล้าน tokens"
+   ],
+   [
+    "Recursive: Flint Latest (free)",
+    "https://openrouter.ai/~recursive/flint-latest:free",
+    "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
+   [
+    "Recursive: Flint 1.1 (free)",
+    "https://openrouter.ai/recursive/flint-v1.1:free",
+    "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
    [
     "Z.ai: GLM 5.4",
     "https://openrouter.ai/z-ai/glm-5.4",
@@ -347,83 +363,68 @@
     "MoonshotAI: Kimi Pro Latest",
     "https://openrouter.ai/~moonshotai/kimi-pro-latest",
     "2026-11-30 · context 1,048,576 · $0.24 / $8.15 ต่อล้าน tokens"
-   ],
-   [
-    "StepFun: Step 5",
-    "https://openrouter.ai/stepfun/step-5",
-    "2026-11-30 · context 1,000,000 · $1.00 / $2.70 ต่อล้าน tokens"
-   ],
-   [
-    "inclusionAI: LingSante 3.1 Air VL",
-    "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
-    "2026-11-26 · context 131,072 · $0.06 / $0.18 ต่อล้าน tokens"
-   ],
-   [
-    "inclusionAI: Ling 3.2 Air",
-    "https://openrouter.ai/inclusionai/ling-3.2-air",
-    "2026-11-25 · context 262,144 · $0.50 / $1.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Objections to \"AI\"",
-    "https://eugenrochko.com/robots",
-    "124 คะแนน"
+    "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "https://www.grilled.media/feed-a-bee/",
+    "322 คะแนน"
    ],
    [
-    "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "https://deepmind.google/models/gemma/cellgemma/",
-    "376 คะแนน"
+    "Cloudflare will be fully post-quantum in 2027",
+    "https://blog.cloudflare.com/project-quantum-leap/",
+    "500 คะแนน"
    ],
    [
-    "Don't Trust People Who Talk Like This",
-    "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "328 คะแนน"
+    "Laravel for COBOL",
+    "https://github.com/pihedy/laravel-cobol",
+    "66 คะแนน"
    ],
    [
-    "Amazon Ergo: A fast, cost-effective open-weights model",
-    "https://www.aboutamazon.com/amazon-ergo",
-    "1651 คะแนน"
+    "How Far Behind Are Open-Weight Models?",
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "54 คะแนน"
    ],
    [
-    "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
-    "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-    "55 คะแนน"
+    "Introducing MiniMax M4",
+    "https://github.com/MiniMax-AI/MiniMax-M4",
+    "85 คะแนน"
    ],
    [
-    "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-    "6 คะแนน"
+    "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+    "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+    "41 คะแนน"
    ],
    [
-    "The Bitter Lesson Ate Your AI Factory",
-    "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-    "182 คะแนน"
+    "Transferring Human Thoughts into Qwen",
+    "https://ruxytrace.com/research/thought-transfer/",
+    "119 คะแนน"
    ],
    [
-    "TinyGo 0.45.0",
-    "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-    "252 คะแนน"
+    "I wish we’d stop talking about how we’re going to cure cancer",
+    "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+    "1024 คะแนน"
    ],
    [
-    "Advent of Code 2026",
-    "https://adventofcode.com/",
-    "623 คะแนน"
+    "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "https://github.com/giovantenne/nixorium",
+    "39 คะแนน"
    ],
    [
-    "OpenMono: The open-source mono font",
-    "https://openmono.com/",
-    "283 คะแนน"
+    "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+    "https://playground.archlang.uk/",
+    "82 คะแนน"
    ],
    [
-    "Code-driven AI illustrations are more useful than images from image models",
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "347 คะแนน"
+    "Anatomy of an AI Kill Chain",
+    "https://ai-killchain.airwars.org",
+    "453 คะแนน"
    ],
    [
-    "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-    "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-    "1 คะแนน"
+    "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "185 คะแนน"
    ]
   ],
   "gh": {
@@ -431,188 +432,188 @@
     [
      "QuixiAI/nvdriver",
      "https://github.com/QuixiAI/nvdriver",
-     "★5,169 Rust"
+     "★6,155 Rust"
     ],
     [
-     "gary23w/f-ck_data_brokers",
-     "https://github.com/gary23w/f-ck_data_brokers",
-     "★3,937 Python"
-    ],
-    [
-     "readmet3xt-lab/foxhound",
-     "https://github.com/readmet3xt-lab/foxhound",
-     "★3,139 Rust"
-    ],
-    [
-     "sol1560/Captae",
-     "https://github.com/sol1560/Captae",
-     "★1,752 Rust"
+     "wrong-nebula/forma",
+     "https://github.com/wrong-nebula/forma",
+     "★3,857 Rust"
     ],
     [
      "Nwflower/Reims-Go",
      "https://github.com/Nwflower/Reims-Go",
-     "★1,716 Go"
+     "★2,003 Go"
     ],
     [
-     "beautifulrem/tdl-next",
-     "https://github.com/beautifulrem/tdl-next",
-     "★1,686 Rust"
+     "mxhm11cr/WSM",
+     "https://github.com/mxhm11cr/WSM",
+     "★1,986 C++"
     ],
     [
      "lobomfz/VIctory-xmem",
      "https://github.com/lobomfz/VIctory-xmem",
-     "★1,345 Rust"
-    ],
-    [
-     "DoubleGhosty/cool_fox",
-     "https://github.com/DoubleGhosty/cool_fox",
-     "★1,262 Rust"
+     "★1,761 Rust"
     ],
     [
      "Wangdev0/ebti",
      "https://github.com/Wangdev0/ebti",
-     "★1,161 TypeScript"
+     "★1,159 TypeScript"
     ],
     [
      "gokayfem/glsl-studies",
      "https://github.com/gokayfem/glsl-studies",
-     "★1,097 GLSL"
+     "★1,150 GLSL"
+    ],
+    [
+     "ZiZc3/VI-Patch",
+     "https://github.com/ZiZc3/VI-Patch",
+     "★1,142 C"
+    ],
+    [
+     "eikkapine/jaxe",
+     "https://github.com/eikkapine/jaxe",
+     "★1,086 Rust"
+    ],
+    [
+     "paipiange/uncensored-nsfw-ai-zh",
+     "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+     "★1,065 HTML"
     ]
    ],
    "by_lang": {
     "Python": [
      [
-      "gary23w/f-ck_data_brokers",
-      "https://github.com/gary23w/f-ck_data_brokers",
-      "★3,937"
-     ],
-     [
       "wespreadjam/openaeo",
       "https://github.com/wespreadjam/openaeo",
-      "★737"
+      "★783"
      ],
      [
-      "stonemillkeystone33/nsp-box-emulator-x64",
-      "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
-      "★658"
+      "Root0ne/gguf-radar",
+      "https://github.com/Root0ne/gguf-radar",
+      "★641"
      ],
      [
-      "oatraven/pro-tools-audio-x64",
-      "https://github.com/oatraven/pro-tools-audio-x64",
-      "★652"
+      "forguse/ref-to-pptx-skill",
+      "https://github.com/forguse/ref-to-pptx-skill",
+      "★547"
      ],
      [
-      "Robbyant/lingbot-map-v2",
-      "https://github.com/Robbyant/lingbot-map-v2",
-      "★633"
+      "LumineResearch/Lumine2",
+      "https://github.com/LumineResearch/Lumine2",
+      "★508"
+     ],
+     [
+      "NebuSec/ArtexPot",
+      "https://github.com/NebuSec/ArtexPot",
+      "★503"
      ]
     ],
     "TypeScript": [
      [
       "Wangdev0/ebti",
       "https://github.com/Wangdev0/ebti",
-      "★1,161"
+      "★1,159"
      ],
      [
       "antfu/img-auto-parallax",
       "https://github.com/antfu/img-auto-parallax",
-      "★714"
+      "★822"
      ],
      [
-      "sherwinvishesh/clara",
-      "https://github.com/sherwinvishesh/clara",
-      "★697"
+      "firecrawl/yoji",
+      "https://github.com/firecrawl/yoji",
+      "★537"
      ],
      [
-      "egretprairie62787/solana-bot-cli",
-      "https://github.com/egretprairie62787/solana-bot-cli",
-      "★581"
+      "tshadofr/Leila",
+      "https://github.com/tshadofr/Leila",
+      "★511"
      ],
      [
-      "douglas3554/uniswap-v4-mev-bot",
-      "https://github.com/douglas3554/uniswap-v4-mev-bot",
-      "★566"
+      "theNetworkChuck/the-burrow",
+      "https://github.com/theNetworkChuck/the-burrow",
+      "★237"
      ]
     ],
     "Rust": [
      [
       "QuixiAI/nvdriver",
       "https://github.com/QuixiAI/nvdriver",
-      "★5,169"
+      "★6,155"
      ],
      [
-      "readmet3xt-lab/foxhound",
-      "https://github.com/readmet3xt-lab/foxhound",
-      "★3,139"
-     ],
-     [
-      "sol1560/Captae",
-      "https://github.com/sol1560/Captae",
-      "★1,752"
-     ],
-     [
-      "beautifulrem/tdl-next",
-      "https://github.com/beautifulrem/tdl-next",
-      "★1,686"
+      "wrong-nebula/forma",
+      "https://github.com/wrong-nebula/forma",
+      "★3,857"
      ],
      [
       "lobomfz/VIctory-xmem",
       "https://github.com/lobomfz/VIctory-xmem",
-      "★1,345"
+      "★1,761"
+     ],
+     [
+      "eikkapine/jaxe",
+      "https://github.com/eikkapine/jaxe",
+      "★1,086"
+     ],
+     [
+      "dazacode/vilauncher",
+      "https://github.com/dazacode/vilauncher",
+      "★943"
      ]
     ],
     "Go": [
      [
       "Nwflower/Reims-Go",
       "https://github.com/Nwflower/Reims-Go",
-      "★1,716"
-     ],
-     [
-      "fzakaria/tabernetes",
-      "https://github.com/fzakaria/tabernetes",
-      "★343"
+      "★2,003"
      ],
      [
       "Futureppo/fuck_baidunetdisk",
       "https://github.com/Futureppo/fuck_baidunetdisk",
-      "★261"
+      "★745"
+     ],
+     [
+      "fzakaria/tabernetes",
+      "https://github.com/fzakaria/tabernetes",
+      "★350"
      ],
      [
       "CodeGeek04/agent-desktop-fleet",
       "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "★252"
+      "★254"
      ],
      [
-      "rohamrajabzadeh/raspberry-vpn",
-      "https://github.com/rohamrajabzadeh/raspberry-vpn",
-      "★142"
+      "Licoy/huncrow",
+      "https://github.com/Licoy/huncrow",
+      "★146"
      ]
     ],
     "Swift": [
      [
       "maam00/fujikit",
       "https://github.com/maam00/fujikit",
-      "★226"
+      "★231"
      ],
      [
       "RyouDYFZ/RecognizeMe",
       "https://github.com/RyouDYFZ/RecognizeMe",
-      "★185"
+      "★221"
      ],
      [
       "oliverbhull/silent-dictation",
       "https://github.com/oliverbhull/silent-dictation",
-      "★119"
+      "★179"
      ],
      [
-      "mariuszostrowski/rain",
-      "https://github.com/mariuszostrowski/rain",
-      "★95"
+      "TelegramMessenger/Dictator",
+      "https://github.com/TelegramMessenger/Dictator",
+      "★160"
      ],
      [
-      "odilovicc/peek",
-      "https://github.com/odilovicc/peek",
-      "★89"
+      "PyModel/verdict",
+      "https://github.com/PyModel/verdict",
+      "★118"
      ]
     ]
    }
@@ -621,104 +622,104 @@
    [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥1235"
+    "♥1895"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥1127"
+    "♥1515"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥3818"
+    "♥3974"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1017"
+    "♥1117"
    ],
    [
     "kandinskylab/Kandinsky-ImageSR-2.0",
     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥515"
-   ],
-   [
-    "SulphurAI/Sulphur-3",
-    "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1295"
+    "♥597"
    ],
    [
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥407"
-   ],
-   [
-    "unsloth/Inkling-2-Mini-GGUF",
-    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "♥1658"
+    "♥472"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13706"
+    "♥13859"
    ],
    [
-    "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "♥406"
+    "SulphurAI/Sulphur-3",
+    "https://huggingface.co/SulphurAI/Sulphur-3",
+    "♥1357"
+   ],
+   [
+    "ibm-granite/granite-docling-v2-2b",
+    "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "♥365"
+   ],
+   [
+    "google/cellgemma-e4b",
+    "https://huggingface.co/google/cellgemma-e4b",
+    "♥377"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "257,515,717 /สัปดาห์"
+    "262,073,471 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "26,111,119 /สัปดาห์"
+    "26,259,631 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "9,937,458 /สัปดาห์"
+    "10,032,233 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "12,681,508 /สัปดาห์"
+    "12,886,482 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,361,527 /สัปดาห์"
+    "8,504,827 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "83,174,296 /สัปดาห์"
+    "84,832,979 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "275,756,940 /สัปดาห์"
+    "280,768,397 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "423,733,324 /สัปดาห์"
+    "431,429,156 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,229,647 /สัปดาห์"
+    "2,236,021 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "43,244,598 /สัปดาห์"
+    "44,183,181 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,12 +834,11 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 18,
+    "score": 14,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "audio"
+     "image"
     ],
     "heat": 100
    },
@@ -869,7 +869,6 @@
     "score": 3,
     "hits": [
      "open-weight",
-     "open-source",
      "qwen"
     ],
     "heat": 36
@@ -946,15 +945,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Gemini 4 Carbon (Medium)",
-    "why": "คนชอบสูงบน LMArena (1539) แม้คะแนนทดสอบอาจไม่สูงสุด — เหมาะงานสนทนา/เขียน",
-    "tags": [
-     "user preference",
-     "Google"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -980,15 +970,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Objections to \"AI\""
+    "text": "HN ใหม่ในท็อป: Bayer's 'Feed a Bee' campaign was used to fight bee protections"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: CellGemma – Model built to help accelerate discovery of new cancer therapies"
+    "text": "HN ใหม่ในท็อป: Cloudflare will be fully post-quantum in 2027"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Don't Trust People Who Talk Like This"
+    "text": "HN ใหม่ในท็อป: Laravel for COBOL"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1019,18 +1009,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "MiniMax: MiniMax M4",
+    "Recursive: Flint Latest (free)",
+    "Recursive: Flint 1.1 (free)",
     "Z.ai: GLM 5.4",
-    "Amazon Ergo",
-    "ScaleDown: Toolcall (free)",
-    "Google: Gemini Hydrogen Latest",
-    "Google: Gemini Carbon Latest"
+    "Amazon Ergo"
    ],
    "hn_top": [
-    "Objections to \"AI\"",
-    "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "Don't Trust People Who Talk Like This",
-    "Amazon Ergo: A fast, cost-effective open-weights model",
-    "Economist finds locking up students' phones adds 1–2 weeks of learning a year"
+    "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "Cloudflare will be fully post-quantum in 2027",
+    "Laravel for COBOL",
+    "How Far Behind Are Open-Weight Models?",
+    "Introducing MiniMax M4"
    ]
   },
   "year": 2026,
@@ -2302,6 +2292,15 @@
     "tip": "โมเดลที่ OpenRouter ติดธง reasoning",
     "items": [
      {
+      "name": "Particle AI: Particle-1 (free)",
+      "org": "particle-ai",
+      "url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text+image->text",
+      "context": 1048576,
+      "blended": 0.0,
+      "modality": "text+image->text"
+     },
+     {
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
       "org": "baidu",
       "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
@@ -2338,18 +2337,9 @@
       "modality": "text->text"
      },
      {
-      "name": "LiquidAI: LFM3-1.7B (free)",
-      "org": "liquid",
-      "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
-      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
-      "context": 262144,
-      "blended": 0.0,
-      "modality": "text->text"
-     },
-     {
-      "name": "Recursive: Flint (free)",
-      "org": "recursive",
-      "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+      "name": "Recursive: Flint Latest (free)",
+      "org": "~recursive",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
       "context": 262144,
       "blended": 0.0,
@@ -2440,9 +2430,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1514,
-    "webdev_rank": 2,
-    "agent_rank": 8,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2453,9 +2443,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1539,
-    "webdev_rank": 4,
-    "agent_rank": 4,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2467,8 +2457,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 6,
-    "agent_rank": 6,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2480,8 +2470,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 1,
-    "agent_rank": 1,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2493,7 +2483,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 8,
+    "webdev_rank": null,
     "agent_rank": null,
     "new": false
    },
@@ -2506,8 +2496,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 6,
-    "agent_rank": 6,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2518,9 +2508,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1523,
-    "webdev_rank": 5,
-    "agent_rank": 3,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2557,7 +2547,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1512,
+    "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
     "new": false
@@ -2570,9 +2560,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1523,
-    "webdev_rank": 5,
-    "agent_rank": 3,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2583,7 +2573,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1512,
+    "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
     "new": false
@@ -2597,8 +2587,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 3,
-    "agent_rank": 5,
+    "webdev_rank": null,
+    "agent_rank": null,
     "new": false
    },
    {
@@ -2609,7 +2599,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1504,
+    "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
     "new": false
@@ -2645,6 +2635,6 @@
    "Muse Wonder (High)",
    "Step 5"
   ],
-  "arena_count": 8
+  "arena_count": 0
  }
 }
