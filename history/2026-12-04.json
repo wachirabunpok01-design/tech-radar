@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:39+00:00",
+ "updated": "2026-12-04T20:48+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -13,7 +13,7 @@
    "AI Agents / Tool use",
    "Open-weight / Local models",
    "Coding assistants",
-   "RAG / Knowledge"
+   "Security / Exploit awareness"
   ],
   "dim_leaders": [
    "text:Gemini 4 Carbon (High)",
@@ -26,18 +26,18 @@
    "image:GPT-Image-2.5 Sunburst"
   ],
   "or_top": [
+   "Qwen: Qwen4 35B A3B",
    "MiniMax: MiniMax M4",
    "Recursive: Flint Latest (free)",
    "Recursive: Flint 1.1 (free)",
-   "Z.ai: GLM 5.4",
-   "Amazon Ergo"
+   "Z.ai: GLM 5.4"
   ],
   "hn_top": [
-   "Intellectual Debt After Generative AI",
-   "Keeping HTTPS Connections Safe in Chrome",
-   "Future of Software Is Open Source",
-   "How I almost found the eMudhra d=4 Private Key",
-   "Memtest86 v9.10 adds NUMA support for multi-socket servers"
+   "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "Claude still falls for old jailbreak exploits",
+   "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+   "Into which trinitarian heresy hath ye fallen?",
+   "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
   ]
  },
  "trends": {
@@ -68,13 +68,11 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 7,
+    "score": 8,
     "hits": [
-     "open-weight",
-     "deepseek",
      "qwen"
     ],
-    "heat": 84
+    "heat": 96
    },
    {
     "name": "Coding assistants",
@@ -87,10 +85,10 @@
     "heat": 60
    },
    {
-    "name": "RAG / Knowledge",
+    "name": "Security / Exploit awareness",
     "score": 1,
     "hits": [
-     "rag"
+     "exploit"
     ],
     "heat": 12
    }
@@ -176,20 +174,20 @@
    },
    {
     "tier": "watch",
+    "title": "MiniMax-M4",
+    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "tags": [
+     "ใหม่ในบอร์ด",
+     "MiniMax"
+    ]
+   },
+   {
+    "tier": "watch",
     "title": "Open-weight / local models",
     "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
     "tags": [
      "open-weight",
      "local"
-    ]
-   },
-   {
-    "tier": "use",
-    "title": "Coding assistants / IDE agents",
-    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
-    "tags": [
-     "coding",
-     "devtools"
     ]
    }
   ],
@@ -198,56 +196,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00",
+   "time": "2026-12-04T20:48+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-04T09:39+00:00"
+   "time": "2026-12-04T20:48+00:00"
   }
  }
 }
