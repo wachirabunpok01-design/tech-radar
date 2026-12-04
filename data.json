@@ -1,59 +1,58 @@
 {
- "updated": "2026-12-03T17:17+00:00",
+ "updated": "2026-12-04T09:39+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "lm": {
-   "ok": false,
-   "time": "2026-12-03T17:17+00:00",
-   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
+   "ok": true,
+   "time": "2026-12-04T09:39+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "dims": {
-   "ok": false,
-   "time": "2026-12-03T17:17+00:00",
-   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
+   "ok": true,
+   "time": "2026-12-04T09:39+00:00",
+   "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-03T17:17+00:00"
+   "time": "2026-12-04T09:39+00:00"
   }
  },
  "tables": [
@@ -189,68 +188,10 @@
    ]
   },
   {
-   "id": "lm",
-   "tab": "LMArena",
-   "title": "LMArena Text: ความชอบของผู้ใช้จริง",
-   "date": "ข้อมูลวันที่ 2026-11-22",
-   "why": "ผู้ใช้เปรียบเทียบคำตอบของสองโมเดลแบบไม่รู้ชื่อแล้วโหวต สะท้อนว่าคนชอบคำตอบแบบไหนจริง",
-   "items": [
-    [
-     "Gemini 4 Carbon (High)",
-     "1539",
-     "google",
-     "โหวต/สังเกต ~4,255",
-     100
-    ],
-    [
-     "Gemini 4 Argon (High)",
-     "1528",
-     "google",
-     "โหวต/สังเกต ~28,856",
-     99
-    ],
-    [
-     "Gemini 4 Neon (High)",
-     "1523",
-     "google",
-     "โหวต/สังเกต ~5,611",
-     99
-    ],
-    [
-     "Claude Opus 5.5 (High)",
-     "1514",
-     "anthropic",
-     "โหวต/สังเกต ~18,959",
-     98
-    ],
-    [
-     "Claude Fable 5.1 (Max)",
-     "1512",
-     "anthropic",
-     "โหวต/สังเกต ~22,920",
-     98
-    ],
-    [
-     "Claude Opus 5 (Max)",
-     "1506",
-     "anthropic",
-     "โหวต/สังเกต ~35,495",
-     98
-    ]
-   ],
-   "note": "ดูแท็บมิติโมเดล สำหรับ WebDev / Agent / Vision / Search แยกตามงาน",
-   "src": [
-    [
-     "LMArena leaderboard dataset (CC BY 4.0)",
-     "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
-    ]
-   ]
-  },
-  {
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-03",
+   "date": "ดึงเมื่อ 2026-12-04",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -310,6 +251,64 @@
      "https://artificialanalysis.ai/"
     ]
    ]
+  },
+  {
+   "id": "lm",
+   "tab": "LMArena",
+   "title": "LMArena Text: ความชอบของผู้ใช้จริง",
+   "date": "ข้อมูลวันที่ 2026-11-22",
+   "why": "ผู้ใช้เปรียบเทียบคำตอบของสองโมเดลแบบไม่รู้ชื่อแล้วโหวต สะท้อนว่าคนชอบคำตอบแบบไหนจริง",
+   "items": [
+    [
+     "Gemini 4 Carbon (High)",
+     "1539",
+     "google",
+     "โหวต/สังเกต ~4,255",
+     100
+    ],
+    [
+     "Gemini 4 Argon (High)",
+     "1528",
+     "google",
+     "โหวต/สังเกต ~28,856",
+     99
+    ],
+    [
+     "Gemini 4 Neon (High)",
+     "1523",
+     "google",
+     "โหวต/สังเกต ~5,611",
+     99
+    ],
+    [
+     "Claude Opus 5.5 (High)",
+     "1514",
+     "anthropic",
+     "โหวต/สังเกต ~18,959",
+     98
+    ],
+    [
+     "Claude Fable 5.1 (Max)",
+     "1512",
+     "anthropic",
+     "โหวต/สังเกต ~22,920",
+     98
+    ],
+    [
+     "Claude Opus 5 (Max)",
+     "1506",
+     "anthropic",
+     "โหวต/สังเกต ~35,495",
+     98
+    ]
+   ],
+   "note": "ดูแท็บมิติโมเดล สำหรับ WebDev / Agent / Vision / Search แยกตามงาน",
+   "src": [
+    [
+     "LMArena leaderboard dataset (CC BY 4.0)",
+     "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+    ]
+   ]
   }
  ],
  "live": {
@@ -367,92 +366,92 @@
   ],
   "hn": [
    [
-    "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-    "https://www.grilled.media/feed-a-bee/",
-    "322 คะแนน"
+    "Intellectual Debt After Generative AI",
+    "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "131 คะแนน"
+   ],
+   [
+    "Keeping HTTPS Connections Safe in Chrome",
+    "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "224 คะแนน"
+   ],
+   [
+    "Future of Software Is Open Source",
+    "https://bexx.io/post/future-of-software-is-open-source/",
+    "71 คะแนน"
+   ],
+   [
+    "How I almost found the eMudhra d=4 Private Key",
+    "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "10 คะแนน"
+   ],
+   [
+    "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+    "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "88 คะแนน"
+   ],
+   [
+    "I quit big tech to build with AI",
+    "https://drawsolve.com/blog/building-with-ai",
+    "577 คะแนน"
+   ],
+   [
+    "How far behind are open-weight models?",
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "669 คะแนน"
+   ],
+   [
+    "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "329 คะแนน"
+   ],
+   [
+    "Rex is now available to everyone",
+    "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "866 คะแนน"
+   ],
+   [
+    "Qwen4-35B-A3B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "681 คะแนน"
+   ],
+   [
+    "Avoiding embarrassment is getting expensive",
+    "https://tornikeo.com/avoiding-embarrassment/",
+    "25 คะแนน"
    ],
    [
     "Cloudflare will be fully post-quantum in 2027",
     "https://blog.cloudflare.com/project-quantum-leap/",
-    "500 คะแนน"
-   ],
-   [
-    "Laravel for COBOL",
-    "https://github.com/pihedy/laravel-cobol",
-    "66 คะแนน"
-   ],
-   [
-    "How Far Behind Are Open-Weight Models?",
-    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "54 คะแนน"
-   ],
-   [
-    "Introducing MiniMax M4",
-    "https://github.com/MiniMax-AI/MiniMax-M4",
-    "85 คะแนน"
-   ],
-   [
-    "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-    "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-    "41 คะแนน"
-   ],
-   [
-    "Transferring Human Thoughts into Qwen",
-    "https://ruxytrace.com/research/thought-transfer/",
-    "119 คะแนน"
-   ],
-   [
-    "I wish we’d stop talking about how we’re going to cure cancer",
-    "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-    "1024 คะแนน"
-   ],
-   [
-    "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-    "https://github.com/giovantenne/nixorium",
-    "39 คะแนน"
-   ],
-   [
-    "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-    "https://playground.archlang.uk/",
-    "82 คะแนน"
-   ],
-   [
-    "Anatomy of an AI Kill Chain",
-    "https://ai-killchain.airwars.org",
-    "453 คะแนน"
-   ],
-   [
-    "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-    "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-    "185 คะแนน"
+    "849 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "QuixiAI/nvdriver",
-     "https://github.com/QuixiAI/nvdriver",
-     "★6,155 Rust"
-    ],
-    [
      "wrong-nebula/forma",
      "https://github.com/wrong-nebula/forma",
-     "★3,857 Rust"
-    ],
-    [
-     "Nwflower/Reims-Go",
-     "https://github.com/Nwflower/Reims-Go",
-     "★2,003 Go"
+     "★6,327 Rust"
     ],
     [
      "mxhm11cr/WSM",
      "https://github.com/mxhm11cr/WSM",
-     "★1,986 C++"
+     "★2,581 C++"
+    ],
+    [
+     "Nwflower/Reims-Go",
+     "https://github.com/Nwflower/Reims-Go",
+     "★2,166 Go"
     ],
     [
      "lobomfz/VIctory-xmem",
      "https://github.com/lobomfz/VIctory-xmem",
-     "★1,761 Rust"
+     "★1,946 Rust"
+    ],
+    [
+     "paipiange/uncensored-nsfw-ai-zh",
+     "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+     "★1,169 HTML"
     ],
     [
      "Wangdev0/ebti",
@@ -460,52 +459,52 @@
      "★1,159 TypeScript"
     ],
     [
-     "gokayfem/glsl-studies",
-     "https://github.com/gokayfem/glsl-studies",
-     "★1,150 GLSL"
+     "EchoStretch/kstuff-ng",
+     "https://github.com/EchoStretch/kstuff-ng",
+     "★1,072 C"
     ],
     [
-     "ZiZc3/VI-Patch",
-     "https://github.com/ZiZc3/VI-Patch",
-     "★1,142 C"
+     "luka0x12/Lyra",
+     "https://github.com/luka0x12/Lyra",
+     "★973 Python"
     ],
     [
-     "eikkapine/jaxe",
-     "https://github.com/eikkapine/jaxe",
-     "★1,086 Rust"
+     "Futureppo/fuck_baidunetdisk",
+     "https://github.com/Futureppo/fuck_baidunetdisk",
+     "★887 Go"
     ],
     [
-     "paipiange/uncensored-nsfw-ai-zh",
-     "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "★1,065 HTML"
+     "wespreadjam/openaeo",
+     "https://github.com/wespreadjam/openaeo",
+     "★877 Python"
     ]
    ],
    "by_lang": {
     "Python": [
      [
+      "luka0x12/Lyra",
+      "https://github.com/luka0x12/Lyra",
+      "★973"
+     ],
+     [
       "wespreadjam/openaeo",
       "https://github.com/wespreadjam/openaeo",
-      "★783"
-     ],
-     [
-      "Root0ne/gguf-radar",
-      "https://github.com/Root0ne/gguf-radar",
-      "★641"
-     ],
-     [
-      "forguse/ref-to-pptx-skill",
-      "https://github.com/forguse/ref-to-pptx-skill",
-      "★547"
-     ],
-     [
-      "LumineResearch/Lumine2",
-      "https://github.com/LumineResearch/Lumine2",
-      "★508"
+      "★877"
      ],
      [
       "NebuSec/ArtexPot",
       "https://github.com/NebuSec/ArtexPot",
-      "★503"
+      "★670"
+     ],
+     [
+      "LumineResearch/Lumine2",
+      "https://github.com/LumineResearch/Lumine2",
+      "★569"
+     ],
+     [
+      "forguse/ref-to-pptx-skill",
+      "https://github.com/forguse/ref-to-pptx-skill",
+      "★554"
      ]
     ],
     "TypeScript": [
@@ -517,157 +516,157 @@
      [
       "antfu/img-auto-parallax",
       "https://github.com/antfu/img-auto-parallax",
-      "★822"
-     ],
-     [
-      "firecrawl/yoji",
-      "https://github.com/firecrawl/yoji",
-      "★537"
+      "★867"
      ],
      [
       "tshadofr/Leila",
       "https://github.com/tshadofr/Leila",
-      "★511"
+      "★533"
      ],
      [
       "theNetworkChuck/the-burrow",
       "https://github.com/theNetworkChuck/the-burrow",
-      "★237"
+      "★261"
+     ],
+     [
+      "RinNguyens/vnlogos",
+      "https://github.com/RinNguyens/vnlogos",
+      "★247"
      ]
     ],
     "Rust": [
      [
-      "QuixiAI/nvdriver",
-      "https://github.com/QuixiAI/nvdriver",
-      "★6,155"
-     ],
-     [
       "wrong-nebula/forma",
       "https://github.com/wrong-nebula/forma",
-      "★3,857"
+      "★6,327"
      ],
      [
       "lobomfz/VIctory-xmem",
       "https://github.com/lobomfz/VIctory-xmem",
-      "★1,761"
+      "★1,946"
      ],
      [
-      "eikkapine/jaxe",
-      "https://github.com/eikkapine/jaxe",
-      "★1,086"
+      "finiteloop/truss",
+      "https://github.com/finiteloop/truss",
+      "★790"
      ],
      [
-      "dazacode/vilauncher",
-      "https://github.com/dazacode/vilauncher",
-      "★943"
+      "DEEIX-AI/cpui",
+      "https://github.com/DEEIX-AI/cpui",
+      "★682"
+     ],
+     [
+      "RParagon/Launcher-do-rafa",
+      "https://github.com/RParagon/Launcher-do-rafa",
+      "★465"
      ]
     ],
     "Go": [
      [
       "Nwflower/Reims-Go",
       "https://github.com/Nwflower/Reims-Go",
-      "★2,003"
+      "★2,166"
      ],
      [
       "Futureppo/fuck_baidunetdisk",
       "https://github.com/Futureppo/fuck_baidunetdisk",
-      "★745"
-     ],
-     [
-      "fzakaria/tabernetes",
-      "https://github.com/fzakaria/tabernetes",
-      "★350"
-     ],
-     [
-      "CodeGeek04/agent-desktop-fleet",
-      "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "★254"
+      "★887"
      ],
      [
       "Licoy/huncrow",
       "https://github.com/Licoy/huncrow",
-      "★146"
+      "★154"
+     ],
+     [
+      "rohamrajabzadeh/raspberry-vpn",
+      "https://github.com/rohamrajabzadeh/raspberry-vpn",
+      "★145"
+     ],
+     [
+      "minhdevtry/agy-byom",
+      "https://github.com/minhdevtry/agy-byom",
+      "★125"
      ]
     ],
     "Swift": [
      [
       "maam00/fujikit",
       "https://github.com/maam00/fujikit",
-      "★231"
+      "★232"
      ],
      [
       "RyouDYFZ/RecognizeMe",
       "https://github.com/RyouDYFZ/RecognizeMe",
-      "★221"
-     ],
-     [
-      "oliverbhull/silent-dictation",
-      "https://github.com/oliverbhull/silent-dictation",
-      "★179"
+      "★227"
      ],
      [
       "TelegramMessenger/Dictator",
       "https://github.com/TelegramMessenger/Dictator",
-      "★160"
+      "★207"
      ],
      [
-      "PyModel/verdict",
-      "https://github.com/PyModel/verdict",
-      "★118"
+      "oliverbhull/silent-dictation",
+      "https://github.com/oliverbhull/silent-dictation",
+      "★186"
+     ],
+     [
+      "Amagicsoft-NTFS/NTFS-for-Mac",
+      "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac",
+      "★130"
      ]
     ]
    }
   },
   "hf": [
    [
+    "Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "♥2559"
+   ],
+   [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥1895"
+    "♥2101"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥1515"
+    "♥1679"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥3974"
+    "♥4079"
+   ],
+   [
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥728"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1117"
+    "♥1188"
    ],
    [
     "kandinskylab/Kandinsky-ImageSR-2.0",
     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥597"
-   ],
-   [
-    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "♥472"
+    "♥676"
    ],
    [
     "Lightricks/LTX-2.5",
     "https://huggingface.co/Lightricks/LTX-2.5",
-    "♥13859"
-   ],
-   [
-    "SulphurAI/Sulphur-3",
-    "https://huggingface.co/SulphurAI/Sulphur-3",
-    "♥1357"
+    "♥13971"
    ],
    [
     "ibm-granite/granite-docling-v2-2b",
     "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-    "♥365"
+    "♥442"
    ],
    [
     "google/cellgemma-e4b",
     "https://huggingface.co/google/cellgemma-e4b",
-    "♥377"
+    "♥445"
    ]
   ],
   "npm": [
@@ -724,6 +723,11 @@
   ],
   "kev": [
    [
+    "CVE-2026-87887 Acronis Acronis Backup",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+    "เพิ่มเมื่อ 2026-12-03"
+   ],
+   [
     "CVE-2026-125160 TYPO3 TYPO3 CMS",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
     "เพิ่มเมื่อ 2026-11-30"
@@ -766,11 +770,6 @@
    [
     "CVE-2023-25914 Danfoss AK-SM 800A Series",
     "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
-    "เพิ่มเมื่อ 2026-11-25"
-   ],
-   [
-    "CVE-2023-25915 Danfoss AK-SM 800A Series",
-    "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
     "เพิ่มเมื่อ 2026-11-25"
    ]
   ],
@@ -830,7 +829,7 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
@@ -844,7 +843,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -853,6 +852,16 @@
      "mcp"
     ],
     "heat": 100
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 7,
+    "hits": [
+     "open-weight",
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 84
    },
    {
     "name": "Coding assistants",
@@ -865,13 +874,12 @@
     "heat": 60
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 3,
+    "name": "RAG / Knowledge",
+    "score": 1,
     "hits": [
-     "open-weight",
-     "qwen"
+     "rag"
     ],
-    "heat": 36
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -887,7 +895,7 @@
    },
    {
     "tier": "use",
-    "title": "Claude Fable 5.2 (xHigh) · WebDev",
+    "title": "Claude Opus 5.5 (Max) · WebDev",
     "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend",
     "tags": [
      "WebDev",
@@ -945,21 +953,30 @@
     ]
    },
    {
+    "tier": "watch",
+    "title": "Gemini 4 Carbon (Medium)",
+    "why": "คนชอบสูงบน LMArena (1539) แม้คะแนนทดสอบอาจไม่สูงสุด — เหมาะงานสนทนา/เขียน",
+    "tags": [
+     "user preference",
+     "Google"
+    ]
+   },
+   {
+    "tier": "watch",
+    "title": "Open-weight / local models",
+    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
+    "tags": [
+     "open-weight",
+     "local"
+    ]
+   },
+   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
     "tags": [
      "coding",
      "devtools"
-    ]
-   },
-   {
-    "tier": "caution",
-    "title": "CVE-2026-125160 TYPO3 TYPO3 CMS",
-    "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
-    "tags": [
-     "security",
-     "KEV"
     ]
    }
   ],
@@ -969,19 +986,27 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Bayer's 'Feed a Bee' campaign was used to fight bee protections"
+    "kind": "theme_up",
+    "text": "ธีมขึ้นแรง: RAG / Knowledge"
+   },
+   {
+    "kind": "dim",
+    "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Fable 5.2 (xHigh) → Claude Opus 5.5 (Max)"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Cloudflare will be fully post-quantum in 2027"
+    "text": "HN ใหม่ในท็อป: Intellectual Debt After Generative AI"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Laravel for COBOL"
+    "text": "HN ใหม่ในท็อป: Keeping HTTPS Connections Safe in Chrome"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Future of Software Is Open Source"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 5 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -995,12 +1020,13 @@
    "themes": [
     "Multimodal",
     "AI Agents / Tool use",
+    "Open-weight / Local models",
     "Coding assistants",
-    "Open-weight / Local models"
+    "RAG / Knowledge"
    ],
    "dim_leaders": [
     "text:Gemini 4 Carbon (High)",
-    "webdev:Claude Fable 5.2 (xHigh)",
+    "webdev:Claude Opus 5.5 (Max)",
     "agent:Claude Fable 5.2 (Max)",
     "vision:Claude Fable 5 (High)",
     "search:Amazon-Web-Search-Agent",
@@ -1016,18 +1042,18 @@
     "Amazon Ergo"
    ],
    "hn_top": [
-    "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-    "Cloudflare will be fully post-quantum in 2027",
-    "Laravel for COBOL",
-    "How Far Behind Are Open-Weight Models?",
-    "Introducing MiniMax M4"
+    "Intellectual Debt After Generative AI",
+    "Keeping HTTPS Connections Safe in Chrome",
+    "Future of Software Is Open Source",
+    "How I almost found the eMudhra d=4 Private Key",
+    "Memtest86 v9.10 adds NUMA support for multi-socket servers"
    ]
   },
   "year": 2026,
   "schema": 3
  },
  "dimensions": {
-  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→Gemini 4 Carbon (High), WebDev→Claude Fable 5.2 (xHigh), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
+  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→Gemini 4 Carbon (High), WebDev→Claude Opus 5.5 (Max), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
   "boards": [
    {
     "id": "text",
@@ -1146,104 +1172,104 @@
     "use": "เขียนเว็บ, UI, frontend",
     "tip": "เน้นงานสร้างเว็บและโค้ดหน้าบ้าน — สำคัญถ้าคุณใช้ AI ช่วยเขียนแอป",
     "score_kind": "elo",
-    "date": "2026-11-23",
-    "leader": "Claude Fable 5.2 (xHigh)",
+    "date": "2026-12-02",
+    "leader": "Claude Opus 5.5 (Max)",
     "items": [
      {
       "rank": 1,
-      "name": "Claude Fable 5.2 (xHigh)",
+      "name": "Claude Opus 5.5 (Max)",
       "org": "anthropic",
-      "score": 1821.6543300273584,
-      "votes": 2159,
-      "date": "2026-11-23",
+      "score": 1817.3729895651677,
+      "votes": 5627,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1822",
+      "score_label": "1817",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~2,159"
+      "meta": "โหวต/สังเกต ~5,627"
      },
      {
       "rank": 2,
-      "name": "Claude Opus 5.5 (Max)",
+      "name": "Claude Fable 5.2 (xHigh)",
       "org": "anthropic",
-      "score": 1820.352133915408,
-      "votes": 5121,
-      "date": "2026-11-23",
+      "score": 1816.1966597943356,
+      "votes": 2669,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1820",
+      "score_label": "1816",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~5,121"
+      "meta": "โหวต/สังเกต ~2,669"
      },
      {
       "rank": 3,
       "name": "Claude Sonnet 5.5 (xHigh)",
       "org": "anthropic",
-      "score": 1772.644765547574,
-      "votes": 6973,
-      "date": "2026-11-23",
+      "score": 1771.4743271700327,
+      "votes": 7590,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1773",
+      "score_label": "1771",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~6,973"
+      "meta": "โหวต/สังเกต ~7,590"
      },
      {
       "rank": 4,
-      "name": "Gemini 4 Carbon (High)",
-      "org": "google",
-      "score": 1768.9772706074991,
-      "votes": 2091,
-      "date": "2026-11-23",
+      "name": "GPT-6.2 Astra (Max)",
+      "org": "openai",
+      "score": 1769.7594767844737,
+      "votes": 2993,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1769",
+      "score_label": "1770",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~2,091"
+      "meta": "โหวต/สังเกต ~2,993"
      },
      {
       "rank": 5,
-      "name": "Gemini 4 Neon (xHigh)",
-      "org": "google",
-      "score": 1765.2738702758857,
-      "votes": 2308,
-      "date": "2026-11-23",
+      "name": "GPT-6 Astra (Max)",
+      "org": "openai",
+      "score": 1763.3150649117954,
+      "votes": 10161,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1765",
+      "score_label": "1763",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~2,308"
+      "meta": "โหวต/สังเกต ~10,161"
      },
      {
       "rank": 6,
-      "name": "GPT-6 Astra (Max)",
-      "org": "openai",
-      "score": 1763.6447154168923,
-      "votes": 9541,
-      "date": "2026-11-23",
+      "name": "Gemini 4 Carbon (High)",
+      "org": "google",
+      "score": 1759.7309907573951,
+      "votes": 3499,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1764",
+      "score_label": "1760",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~9,541"
+      "meta": "โหวต/สังเกต ~3,499"
      },
      {
       "rank": 7,
-      "name": "GPT-6.2 Astra (Max)",
-      "org": "openai",
-      "score": 1760.6727670955838,
-      "votes": 2170,
-      "date": "2026-11-23",
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "score": 1757.241426952389,
+      "votes": 3619,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1761",
+      "score_label": "1757",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~2,170"
+      "meta": "โหวต/สังเกต ~3,619"
      },
      {
       "rank": 8,
       "name": "GPT-6.2 Sol (Max)",
       "org": "openai",
-      "score": 1754.823285761312,
-      "votes": 2336,
-      "date": "2026-11-23",
+      "score": 1750.7723841336506,
+      "votes": 3162,
+      "date": "2026-12-02",
       "license": "Proprietary",
-      "score_label": "1755",
+      "score_label": "1751",
       "bar": 96,
-      "meta": "โหวต/สังเกต ~2,336"
+      "meta": "โหวต/สังเกต ~3,162"
      }
     ]
    },
@@ -1255,104 +1281,104 @@
     "use": "agent, tool-calling, automation",
     "tip": "วัดผลงาน agent จริง (ไม่ใช่แค่ chat) — ดูถ้าทำระบบ agent / IDE agent",
     "score_kind": "ratio",
-    "date": "2026-11-22",
+    "date": "2026-12-03",
     "leader": "Claude Fable 5.2 (Max)",
     "items": [
      {
       "rank": 1,
       "name": "Claude Fable 5.2 (Max)",
       "org": "anthropic",
-      "score": 0.27443718394748495,
-      "votes": 2888793,
-      "date": "2026-11-22",
+      "score": 0.3345974560884699,
+      "votes": 399505,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "27.4%",
+      "score_label": "33.5%",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~2,888,793"
+      "meta": "โหวต/สังเกต ~399,505"
      },
      {
       "rank": 2,
       "name": "Claude Opus 5.5 (Max)",
       "org": "anthropic",
-      "score": 0.19117186195772867,
-      "votes": 2733427,
-      "date": "2026-11-22",
+      "score": 0.2500474410385211,
+      "votes": 382122,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "19.1%",
-      "bar": 70,
-      "meta": "โหวต/สังเกต ~2,733,427"
+      "score_label": "25.0%",
+      "bar": 75,
+      "meta": "โหวต/สังเกต ~382,122"
      },
      {
       "rank": 3,
-      "name": "Gemini 4 Neon (High)",
+      "name": "Gemini 4 Neon (xHigh)",
       "org": "google",
-      "score": 0.18288671775196863,
-      "votes": 898906,
-      "date": "2026-11-22",
+      "score": 0.21257800764589974,
+      "votes": 226640,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "18.3%",
-      "bar": 67,
-      "meta": "โหวต/สังเกต ~898,906"
+      "score_label": "21.3%",
+      "bar": 64,
+      "meta": "โหวต/สังเกต ~226,640"
      },
      {
       "rank": 4,
       "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 0.16127062430229325,
-      "votes": 10125022,
-      "date": "2026-11-22",
+      "score": 0.20449243005213516,
+      "votes": 1094126,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "16.1%",
-      "bar": 59,
-      "meta": "โหวต/สังเกต ~10,125,022"
+      "score_label": "20.4%",
+      "bar": 61,
+      "meta": "โหวต/สังเกต ~1,094,126"
      },
      {
       "rank": 5,
-      "name": "Claude Sonnet 5.5 (Max)",
-      "org": "anthropic",
-      "score": 0.15207838017752168,
-      "votes": 1355103,
-      "date": "2026-11-22",
+      "name": "GPT-6 Astra (Max)",
+      "org": "openai",
+      "score": 0.182629036514823,
+      "votes": 129794,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "15.2%",
+      "score_label": "18.3%",
       "bar": 55,
-      "meta": "โหวต/สังเกต ~1,355,103"
+      "meta": "โหวต/สังเกต ~129,794"
      },
      {
       "rank": 6,
-      "name": "GPT-6 Astra (Max)",
-      "org": "openai",
-      "score": 0.14644819839682002,
-      "votes": 1447376,
-      "date": "2026-11-22",
+      "name": "Claude Sonnet 5.5 (Max)",
+      "org": "anthropic",
+      "score": 0.1799418406469069,
+      "votes": 195265,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "14.6%",
-      "bar": 53,
-      "meta": "โหวต/สังเกต ~1,447,376"
+      "score_label": "18.0%",
+      "bar": 54,
+      "meta": "โหวต/สังเกต ~195,265"
      },
      {
       "rank": 7,
-      "name": "GPT-6.2 Astra (Max)",
-      "org": "openai",
-      "score": 0.1391246491333556,
-      "votes": 1232954,
-      "date": "2026-11-22",
+      "name": "Claude Opus 5.5 (High)",
+      "org": "anthropic",
+      "score": 0.17666154091703526,
+      "votes": 1018275,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "13.9%",
-      "bar": 51,
-      "meta": "โหวต/สังเกต ~1,232,954"
+      "score_label": "17.7%",
+      "bar": 53,
+      "meta": "โหวต/สังเกต ~1,018,275"
      },
      {
       "rank": 8,
-      "name": "Claude Opus 5.5 (High)",
+      "name": "Claude Fable 5.1 (Max)",
       "org": "anthropic",
-      "score": 0.1386088676462861,
-      "votes": 6482858,
-      "date": "2026-11-22",
+      "score": 0.17147184915268868,
+      "votes": 232479,
+      "date": "2026-12-03",
       "license": "Proprietary",
-      "score_label": "13.9%",
+      "score_label": "17.1%",
       "bar": 51,
-      "meta": "โหวต/สังเกต ~6,482,858"
+      "meta": "โหวต/สังเกต ~232,479"
      }
     ]
    },
@@ -1917,9 +1943,9 @@
     "dim": "webdev",
     "label": "WebDev / Coding UI",
     "short": "WebDev",
-    "model": "Claude Fable 5.2 (xHigh)",
+    "model": "Claude Opus 5.5 (Max)",
     "org": "anthropic",
-    "score_label": "1822",
+    "score_label": "1817",
     "use": "เขียนเว็บ, UI, frontend",
     "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend"
    },
@@ -1929,7 +1955,7 @@
     "short": "Agent",
     "model": "Claude Fable 5.2 (Max)",
     "org": "anthropic",
-    "score_label": "27.4%",
+    "score_label": "33.5%",
     "use": "agent, tool-calling, automation",
     "why": "อันดับ 1 บน LMArena · Agent — เหมาะงาน: agent, tool-calling, automation"
    },
@@ -1986,24 +2012,25 @@
   ],
   "matrix": [
    {
-    "name": "Gemini 4 Carbon (High)",
-    "org": "google",
-    "ranks": {
-     "text": 1,
-     "webdev": 4,
-     "agent": 4,
-     "factual": 1
-    },
-    "appear": 4
-   },
-   {
     "name": "Claude Fable 5.1 (Max)",
     "org": "anthropic",
     "ranks": {
      "text": 5,
+     "agent": 8,
      "vision": 2,
      "factual": 4,
      "document": 1
+    },
+    "appear": 5
+   },
+   {
+    "name": "Gemini 4 Carbon (High)",
+    "org": "google",
+    "ranks": {
+     "text": 1,
+     "webdev": 6,
+     "agent": 4,
+     "factual": 1
     },
     "appear": 4
    },
@@ -2012,7 +2039,7 @@
     "org": "anthropic",
     "ranks": {
      "text": 4,
-     "agent": 8,
+     "agent": 7,
      "vision": 3,
      "factual": 3
     },
@@ -2030,12 +2057,12 @@
     "appear": 4
    },
    {
-    "name": "Gemini 4 Neon (High)",
-    "org": "google",
+    "name": "GPT-6 Astra (Max)",
+    "org": "openai",
     "ranks": {
-     "text": 3,
-     "agent": 3,
-     "factual": 2
+     "webdev": 5,
+     "agent": 5,
+     "search": 8
     },
     "appear": 3
    },
@@ -2050,21 +2077,20 @@
     "appear": 3
    },
    {
-    "name": "GPT-6 Astra (Max)",
-    "org": "openai",
-    "ranks": {
-     "webdev": 6,
-     "agent": 6,
-     "search": 8
-    },
-    "appear": 3
-   },
-   {
     "name": "Claude Opus 5.5 (Max)",
     "org": "anthropic",
     "ranks": {
-     "webdev": 2,
+     "webdev": 1,
      "agent": 2
+    },
+    "appear": 2
+   },
+   {
+    "name": "Gemini 4 Neon (High)",
+    "org": "google",
+    "ranks": {
+     "text": 3,
+     "factual": 2
     },
     "appear": 2
    },
@@ -2087,20 +2113,20 @@
     "appear": 2
    },
    {
+    "name": "Gemini 4 Neon (xHigh)",
+    "org": "google",
+    "ranks": {
+     "webdev": 7,
+     "agent": 3
+    },
+    "appear": 2
+   },
+   {
     "name": "Claude Opus 4.7",
     "org": "anthropic",
     "ranks": {
      "vision": 4,
      "document": 7
-    },
-    "appear": 2
-   },
-   {
-    "name": "Muse Wonder (Max)",
-    "org": "meta",
-    "ranks": {
-     "text": 7,
-     "factual": 6
     },
     "appear": 2
    }
@@ -2430,9 +2456,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "arena": 1514,
+    "webdev_rank": 1,
+    "agent_rank": 7,
     "new": false
    },
    {
@@ -2443,9 +2469,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "arena": 1539,
+    "webdev_rank": 6,
+    "agent_rank": 4,
     "new": false
    },
    {
@@ -2457,8 +2483,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "webdev_rank": 5,
+    "agent_rank": 5,
     "new": false
    },
    {
@@ -2470,8 +2496,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "webdev_rank": 2,
+    "agent_rank": 1,
     "new": false
    },
    {
@@ -2483,7 +2509,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
+    "webdev_rank": 8,
     "agent_rank": null,
     "new": false
    },
@@ -2496,8 +2522,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "webdev_rank": 5,
+    "agent_rank": 5,
     "new": false
    },
    {
@@ -2508,9 +2534,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "arena": 1523,
+    "webdev_rank": 7,
+    "agent_rank": 3,
     "new": false
    },
    {
@@ -2547,9 +2573,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1512,
     "webdev_rank": null,
-    "agent_rank": null,
+    "agent_rank": 8,
     "new": false
    },
    {
@@ -2560,9 +2586,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "arena": 1523,
+    "webdev_rank": 7,
+    "agent_rank": 3,
     "new": false
    },
    {
@@ -2573,9 +2599,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1512,
     "webdev_rank": null,
-    "agent_rank": null,
+    "agent_rank": 8,
     "new": false
    },
    {
@@ -2587,8 +2613,8 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
-    "agent_rank": null,
+    "webdev_rank": 3,
+    "agent_rank": 6,
     "new": false
    },
    {
@@ -2599,7 +2625,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1504,
     "webdev_rank": null,
     "agent_rank": null,
     "new": false
@@ -2635,6 +2661,6 @@
    "Muse Wonder (High)",
    "Step 5"
   ],
-  "arena_count": 0
+  "arena_count": 8
  }
 }
