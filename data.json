@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-04T20:48+00:00",
+ "updated": "2026-12-05T02:54+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00",
+   "time": "2026-12-05T02:54+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-04T20:48+00:00"
+   "time": "2026-12-05T02:54+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-04",
+   "date": "ดึงเมื่อ 2026-12-05",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -314,6 +314,11 @@
  "live": {
   "or": [
    [
+    "Tinsel Alpha",
+    "https://openrouter.ai/stealth/tinsel-alpha",
+    "2026-12-04 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
+   [
     "Qwen: Qwen4 35B A3B",
     "https://openrouter.ai/qwen/qwen4-35b-a3b",
     "2026-12-04 · context 1,048,576 · $0.06 / $0.36 ต่อล้าน tokens"
@@ -357,73 +362,68 @@
     "Google: Gemini Carbon Latest",
     "https://openrouter.ai/~google/gemini-carbon-latest",
     "2026-11-30 · context 1,048,576 · $4.00 / $20.00 ต่อล้าน tokens"
-   ],
-   [
-    "Google: Gemini Neon Latest",
-    "https://openrouter.ai/~google/gemini-neon-latest",
-    "2026-11-30 · context 1,048,576 · $3.00 / $15.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "My OpenAI Dot made a discovery without me asking",
+    "https://echo.ls/dots-cwc/",
+    "211 คะแนน"
+   ],
+   [
+    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "56 คะแนน"
+   ],
+   [
+    "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "52 คะแนน"
+   ],
+   [
     "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "https://an.dywa.ng/ecc.html",
-    "541 คะแนน"
+    "790 คะแนน"
+   ],
+   [
+    "Millennium Prize Problems Update",
+    "https://www.claymath.org/news/millennium-prize-problems-update/",
+    "32 คะแนน"
+   ],
+   [
+    "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "134 คะแนน"
+   ],
+   [
+    "Tinybrowser: A browser running directly in the browser",
+    "https://tinybrowser.ericc.ch/",
+    "25 คะแนน"
+   ],
+   [
+    "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "81 คะแนน"
    ],
    [
     "Claude still falls for old jailbreak exploits",
     "https://spectrum.ieee.org/anthropic-ipo-security",
-    "165 คะแนน"
-   ],
-   [
-    "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-    "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-    "116 คะแนน"
-   ],
-   [
-    "Into which trinitarian heresy hath ye fallen?",
-    "https://blesswrong.com",
-    "165 คะแนน"
+    "318 คะแนน"
    ],
    [
     "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
     "https://cleanyour.tv",
-    "250 คะแนน"
+    "429 คะแนน"
    ],
    [
-    "Our next chapter: Thunderbird Technologies Corporation",
-    "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "91 คะแนน"
+    "Into which trinitarian heresy hath ye fallen?",
+    "https://blesswrong.com",
+    "383 คะแนน"
    ],
    [
-    "Measuring model capabilities for pacing the frontier",
-    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "44 คะแนน"
-   ],
-   [
-    "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "72 คะแนน"
-   ],
-   [
-    "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-    "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-    "121 คะแนน"
-   ],
-   [
-    "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "https://github.com/weavon/weavon",
-    "151 คะแนน"
-   ],
-   [
-    "Icewind Dale",
-    "https://www.filfre.net/2026/12/icewind-dale/",
-    "127 คะแนน"
-   ],
-   [
-    "C64 3D first person game written in assembly by an LLM",
-    "https://github.com/needlestack/lest-c64",
-    "32 คะแนน"
+    "Rare books destroyed in truck crash, upending Oakland man's future",
+    "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "216 คะแนน"
    ]
   ],
   "gh": {
@@ -431,32 +431,22 @@
     [
      "wrong-nebula/forma",
      "https://github.com/wrong-nebula/forma",
-     "★7,489 Rust"
+     "★7,878 Rust"
     ],
     [
      "mxhm11cr/WSM",
      "https://github.com/mxhm11cr/WSM",
-     "★3,098 C++"
-    ],
-    [
-     "Nwflower/Reims-Go",
-     "https://github.com/Nwflower/Reims-Go",
-     "★2,280 Go"
-    ],
-    [
-     "lobomfz/VIctory-xmem",
-     "https://github.com/lobomfz/VIctory-xmem",
-     "★2,064 Rust"
+     "★3,247 C++"
     ],
     [
      "luka0x12/Lyra",
      "https://github.com/luka0x12/Lyra",
-     "★1,336 Python"
+     "★1,437 Python"
     ],
     [
      "paipiange/uncensored-nsfw-ai-zh",
      "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "★1,211 HTML"
+     "★1,221 HTML"
     ],
     [
      "Wangdev0/ebti",
@@ -466,17 +456,27 @@
     [
      "EchoStretch/kstuff-ng",
      "https://github.com/EchoStretch/kstuff-ng",
-     "★1,096 C"
-    ],
-    [
-     "DEEIX-AI/cpui",
-     "https://github.com/DEEIX-AI/cpui",
-     "★950 Rust"
+     "★1,112 C"
     ],
     [
      "Futureppo/fuck_baidunetdisk",
      "https://github.com/Futureppo/fuck_baidunetdisk",
-     "★940 Go"
+     "★958 Go"
+    ],
+    [
+     "wespreadjam/openaeo",
+     "https://github.com/wespreadjam/openaeo",
+     "★917 Python"
+    ],
+    [
+     "MiniMax-AI/MiniMax-M4",
+     "https://github.com/MiniMax-AI/MiniMax-M4",
+     "★914 "
+    ],
+    [
+     "antfu/img-auto-parallax",
+     "https://github.com/antfu/img-auto-parallax",
+     "★895 TypeScript"
     ]
    ],
    "by_lang": {
@@ -484,27 +484,27 @@
      [
       "luka0x12/Lyra",
       "https://github.com/luka0x12/Lyra",
-      "★1,336"
+      "★1,437"
      ],
      [
       "wespreadjam/openaeo",
       "https://github.com/wespreadjam/openaeo",
-      "★901"
+      "★917"
      ],
      [
       "NebuSec/ArtexPot",
       "https://github.com/NebuSec/ArtexPot",
-      "★770"
+      "★785"
      ],
      [
       "sarvarbekabdupattoyev/dictator-win",
       "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "★750"
+      "★751"
      ],
      [
       "RX-003/g1-multiline-research",
       "https://github.com/RX-003/g1-multiline-research",
-      "★727"
+      "★746"
      ]
     ],
     "TypeScript": [
@@ -516,83 +516,88 @@
      [
       "antfu/img-auto-parallax",
       "https://github.com/antfu/img-auto-parallax",
-      "★889"
+      "★895"
      ],
      [
-      "tshadofr/Leila",
-      "https://github.com/tshadofr/Leila",
-      "★549"
+      "Donglai-Wang/scholar-board",
+      "https://github.com/Donglai-Wang/scholar-board",
+      "★303"
      ],
      [
       "theNetworkChuck/the-burrow",
       "https://github.com/theNetworkChuck/the-burrow",
-      "★271"
+      "★281"
      ],
      [
-      "RinNguyens/vnlogos",
-      "https://github.com/RinNguyens/vnlogos",
-      "★252"
+      "flatwhiteflow/flatwhite-ha",
+      "https://github.com/flatwhiteflow/flatwhite-ha",
+      "★235"
      ]
     ],
     "Rust": [
      [
       "wrong-nebula/forma",
       "https://github.com/wrong-nebula/forma",
-      "★7,489"
-     ],
-     [
-      "lobomfz/VIctory-xmem",
-      "https://github.com/lobomfz/VIctory-xmem",
-      "★2,064"
-     ],
-     [
-      "DEEIX-AI/cpui",
-      "https://github.com/DEEIX-AI/cpui",
-      "★950"
+      "★7,878"
      ],
      [
       "finiteloop/truss",
       "https://github.com/finiteloop/truss",
-      "★818"
+      "★826"
      ],
      [
       "VRonGitHub/RustCord",
       "https://github.com/VRonGitHub/RustCord",
-      "★433"
+      "★475"
+     ],
+     [
+      "dqev/rustorizer",
+      "https://github.com/dqev/rustorizer",
+      "★386"
+     ],
+     [
+      "SandBar-developer/VIctory-SandBar",
+      "https://github.com/SandBar-developer/VIctory-SandBar",
+      "★339"
      ]
     ],
     "Go": [
      [
-      "Nwflower/Reims-Go",
-      "https://github.com/Nwflower/Reims-Go",
-      "★2,280"
-     ],
-     [
       "Futureppo/fuck_baidunetdisk",
       "https://github.com/Futureppo/fuck_baidunetdisk",
-      "★940"
+      "★958"
      ],
      [
       "Licoy/huncrow",
       "https://github.com/Licoy/huncrow",
-      "★160"
+      "★161"
      ],
      [
       "rohamrajabzadeh/raspberry-vpn",
       "https://github.com/rohamrajabzadeh/raspberry-vpn",
-      "★151"
+      "★153"
      ],
      [
       "minhdevtry/agy-byom",
       "https://github.com/minhdevtry/agy-byom",
-      "★128"
+      "★129"
+     ],
+     [
+      "Bestbow35/rackward",
+      "https://github.com/Bestbow35/rackward",
+      "★67"
      ]
     ],
     "Swift": [
      [
       "TelegramMessenger/Dictator",
       "https://github.com/TelegramMessenger/Dictator",
-      "★243"
+      "★251"
+     ],
+     [
+      "RyouDYFZ/RecognizeMe",
+      "https://github.com/RyouDYFZ/RecognizeMe",
+      "★241"
      ],
      [
       "maam00/fujikit",
@@ -600,19 +605,14 @@
       "★236"
      ],
      [
-      "RyouDYFZ/RecognizeMe",
-      "https://github.com/RyouDYFZ/RecognizeMe",
-      "★235"
-     ],
-     [
       "oliverbhull/silent-dictation",
       "https://github.com/oliverbhull/silent-dictation",
-      "★195"
+      "★198"
      ],
      [
       "Amagicsoft-NTFS/NTFS-for-Mac",
       "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac",
-      "★135"
+      "★136"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥4023"
+    "♥4354"
    ],
    [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2228"
+    "♥2248"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥1785"
+    "♥1819"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥1323"
+    "♥1459"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥4145"
+    "♥3972"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1237"
+    "♥1243"
    ],
    [
     "kandinskylab/Kandinsky-ImageSR-2.0",
     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥716"
+    "♥722"
    ],
    [
     "ibm-granite/granite-docling-v2-2b",
     "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-    "♥497"
+    "♥507"
    ],
    [
     "google/cellgemma-e4b",
     "https://huggingface.co/google/cellgemma-e4b",
-    "♥507"
+    "♥520"
    ],
    [
-    "Qwen/Qwen4-35B-A3B-FP8",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "♥389"
+    "poseljacob/Inkling-2-Mini-tweet-v5",
+    "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+    "♥376"
    ]
   ],
   "npm": [
@@ -855,11 +855,11 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 8,
+    "score": 6,
     "hits": [
      "qwen"
     ],
-    "heat": 96
+    "heat": 72
    },
    {
     "name": "Coding assistants",
@@ -961,20 +961,20 @@
    },
    {
     "tier": "watch",
-    "title": "MiniMax-M4",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
-    "tags": [
-     "ใหม่ในบอร์ด",
-     "MiniMax"
-    ]
-   },
-   {
-    "tier": "watch",
     "title": "Open-weight / local models",
     "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
     "tags": [
      "open-weight",
      "local"
+    ]
+   },
+   {
+    "tier": "use",
+    "title": "Coding assistants / IDE agents",
+    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
+    "tags": [
+     "coding",
+     "devtools"
     ]
    }
   ],
@@ -984,27 +984,19 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: Security / Exploit awareness"
-   },
-   {
-    "kind": "dim",
-    "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Fable 5.2 (xHigh) → Claude Opus 5.5 (Max)"
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: My OpenAI Dot made a discovery without me asking"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Did AI rediscover a cryptographic attack NSA had known since 2015?"
+    "text": "HN ใหม่ในท็อป: OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Claude still falls for old jailbreak exploits"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Rare books destroyed in freakish truck crash, upending Oakland man's future"
+    "text": "HN ใหม่ในท็อป: OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 5 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1033,18 +1025,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "Tinsel Alpha",
     "Qwen: Qwen4 35B A3B",
     "MiniMax: MiniMax M4",
     "Recursive: Flint Latest (free)",
-    "Recursive: Flint 1.1 (free)",
-    "Z.ai: GLM 5.4"
+    "Recursive: Flint 1.1 (free)"
    ],
    "hn_top": [
+    "My OpenAI Dot made a discovery without me asking",
+    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
     "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "Claude still falls for old jailbreak exploits",
-    "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-    "Into which trinitarian heresy hath ye fallen?",
-    "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+    "Millennium Prize Problems Update"
    ]
   },
   "year": 2026,
@@ -2316,6 +2308,15 @@
     "tip": "โมเดลที่ OpenRouter ติดธง reasoning",
     "items": [
      {
+      "name": "Tinsel Alpha",
+      "org": "stealth",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text+image+file+audio+video->text",
+      "context": 1048576,
+      "blended": 0.0,
+      "modality": "text+image+file+audio+video->text"
+     },
+     {
       "name": "Particle AI: Particle-1 (free)",
       "org": "particle-ai",
       "url": "https://openrouter.ai/particle-ai/particle-1:free",
@@ -2357,15 +2358,6 @@
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
       "note": "context 1,000,000 · ~$0.00/ล้านผสม · text->text",
       "context": 1000000,
-      "blended": 0.0,
-      "modality": "text->text"
-     },
-     {
-      "name": "Recursive: Flint Latest (free)",
-      "org": "~recursive",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
-      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
-      "context": 262144,
       "blended": 0.0,
       "modality": "text->text"
      }
@@ -2587,7 +2579,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "Gemini 4 Neon (Low)",
