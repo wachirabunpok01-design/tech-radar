@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:50+00:00",
+ "updated": "2026-12-06T20:28+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -12,7 +12,8 @@
    "AI Agents / Tool use",
    "Multimodal",
    "Open-weight / Local models",
-   "Coding assistants"
+   "Coding assistants",
+   "RAG / Knowledge"
   ],
   "dim_leaders": [
    "text:Gemini 4 Carbon (High)",
@@ -32,11 +33,11 @@
    "Recursive: Flint 1.1 (free)"
   ],
   "hn_top": [
-   "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "Intel confirms Hyper-Threading flaw in several CPUs",
-   "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "Minisign 2 Is Here"
+   "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+   "Cracking the cryptogram in a Zürich law firm's window",
+   "How fast can you break an elliptic curve?",
+   "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "Mid-conversation system instructions in the Gemini API"
   ]
  },
  "trends": {
@@ -45,7 +46,7 @@
   "themes": [
    {
     "name": "AI Agents / Tool use",
-    "score": 15,
+    "score": 14,
     "hits": [
      "agent",
      "agents",
@@ -57,22 +58,22 @@
    },
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "speech"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "Open-weight / Local models",
-    "score": 7,
+    "score": 11,
     "hits": [
+     "open-source",
      "qwen"
     ],
-    "heat": 84
+    "heat": 100
    },
    {
     "name": "Coding assistants",
@@ -83,6 +84,14 @@
      "ide"
     ],
     "heat": 72
+   },
+   {
+    "name": "RAG / Knowledge",
+    "score": 1,
+    "hits": [
+     "rag"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -188,56 +197,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00",
+   "time": "2026-12-06T20:28+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-06T11:50+00:00"
+   "time": "2026-12-06T20:28+00:00"
   }
  }
 }
