@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:19+00:00",
+ "updated": "2026-12-06T11:50+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -12,8 +12,7 @@
    "AI Agents / Tool use",
    "Multimodal",
    "Open-weight / Local models",
-   "Coding assistants",
-   "Security / Exploit awareness"
+   "Coding assistants"
   ],
   "dim_leaders": [
    "text:Gemini 4 Carbon (High)",
@@ -33,11 +32,11 @@
    "Recursive: Flint 1.1 (free)"
   ],
   "hn_top": [
+   "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "Intel confirms Hyper-Threading flaw in several CPUs",
+   "MAI Transcribe 2.5: The new frontier of speech recognition",
    "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "The bitter lesson for agent memory",
-   "Owls in Towels",
-   "Linux 7.3 on a stock 4 MB Macintosh Plus",
-   "OpenBridge, a modern standard for industrial UIs"
+   "Minisign 2 Is Here"
   ]
  },
  "trends": {
@@ -58,11 +57,12 @@
    },
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "speech"
     ],
     "heat": 100
    },
@@ -83,14 +83,6 @@
      "ide"
     ],
     "heat": 72
-   },
-   {
-    "name": "Security / Exploit awareness",
-    "score": 1,
-    "hits": [
-     "cve"
-    ],
-    "heat": 12
    }
   ],
   "recommendations": [
@@ -196,56 +188,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00",
+   "time": "2026-12-06T11:50+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-06T02:19+00:00"
+   "time": "2026-12-06T11:50+00:00"
   }
  }
 }
