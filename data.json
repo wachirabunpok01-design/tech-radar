@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-05T20:27+00:00",
+ "updated": "2026-12-06T02:19+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00",
+   "time": "2026-12-06T02:19+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-05T20:27+00:00"
+   "time": "2026-12-06T02:19+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-05",
+   "date": "ดึงเมื่อ 2026-12-06",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -368,62 +368,62 @@
    [
     "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "https://www.anthropic.com/news/joint-statement-cryptography",
-    "487 คะแนน"
+    "921 คะแนน"
    ],
    [
-    "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "https://dreamstation.systems/personal/dkimdebian.html",
-    "67 คะแนน"
+    "The bitter lesson for agent memory",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "113 คะแนน"
+   ],
+   [
+    "Owls in Towels",
+    "https://owlsintowels.org/",
+    "58 คะแนน"
+   ],
+   [
+    "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "https://github.com/ActionRetro/nugget-linux",
+    "44 คะแนน"
+   ],
+   [
+    "OpenBridge, a modern standard for industrial UIs",
+    "https://www.openbridge.no",
+    "199 คะแนน"
+   ],
+   [
+    "Your Attention Costs $100k",
+    "https://tornikeo.com/your-attention-costs-100k/",
+    "1044 คะแนน"
    ],
    [
     "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
     "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "444 คะแนน"
+    "556 คะแนน"
+   ],
+   [
+    "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "https://dreamstation.systems/personal/dkimdebian.html",
+    "179 คะแนน"
    ],
    [
     "Mistral Vibe: The coding agent for chonky codebases",
     "https://mistral.ai/products/vibe/",
-    "202 คะแนน"
+    "333 คะแนน"
    ],
    [
-    "Google Play Integrity locks out alternative operating systems",
-    "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-    "700 คะแนน"
+    "The need for at least a third mobile OS option",
+    "https://blog.ovalerio.net/archives/3359",
+    "128 คะแนน"
+   ],
+   [
+    "Secret Elliptic Curveballs",
+    "https://www.netmeister.org/blog/curveballs.html",
+    "31 คะแนน"
    ],
    [
     "Yes, P-256 is probably cooked",
     "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "55 คะแนน"
-   ],
-   [
-    "Why not rewrite ESLint in Rust?",
-    "https://github.com/eslint/eslint/discussions/21626",
-    "171 คะแนน"
-   ],
-   [
-    "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "76 คะแนน"
-   ],
-   [
-    "Reinforcement Learning from Verifiable Rewards (eBook)",
-    "https://rlvrbook.com/",
-    "79 คะแนน"
-   ],
-   [
-    "OpenEMR Electronic Health Record Platform Under Siege",
-    "https://www.vulncheck.com/blog/openemr-under-siege",
-    "102 คะแนน"
-   ],
-   [
-    "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-    "https://kidger.site/thoughts/just-know-stuff/",
-    "61 คะแนน"
-   ],
-   [
-    "For random numbers on the GPU, encrypt a counter",
-    "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-    "28 คะแนน"
+    "228 คะแนน"
    ]
   ],
   "gh": {
@@ -431,27 +431,37 @@
     [
      "wrong-nebula/forma",
      "https://github.com/wrong-nebula/forma",
-     "★9,482 Rust"
+     "★9,904 Rust"
     ],
     [
      "mxhm11cr/WSM",
      "https://github.com/mxhm11cr/WSM",
-     "★3,664 C++"
+     "★3,785 C++"
     ],
     [
-     "luka0x12/Lyra",
-     "https://github.com/luka0x12/Lyra",
-     "★1,627 Python"
+     "gamingwithhomie/larp",
+     "https://github.com/gamingwithhomie/larp",
+     "★2,318 HLSL"
     ],
     [
      "openai/mcpfs",
      "https://github.com/openai/mcpfs",
-     "★1,328 Rust"
+     "★1,749 Rust"
+    ],
+    [
+     "luka0x12/Lyra",
+     "https://github.com/luka0x12/Lyra",
+     "★1,646 Python"
     ],
     [
      "paipiange/uncensored-nsfw-ai-zh",
      "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "★1,253 HTML"
+     "★1,262 HTML"
+    ],
+    [
+     "EchoStretch/kstuff-ng",
+     "https://github.com/EchoStretch/kstuff-ng",
+     "★1,170 C"
     ],
     [
      "Wangdev0/ebti",
@@ -459,24 +469,14 @@
      "★1,162 TypeScript"
     ],
     [
-     "EchoStretch/kstuff-ng",
-     "https://github.com/EchoStretch/kstuff-ng",
-     "★1,158 C"
-    ],
-    [
      "Futureppo/fuck_baidunetdisk",
      "https://github.com/Futureppo/fuck_baidunetdisk",
-     "★1,098 Go"
+     "★1,151 Go"
     ],
     [
      "seeARMS/keystone",
      "https://github.com/seeARMS/keystone",
-     "★1,051 Python"
-    ],
-    [
-     "gamingwithhomie/larp",
-     "https://github.com/gamingwithhomie/larp",
-     "★1,021 HLSL"
+     "★1,096 Python"
     ]
    ],
    "by_lang": {
@@ -484,27 +484,27 @@
      [
       "luka0x12/Lyra",
       "https://github.com/luka0x12/Lyra",
-      "★1,627"
+      "★1,646"
      ],
      [
       "seeARMS/keystone",
       "https://github.com/seeARMS/keystone",
-      "★1,051"
-     ],
-     [
-      "wespreadjam/openaeo",
-      "https://github.com/wespreadjam/openaeo",
-      "★941"
+      "★1,096"
      ],
      [
       "NebuSec/ArtexPot",
       "https://github.com/NebuSec/ArtexPot",
-      "★877"
+      "★893"
      ],
      [
       "RX-003/g1-multiline-research",
       "https://github.com/RX-003/g1-multiline-research",
-      "★831"
+      "★851"
+     ],
+     [
+      "sarvarbekabdupattoyev/dictator-win",
+      "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "★759"
      ]
     ],
     "TypeScript": [
@@ -516,88 +516,88 @@
      [
       "antfu/img-auto-parallax",
       "https://github.com/antfu/img-auto-parallax",
-      "★912"
+      "★915"
      ],
      [
       "Donglai-Wang/scholar-board",
       "https://github.com/Donglai-Wang/scholar-board",
-      "★331"
+      "★407"
      ],
      [
       "vercel-labs/tui",
       "https://github.com/vercel-labs/tui",
-      "★316"
+      "★355"
      ],
      [
       "theNetworkChuck/the-burrow",
       "https://github.com/theNetworkChuck/the-burrow",
-      "★286"
+      "★294"
      ]
     ],
     "Rust": [
      [
       "wrong-nebula/forma",
       "https://github.com/wrong-nebula/forma",
-      "★9,482"
+      "★9,904"
      ],
      [
       "openai/mcpfs",
       "https://github.com/openai/mcpfs",
-      "★1,328"
+      "★1,749"
      ],
      [
       "finiteloop/truss",
       "https://github.com/finiteloop/truss",
-      "★835"
+      "★844"
      ],
      [
       "DimitriFourny/vibeOS",
       "https://github.com/DimitriFourny/vibeOS",
-      "★567"
+      "★605"
      ],
      [
       "VRonGitHub/RustCord",
       "https://github.com/VRonGitHub/RustCord",
-      "★545"
+      "★564"
      ]
     ],
     "Go": [
      [
       "Futureppo/fuck_baidunetdisk",
       "https://github.com/Futureppo/fuck_baidunetdisk",
-      "★1,098"
+      "★1,151"
      ],
      [
       "Licoy/huncrow",
       "https://github.com/Licoy/huncrow",
-      "★172"
+      "★174"
      ],
      [
       "rohamrajabzadeh/raspberry-vpn",
       "https://github.com/rohamrajabzadeh/raspberry-vpn",
-      "★157"
-     ],
-     [
-      "minhdevtry/agy-byom",
-      "https://github.com/minhdevtry/agy-byom",
-      "★137"
+      "★158"
      ],
      [
       "LostAttractor/kaguya",
       "https://github.com/LostAttractor/kaguya",
-      "★99"
+      "★133"
+     ],
+     [
+      "mroyyan/josjis",
+      "https://github.com/mroyyan/josjis",
+      "★68"
      ]
     ],
     "Swift": [
      [
       "TelegramMessenger/Dictator",
       "https://github.com/TelegramMessenger/Dictator",
-      "★295"
+      "★305"
      ],
      [
       "RyouDYFZ/RecognizeMe",
       "https://github.com/RyouDYFZ/RecognizeMe",
-      "★247"
+      "★254"
      ],
      [
       "maam00/fujikit",
@@ -605,14 +605,14 @@
       "★238"
      ],
      [
-      "oliverbhull/silent-dictation",
-      "https://github.com/oliverbhull/silent-dictation",
-      "★200"
-     ],
-     [
       "igorsyrbu/openboard",
       "https://github.com/igorsyrbu/openboard",
-      "★173"
+      "★204"
+     ],
+     [
+      "oliverbhull/silent-dictation",
+      "https://github.com/oliverbhull/silent-dictation",
+      "★202"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥5071"
+    "♥5241"
    ],
    [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2340"
+    "♥2381"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥1758"
+    "♥1839"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥1905"
+    "♥1948"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥3988"
+    "♥4012"
    ],
    [
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1272"
-   ],
-   [
-    "kandinskylab/Kandinsky-ImageSR-2.0",
-    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "♥759"
+    "♥1305"
    ],
    [
     "ibm-granite/granite-docling-v2-2b",
     "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-    "♥538"
+    "♥568"
+   ],
+   [
+    "kandinskylab/Kandinsky-ImageSR-2.0",
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "♥795"
    ],
    [
     "google/cellgemma-e4b",
     "https://huggingface.co/google/cellgemma-e4b",
-    "♥560"
+    "♥594"
    ],
    [
-    "Qwen/Qwen4-35B-A3B-FP8",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "♥489"
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥738"
    ]
   ],
   "npm": [
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "AI Agents / Tool use",
-    "score": 14,
+    "score": 15,
     "hits": [
      "agent",
      "agents",
@@ -855,11 +855,11 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 8,
+    "score": 7,
     "hits": [
      "qwen"
     ],
-    "heat": 96
+    "heat": 84
    },
    {
     "name": "Coding assistants",
@@ -873,18 +873,9 @@
    },
    {
     "name": "Security / Exploit awareness",
-    "score": 2,
-    "hits": [
-     "cve",
-     "vulnerability"
-    ],
-    "heat": 24
-   },
-   {
-    "name": "Edge / On-device AI",
     "score": 1,
     "hits": [
-     "edge"
+     "cve"
     ],
     "heat": 12
    }
@@ -994,18 +985,14 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    "text": "HN ใหม่ในท็อป: The bitter lesson for agent memory"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: OpenSSH: \"switch default key type generated to ECDSA NISTP384\""
+    "text": "HN ใหม่ในท็อป: Owls in Towels"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 2 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1042,10 +1029,10 @@
    ],
    "hn_top": [
     "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "Mistral Vibe: The coding agent for chonky codebases",
-    "Google Play Integrity locks out alternative operating systems"
+    "The bitter lesson for agent memory",
+    "Owls in Towels",
+    "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "OpenBridge, a modern standard for industrial UIs"
    ]
   },
   "year": 2026,
