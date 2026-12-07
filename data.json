@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-06T20:28+00:00",
+ "updated": "2026-12-07T02:32+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00",
+   "time": "2026-12-07T02:32+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-06T20:28+00:00"
+   "time": "2026-12-07T02:32+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-06",
+   "date": "ดึงเมื่อ 2026-12-07",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "Making open-source models reliable research assistants for mathematicians",
     "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "598 คะแนน"
+    "796 คะแนน"
+   ],
+   [
+    "Anonymous Lean proof of resolution of singularities",
+    "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+    "14 คะแนน"
+   ],
+   [
+    "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "https://github.com/matu6968/open-mt7601u-fw",
+    "106 คะแนน"
    ],
    [
     "Cracking the cryptogram in a Zürich law firm's window",
     "https://www.dogatekin.com/blog/zurich-cryptogram/",
-    "256 คะแนน"
+    "437 คะแนน"
    ],
    [
-    "How fast can you break an elliptic curve?",
-    "https://ecdlp.live/",
-    "126 คะแนน"
+    "NSA weighing restrictions on AI-powered cryptography work",
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "153 คะแนน"
+   ],
+   [
+    "I randomly started caring about coconut water",
+    "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "337 คะแนน"
+   ],
+   [
+    "Show HN: German Enigma Machine Walkthrough",
+    "https://raemond.com/enigma/",
+    "77 คะแนน"
+   ],
+   [
+    "LLM UI smells and how to avoid them",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "766 คะแนน"
+   ],
+   [
+    "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "https://unseen-japan.com/karte-data-leak-japan-banks/",
+    "29 คะแนน"
    ],
    [
     "Mt. Gox still hasn't finished paying creditors, 12 years on",
     "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-    "166 คะแนน"
+    "265 คะแนน"
    ],
    [
-    "Mid-conversation system instructions in the Gemini API",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "62 คะแนน"
+    "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "474 คะแนน"
    ],
    [
-    "I Randomly Started Caring About Coconut Water",
-    "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-    "135 คะแนน"
-   ],
-   [
-    "LLM UI Smells and How to Avoid Them",
-    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "455 คะแนน"
-   ],
-   [
-    "Using Kindle Paperwhite first gen (5th gen) in 2026",
-    "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-    "51 คะแนน"
-   ],
-   [
-    "How Hot Are Mitochondria?",
-    "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-    "241 คะแนน"
-   ],
-   [
-    "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-    "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-    "16 คะแนน"
-   ],
-   [
-    "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-    "384 คะแนน"
-   ],
-   [
-    "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-    "https://cactuscompute.com/blog/mirage",
-    "40 คะแนน"
+    "Quantization Everywhere with Rotated Fourier Surrogate",
+    "https://arxiv.org/abs/2612.00568",
+    "60 คะแนน"
    ]
   ],
   "gh": {
@@ -431,32 +431,27 @@
     [
      "wrong-nebula/forma",
      "https://github.com/wrong-nebula/forma",
-     "★11,059 Rust"
+     "★11,355 Rust"
     ],
     [
-     "gamingwithhomie/larp",
-     "https://github.com/gamingwithhomie/larp",
-     "★5,233 HLSL"
+     "larpcity/larp",
+     "https://github.com/larpcity/larp",
+     "★6,072 HLSL"
     ],
     [
      "mxhm11cr/WSM",
      "https://github.com/mxhm11cr/WSM",
-     "★4,334 C++"
+     "★4,513 C++"
     ],
     [
      "openai/mcpfs",
      "https://github.com/openai/mcpfs",
-     "★2,471 Rust"
+     "★2,592 Rust"
     ],
     [
      "luka0x12/Lyra",
      "https://github.com/luka0x12/Lyra",
-     "★1,708 Python"
-    ],
-    [
-     "ibelick/skills",
-     "https://github.com/ibelick/skills",
-     "★1,590 Markdown"
+     "★1,729 Python"
     ],
     [
      "okimesem1983/blender-ai-mcp-addon",
@@ -466,17 +461,22 @@
     [
      "paipiange/uncensored-nsfw-ai-zh",
      "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "★1,289 HTML"
+     "★1,292 HTML"
     ],
     [
-     "Futureppo/fuck_baidunetdisk",
-     "https://github.com/Futureppo/fuck_baidunetdisk",
-     "★1,269 Go"
+     "seeARMS/keystone",
+     "https://github.com/seeARMS/keystone",
+     "★1,204 Python"
     ],
     [
-     "EchoStretch/kstuff-ng",
-     "https://github.com/EchoStretch/kstuff-ng",
-     "★1,210 C"
+     "MiniMax-AI/MiniMax-M4",
+     "https://github.com/MiniMax-AI/MiniMax-M4",
+     "★1,110 "
+    ],
+    [
+     "RX-003/g1-multiline-research",
+     "https://github.com/RX-003/g1-multiline-research",
+     "★971 Python"
     ]
    ],
    "by_lang": {
@@ -484,94 +484,84 @@
      [
       "luka0x12/Lyra",
       "https://github.com/luka0x12/Lyra",
-      "★1,708"
+      "★1,729"
      ],
      [
       "seeARMS/keystone",
       "https://github.com/seeARMS/keystone",
-      "★1,180"
-     ],
-     [
-      "NebuSec/ArtexPot",
-      "https://github.com/NebuSec/ArtexPot",
-      "★1,005"
+      "★1,204"
      ],
      [
       "RX-003/g1-multiline-research",
       "https://github.com/RX-003/g1-multiline-research",
-      "★958"
+      "★971"
      ],
      [
-      "LumineResearch/Lumine2",
-      "https://github.com/LumineResearch/Lumine2",
-      "★879"
+      "sarvarbekabdupattoyev/dictator-win",
+      "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "★756"
+     ],
+     [
+      "viante-ai/free-face-recognition",
+      "https://github.com/viante-ai/free-face-recognition",
+      "★455"
      ]
     ],
     "TypeScript": [
      [
-      "Wangdev0/ebti",
-      "https://github.com/Wangdev0/ebti",
-      "★1,151"
-     ],
-     [
-      "antfu/img-auto-parallax",
-      "https://github.com/antfu/img-auto-parallax",
-      "★927"
-     ],
-     [
       "vercel-labs/tui",
       "https://github.com/vercel-labs/tui",
-      "★495"
+      "★514"
      ],
      [
-      "Donglai-Wang/scholar-board",
-      "https://github.com/Donglai-Wang/scholar-board",
-      "★447"
+      "BilibiliSponsorBlock/plugin",
+      "https://github.com/BilibiliSponsorBlock/plugin",
+      "★421"
      ],
      [
       "coytx/gora",
       "https://github.com/coytx/gora",
-      "★409"
+      "★412"
+     ],
+     [
+      "theNetworkChuck/the-burrow",
+      "https://github.com/theNetworkChuck/the-burrow",
+      "★316"
+     ],
+     [
+      "nazribenla/jastxmarket",
+      "https://github.com/nazribenla/jastxmarket",
+      "★219"
      ]
     ],
     "Rust": [
      [
       "wrong-nebula/forma",
       "https://github.com/wrong-nebula/forma",
-      "★11,059"
+      "★11,355"
      ],
      [
       "openai/mcpfs",
       "https://github.com/openai/mcpfs",
-      "★2,471"
-     ],
-     [
-      "finiteloop/truss",
-      "https://github.com/finiteloop/truss",
-      "★856"
+      "★2,592"
      ],
      [
       "DimitriFourny/vibeOS",
       "https://github.com/DimitriFourny/vibeOS",
-      "★732"
+      "★778"
      ],
      [
       "VRonGitHub/RustCord",
       "https://github.com/VRonGitHub/RustCord",
-      "★628"
+      "★639"
+     ],
+     [
+      "nvdriver/nvdriver-windows",
+      "https://github.com/nvdriver/nvdriver-windows",
+      "★401"
      ]
     ],
     "Go": [
-     [
-      "Futureppo/fuck_baidunetdisk",
-      "https://github.com/Futureppo/fuck_baidunetdisk",
-      "★1,269"
-     ],
-     [
-      "Licoy/huncrow",
-      "https://github.com/Licoy/huncrow",
-      "★177"
-     ],
      [
       "rohamrajabzadeh/raspberry-vpn",
       "https://github.com/rohamrajabzadeh/raspberry-vpn",
@@ -580,7 +570,17 @@
      [
       "LostAttractor/kaguya",
       "https://github.com/LostAttractor/kaguya",
-      "★145"
+      "★148"
+     ],
+     [
+      "motease/tibridge-ce",
+      "https://github.com/motease/tibridge-ce",
+      "★110"
+     ],
+     [
+      "boracomet/go-anything",
+      "https://github.com/boracomet/go-anything",
+      "★101"
      ],
      [
       "mergefogspeed/telegram-file-to-link-bot",
@@ -592,27 +592,27 @@
      [
       "TelegramMessenger/Dictator",
       "https://github.com/TelegramMessenger/Dictator",
-      "★349"
-     ],
-     [
-      "RyouDYFZ/RecognizeMe",
-      "https://github.com/RyouDYFZ/RecognizeMe",
-      "★299"
+      "★354"
      ],
      [
       "sidharthrajaram/walle",
       "https://github.com/sidharthrajaram/walle",
-      "★299"
+      "★317"
+     ],
+     [
+      "RyouDYFZ/RecognizeMe",
+      "https://github.com/RyouDYFZ/RecognizeMe",
+      "★306"
      ],
      [
       "igorsyrbu/openboard",
       "https://github.com/igorsyrbu/openboard",
-      "★277"
+      "★296"
      ],
      [
-      "maam00/fujikit",
-      "https://github.com/maam00/fujikit",
-      "★239"
+      "oliverbhull/silent-dictation",
+      "https://github.com/oliverbhull/silent-dictation",
+      "★205"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥5750"
+    "♥5892"
    ],
    [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2472"
+    "♥2495"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥2064"
+    "♥2143"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥2460"
+    "♥2497"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥4014"
+    "♥4030"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥1039"
+    "♥1101"
    ],
    [
     "google/cellgemma-e4b",
     "https://huggingface.co/google/cellgemma-e4b",
-    "♥618"
-   ],
-   [
-    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "♥1324"
-   ],
-   [
-    "Qwen/Qwen4-35B-A3B-FP8",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "♥544"
+    "♥636"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥389"
+    "♥558"
+   ],
+   [
+    "Qwen/Qwen4-35B-A3B-FP8",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "♥554"
+   ],
+   [
+    "google/medgemma-2-26B-A4B-it",
+    "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+    "♥466"
    ]
   ],
   "npm": [
@@ -864,19 +864,19 @@
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 5,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 60
    },
    {
-    "name": "RAG / Knowledge",
+    "name": "Edge / On-device AI",
     "score": 1,
     "hits": [
-     "rag"
+     "edge"
     ],
     "heat": 12
    }
@@ -986,19 +986,19 @@
   "items": [
    {
     "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: RAG / Knowledge"
+    "text": "ธีมขึ้นแรง: Edge / On-device AI"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Making Open-Source Models Reliable Research Assistants for Mathematicians"
+    "text": "HN ใหม่ในท็อป: Making open-source models reliable research assistants for mathematicians"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Cracking the cryptogram in a Zürich law firm's window"
+    "text": "HN ใหม่ในท็อป: Anonymous Lean proof of resolution of singularities"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: How fast can you break an elliptic curve?"
+    "text": "HN ใหม่ในท็อป: Open source firmware for MediaTek MT7601U USB WiFi cards"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
@@ -1017,7 +1017,7 @@
     "Multimodal",
     "Open-weight / Local models",
     "Coding assistants",
-    "RAG / Knowledge"
+    "Edge / On-device AI"
    ],
    "dim_leaders": [
     "text:Gemini 4 Carbon (High)",
@@ -1037,11 +1037,11 @@
     "Recursive: Flint 1.1 (free)"
    ],
    "hn_top": [
-    "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "Making open-source models reliable research assistants for mathematicians",
+    "Anonymous Lean proof of resolution of singularities",
+    "Open source firmware for MediaTek MT7601U USB WiFi cards",
     "Cracking the cryptogram in a Zürich law firm's window",
-    "How fast can you break an elliptic curve?",
-    "Mt. Gox still hasn't finished paying creditors, 12 years on",
-    "Mid-conversation system instructions in the Gemini API"
+    "NSA weighing restrictions on AI-powered cryptography work"
    ]
   },
   "year": 2026,
