@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-07T13:18+00:00",
+ "updated": "2026-12-08T04:22+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00",
+   "time": "2026-12-08T04:22+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-07T13:18+00:00"
+   "time": "2026-12-08T04:22+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-07",
+   "date": "ดึงเมื่อ 2026-12-08",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -324,6 +324,11 @@
     "2026-12-04 · context 1,048,576 · $0.06 / $0.36 ต่อล้าน tokens"
    ],
    [
+    "Qwen: Qwen4 35B A3B (TEE)",
+    "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+    "2026-12-04 · context 1,048,576 · $0.04 / $0.29 ต่อล้าน tokens"
+   ],
+   [
     "MiniMax: MiniMax M4",
     "https://openrouter.ai/minimax/minimax-m4",
     "2026-12-03 · context 1,000,000 · $0.80 / $3.10 ต่อล้าน tokens"
@@ -357,126 +362,121 @@
     "Google: Gemini Hydrogen Latest",
     "https://openrouter.ai/~google/gemini-hydrogen-latest",
     "2026-11-30 · context 1,048,576 · $1.50 / $7.50 ต่อล้าน tokens"
-   ],
-   [
-    "Google: Gemini Carbon Latest",
-    "https://openrouter.ai/~google/gemini-carbon-latest",
-    "2026-11-30 · context 1,048,576 · $4.00 / $20.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "RCE Exploit in TeamViewer",
-    "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "160 คะแนน"
+    "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "468 คะแนน"
    ],
    [
-    "The smooth 4D Poincaré conjecture is false",
-    "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-    "50 คะแนน"
+    "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "97 คะแนน"
    ],
    [
-    "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-    "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-    "139 คะแนน"
+    "Thank You HN: Six Years of Mathematics",
+    "https://news.ycombinator.com/item?id=50798828",
+    "759 คะแนน"
    ],
    [
-    "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "https://wasmdroid.dev/",
-    "71 คะแนน"
+    "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "https://zhoujingyu.com/nedo/",
+    "49 คะแนน"
    ],
    [
-    "Hardware design rules you should never break",
-    "https://predictabledesigns.com/hardware-design-rules-never-break/",
-    "375 คะแนน"
+    "Ask HN: Is learning a waste of time?",
+    "https://news.ycombinator.com/item?id=50797973",
+    "440 คะแนน"
    ],
    [
-    "So all software is free as in money now?",
-    "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-    "114 คะแนน"
+    "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "194 คะแนน"
    ],
    [
-    "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-    "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-    "78 คะแนน"
+    "Finding a zero-day RCE in Zoom's custom video codec",
+    "https://mrbruh.com/zoom/",
+    "42 คะแนน"
    ],
    [
-    "Z86_PC – Full PC Platform and FPGA SoC for Z86",
-    "https://github.com/nand2mario/z86_pc",
-    "14 คะแนน"
+    "They are vibecoding in the field",
+    "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "482 คะแนน"
    ],
    [
-    "When your kids cut snowflakes this December, teach them prime factorization",
-    "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
-    "37 คะแนน"
+    "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "https://cohere.com/blog/transcribe-2",
+    "290 คะแนน"
    ],
    [
-    "FreeCAD 26.3 released, moving to three releases a year",
-    "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-    "208 คะแนน"
+    "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "https://news.ycombinator.com/item?id=50796504",
+    "229 คะแนน"
    ],
    [
-    "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "88 คะแนน"
+    "Beyond the Theorem Economy",
+    "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "66 คะแนน"
    ],
    [
-    "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "185 คะแนน"
+    "Let's Make a Theremin",
+    "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "20 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "wrong-nebula/forma",
-     "https://github.com/wrong-nebula/forma",
-     "★12,218 Rust"
+     "wrong-nebula/sculta",
+     "https://github.com/wrong-nebula/sculta",
+     "★12,965 Rust"
     ],
     [
      "larpcity/larp",
      "https://github.com/larpcity/larp",
-     "★7,826 HLSL"
+     "★9,702 HLSL"
     ],
     [
      "mxhm11cr/WSM",
      "https://github.com/mxhm11cr/WSM",
-     "★4,795 C++"
-    ],
-    [
-     "openai/mcpfs",
-     "https://github.com/openai/mcpfs",
-     "★2,821 Rust"
-    ],
-    [
-     "luka0x12/Lyra",
-     "https://github.com/luka0x12/Lyra",
-     "★1,775 Python"
+     "★5,177 C++"
     ],
     [
      "HKUDS/Game-Anything",
      "https://github.com/HKUDS/Game-Anything",
-     "★1,720 JavaScript"
+     "★2,676 JavaScript"
     ],
     [
-     "okimesem1983/blender-ai-mcp-addon",
-     "https://github.com/okimesem1983/blender-ai-mcp-addon",
-     "★1,581 "
+     "luka0x12/Lyra",
+     "https://github.com/luka0x12/Lyra",
+     "★1,829 Python"
     ],
     [
-     "paipiange/uncensored-nsfw-ai-zh",
-     "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "★1,342 HTML"
+     "MiniMax-AI/MFlashKV",
+     "https://github.com/MiniMax-AI/MFlashKV",
+     "★1,799 C++"
     ],
     [
      "xikhar/pixelcore",
      "https://github.com/xikhar/pixelcore",
-     "★1,286 JavaScript"
+     "★1,558 JavaScript"
     ],
     [
-     "seeARMS/keystone",
-     "https://github.com/seeARMS/keystone",
-     "★1,251 Python"
+     "google-deepmind/formal-papers",
+     "https://github.com/google-deepmind/formal-papers",
+     "★1,302 Lean"
+    ],
+    [
+     "MiniMax-AI/MiniMax-M4",
+     "https://github.com/MiniMax-AI/MiniMax-M4",
+     "★1,196 "
+    ],
+    [
+     "RX-003/g1-multiline-research",
+     "https://github.com/RX-003/g1-multiline-research",
+     "★1,111 Python"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "luka0x12/Lyra",
       "https://github.com/luka0x12/Lyra",
-      "★1,775"
-     ],
-     [
-      "seeARMS/keystone",
-      "https://github.com/seeARMS/keystone",
-      "★1,251"
+      "★1,829"
      ],
      [
       "RX-003/g1-multiline-research",
       "https://github.com/RX-003/g1-multiline-research",
-      "★1,048"
-     ],
-     [
-      "sarvarbekabdupattoyev/dictator-win",
-      "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "★814"
+      "★1,111"
      ],
      [
       "datawhalechina/how-agentic",
       "https://github.com/datawhalechina/how-agentic",
-      "★711"
+      "★939"
+     ],
+     [
+      "sarvarbekabdupattoyev/dictator-win",
+      "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "★819"
+     ],
+     [
+      "viante-ai/free-face-recognition",
+      "https://github.com/viante-ai/free-face-recognition",
+      "★455"
      ]
     ],
     "TypeScript": [
      [
-      "vercel-labs/tui",
-      "https://github.com/vercel-labs/tui",
-      "★570"
-     ],
-     [
       "BilibiliSponsorBlock/plugin",
       "https://github.com/BilibiliSponsorBlock/plugin",
-      "★569"
+      "★658"
+     ],
+     [
+      "vercel-labs/tui",
+      "https://github.com/vercel-labs/tui",
+      "★625"
      ],
      [
       "coytx/gora",
       "https://github.com/coytx/gora",
-      "★418"
-     ],
-     [
-      "theNetworkChuck/the-burrow",
-      "https://github.com/theNetworkChuck/the-burrow",
-      "★321"
+      "★419"
      ],
      [
       "sakuraoxo-clio/weiyu-vibevideo-skills",
       "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-      "★256"
+      "★332"
+     ],
+     [
+      "mrnote-ai/MRNote",
+      "https://github.com/mrnote-ai/MRNote",
+      "★321"
      ]
     ],
     "Rust": [
      [
-      "wrong-nebula/forma",
-      "https://github.com/wrong-nebula/forma",
-      "★12,218"
-     ],
-     [
-      "openai/mcpfs",
-      "https://github.com/openai/mcpfs",
-      "★2,821"
+      "wrong-nebula/sculta",
+      "https://github.com/wrong-nebula/sculta",
+      "★12,965"
      ],
      [
       "DimitriFourny/vibeOS",
       "https://github.com/DimitriFourny/vibeOS",
-      "★824"
+      "★869"
      ],
      [
-      "VRonGitHub/RustCord",
-      "https://github.com/VRonGitHub/RustCord",
-      "★658"
+      "EL4CTEO/rust-blender-mcp",
+      "https://github.com/EL4CTEO/rust-blender-mcp",
+      "★798"
      ],
      [
       "nvdriver/nvdriver-windows",
       "https://github.com/nvdriver/nvdriver-windows",
-      "★547"
+      "★762"
+     ],
+     [
+      "VRonGitHub/RustCord",
+      "https://github.com/VRonGitHub/RustCord",
+      "★696"
      ]
     ],
     "Go": [
      [
-      "rohamrajabzadeh/raspberry-vpn",
-      "https://github.com/rohamrajabzadeh/raspberry-vpn",
-      "★160"
-     ],
-     [
-      "LostAttractor/kaguya",
-      "https://github.com/LostAttractor/kaguya",
-      "★151"
-     ],
-     [
       "boracomet/go-anything",
       "https://github.com/boracomet/go-anything",
-      "★151"
+      "★206"
      ],
      [
       "motease/tibridge-ce",
       "https://github.com/motease/tibridge-ce",
-      "★130"
+      "★162"
+     ],
+     [
+      "LostAttractor/kaguya",
+      "https://github.com/LostAttractor/kaguya",
+      "★154"
      ],
      [
       "mergefogspeed/telegram-file-to-link-bot",
       "https://github.com/mergefogspeed/telegram-file-to-link-bot",
       "★97"
+     ],
+     [
+      "boracomet/ohmyGO",
+      "https://github.com/boracomet/ohmyGO",
+      "★80"
      ]
     ],
     "Swift": [
      [
-      "sidharthrajaram/walle",
-      "https://github.com/sidharthrajaram/walle",
-      "★449"
-     ],
-     [
-      "TelegramMessenger/Dictator",
-      "https://github.com/TelegramMessenger/Dictator",
-      "★368"
-     ],
-     [
-      "igorsyrbu/openboard",
-      "https://github.com/igorsyrbu/openboard",
-      "★335"
-     ],
-     [
-      "RyouDYFZ/RecognizeMe",
-      "https://github.com/RyouDYFZ/RecognizeMe",
-      "★318"
-     ],
-     [
       "huami1314/WCLab",
       "https://github.com/huami1314/WCLab",
-      "★241"
+      "★345"
+     ],
+     [
+      "oliverbhull/silent-dictation",
+      "https://github.com/oliverbhull/silent-dictation",
+      "★209"
+     ],
+     [
+      "GoldenglowMeow/GGGateway",
+      "https://github.com/GoldenglowMeow/GGGateway",
+      "★165"
+     ],
+     [
+      "a0s/ascii-reef",
+      "https://github.com/a0s/ascii-reef",
+      "★134"
+     ],
+     [
+      "k7airos/PastePlus",
+      "https://github.com/k7airos/PastePlus",
+      "★112"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥6170"
-   ],
-   [
-    "Amazon-FMR/Ergo",
-    "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2598"
+    "♥6540"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥2290"
+    "♥2506"
+   ],
+   [
+    "Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "♥2676"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥2627"
+    "♥2742"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥1278"
+    "♥1462"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥727"
+    "♥875"
    ],
    [
     "google/cellgemma-e4b",
     "https://huggingface.co/google/cellgemma-e4b",
-    "♥681"
-   ],
-   [
-    "Qwen/Qwen4-35B-A3B-FP8",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "♥614"
-   ],
-   [
-    "google/medgemma-2-26B-A4B-it",
-    "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-    "♥519"
+    "♥717"
    ],
    [
     "thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥4546"
+    "♥4611"
+   ],
+   [
+    "openbmb/MiniCPM5-15B-A2.5B",
+    "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "♥992"
+   ],
+   [
+    "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+    "♥333"
    ]
   ],
   "npm": [
@@ -723,6 +723,11 @@
   ],
   "kev": [
    [
+    "CVE-2026-145693 Microsoft Exchange Server",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+    "เพิ่มเมื่อ 2026-12-07"
+   ],
+   [
     "CVE-2026-139934 Microsoft Azure API Management (APIM)",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
     "เพิ่มเมื่อ 2026-12-04"
@@ -766,11 +771,6 @@
     "CVE-2026-136716 Drupal Core",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
     "เพิ่มเมื่อ 2026-11-27"
-   ],
-   [
-    "CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-    "เพิ่มเมื่อ 2026-11-25"
    ]
   ],
   "epss": [
@@ -829,11 +829,23 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: AI Agents / Tool use, Multimodal, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
+    "name": "Multimodal",
+    "score": 16,
+    "hits": [
+     "multimodal",
+     "vision",
+     "image",
+     "video",
+     "speech"
+    ],
+    "heat": 100
+   },
+   {
     "name": "AI Agents / Tool use",
-    "score": 15,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
@@ -844,47 +856,29 @@
     "heat": 100
    },
    {
-    "name": "Multimodal",
-    "score": 14,
-    "hits": [
-     "multimodal",
-     "vision",
-     "image",
-     "video"
-    ],
-    "heat": 100
-   },
-   {
     "name": "Open-weight / Local models",
-    "score": 10,
+    "score": 12,
     "hits": [
+     "open-weight",
      "qwen"
     ],
     "heat": 100
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 10,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 100
    },
    {
     "name": "Security / Exploit awareness",
     "score": 1,
     "hits": [
-     "exploit"
-    ],
-    "heat": 12
-   },
-   {
-    "name": "Edge / On-device AI",
-    "score": 1,
-    "hits": [
-     "edge"
+     "zero-day"
     ],
     "heat": 12
    }
@@ -970,20 +964,20 @@
    },
    {
     "tier": "watch",
+    "title": "MiniMax-M4 (Max)",
+    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "tags": [
+     "ใหม่ในบอร์ด",
+     "MiniMax"
+    ]
+   },
+   {
+    "tier": "watch",
     "title": "Open-weight / local models",
     "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
     "tags": [
      "open-weight",
      "local"
-    ]
-   },
-   {
-    "tier": "use",
-    "title": "Coding assistants / IDE agents",
-    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
-    "tags": [
-     "coding",
-     "devtools"
     ]
    }
   ],
@@ -993,23 +987,19 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: Security / Exploit awareness"
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: RCE Exploit in TeamViewer"
+    "text": "HN ใหม่ในท็อป: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: The smooth 4D Poincaré conjecture is false"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+    "text": "HN ใหม่ในท็อป: Thank You HN: Six Years of Mathematics"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1021,8 +1011,8 @@
     "GPT-6.2 Sol (Xhigh)"
    ],
    "themes": [
-    "AI Agents / Tool use",
     "Multimodal",
+    "AI Agents / Tool use",
     "Open-weight / Local models",
     "Coding assistants",
     "Security / Exploit awareness"
@@ -1040,16 +1030,16 @@
    "or_top": [
     "Tinsel Alpha",
     "Qwen: Qwen4 35B A3B",
+    "Qwen: Qwen4 35B A3B (TEE)",
     "MiniMax: MiniMax M4",
-    "Recursive: Flint Latest (free)",
-    "Recursive: Flint 1.1 (free)"
+    "Recursive: Flint Latest (free)"
    ],
    "hn_top": [
-    "RCE Exploit in TeamViewer",
-    "The smooth 4D Poincaré conjecture is false",
-    "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-    "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "Hardware design rules you should never break"
+    "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "Thank You HN: Six Years of Mathematics",
+    "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "Ask HN: Is learning a waste of time?"
    ]
   },
   "year": 2026,
@@ -2237,21 +2227,21 @@
       "modality": "text->text"
      },
      {
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "org": "thinkingmachines",
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "note": "context 1,048,576 · ~$0.04/ล้านผสม · text+image->text",
+      "context": 1048576,
+      "blended": 0.043312500000000004,
+      "modality": "text+image->text"
+     },
+     {
       "name": "Z.ai: GLM Flash Latest",
       "org": "~z-ai",
       "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
       "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image+video->text",
       "context": 1048576,
-      "blended": 0.047075,
-      "modality": "text+image+video->text"
-     },
-     {
-      "name": "Z.ai: GLM 5.3 Flash",
-      "org": "z-ai",
-      "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-      "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image+video->text",
-      "context": 1048576,
-      "blended": 0.047075,
+      "blended": 0.049525,
       "modality": "text+image+video->text"
      }
     ]
@@ -2582,7 +2572,7 @@
     "new": false
    },
    {
-    "name": "MiniMax-M4",
+    "name": "MiniMax-M4 (Max)",
     "org": "MiniMax",
     "aa": 47.0,
     "coding": null,
@@ -2592,7 +2582,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": false
+    "new": true
    },
    {
     "name": "Gemini 4 Neon (Low)",
@@ -2658,7 +2648,7 @@
    "GPT-6.1 Sol (Xhigh)",
    "GPT-6.1 Sol (High)",
    "Claude Fable 5.1 (Max, Default Fallback)",
-   "MiniMax-M4",
+   "MiniMax-M4 (Max)",
    "Gemini 4 Neon (Low)",
    "Claude Fable 5.1 (Medium, Default Fallback)",
    "Claude Sonnet 5.5 (High, Default Fallback)",
