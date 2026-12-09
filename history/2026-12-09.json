@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:42+00:00",
+ "updated": "2026-12-09T20:54+00:00",
  "snapshot": {
   "ai_top": [
    "Claude Opus 5.5 (Max, Default Fallback)",
@@ -33,11 +33,11 @@
    "MiniMax: MiniMax M4"
   ],
   "hn_top": [
-   "Anneal – Formal verification for Rust programs in Lean 4",
-   "Nano Banana 3",
-   "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-   "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+   "The internet needs new locks. Don't let NSA pick them",
+   "Theta – A foundation model trained on neural network weights directly",
+   "HashiCorp has identified unauthorized access to HCP Terraform",
+   "Proofs for Free",
+   "LibreOffice downloads and donations surge as Europe grows wary of US tech"
   ]
  },
  "trends": {
@@ -46,7 +46,7 @@
   "themes": [
    {
     "name": "AI Agents / Tool use",
-    "score": 14,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
@@ -58,20 +58,18 @@
    },
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "Open-weight / Local models",
-    "score": 11,
+    "score": 12,
     "hits": [
-     "local llm",
      "qwen"
     ],
     "heat": 100
@@ -198,56 +196,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00",
+   "time": "2026-12-09T20:54+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   }
  }
 }

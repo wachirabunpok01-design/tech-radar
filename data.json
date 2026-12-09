@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-09T05:42+00:00",
+ "updated": "2026-12-09T20:54+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00",
+   "time": "2026-12-09T20:54+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-09T05:42+00:00"
+   "time": "2026-12-09T20:54+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "The internet needs new locks. Don't let NSA pick them",
+    "https://soghoian.net/blog/internet-needs-new-locks/",
+    "329 คะแนน"
+   ],
+   [
+    "Theta – A foundation model trained on neural network weights directly",
+    "https://weightspacelabs.ai/theta/",
+    "398 คะแนน"
+   ],
+   [
+    "HashiCorp has identified unauthorized access to HCP Terraform",
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "221 คะแนน"
+   ],
+   [
+    "Proofs for Free",
+    "https://elm-lang.org/news/proofs-for-free",
+    "92 คะแนน"
+   ],
+   [
+    "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "93 คะแนน"
+   ],
+   [
+    "GPUI Has Its Own Repository",
+    "https://zed.dev/blog/gpui-own-repository",
+    "27 คะแนน"
+   ],
+   [
+    "SwiftCrossUI",
+    "https://swiftcrossui.dev",
+    "119 คะแนน"
+   ],
+   [
+    "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "121 คะแนน"
+   ],
+   [
     "Anneal – Formal verification for Rust programs in Lean 4",
     "https://github.com/google/anneal",
-    "141 คะแนน"
+    "713 คะแนน"
    ],
    [
-    "Nano Banana 3",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "949 คะแนน"
+    "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "449 คะแนน"
    ],
    [
-    "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-    "https://twitter.com/paulmillr/status/2129049156719427881",
-    "67 คะแนน"
+    "Ask HN: What are the best resources/examples for writing well?",
+    "https://news.ycombinator.com/item?id=50820868",
+    "170 คะแนน"
    ],
    [
-    "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "282 คะแนน"
-   ],
-   [
-    "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "777 คะแนน"
-   ],
-   [
-    "Vega",
-    "https://www.nianticspatial.com/blog/vega",
-    "353 คะแนน"
-   ],
-   [
-    "Lapis Lazuli Found in Japan for First Time in Niigata",
-    "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-    "32 คะแนน"
-   ],
-   [
-    "State of AI, 2026",
-    "https://openrouter.ai/state-of-ai/2026",
-    "391 คะแนน"
-   ],
-   [
-    "Why did big pharmaceutical companies abandon antibiotics?",
-    "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-    "138 คะแนน"
-   ],
-   [
-    "Local LLM development is here?",
-    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "309 คะแนน"
-   ],
-   [
-    "Ask HN: I'm burned out",
-    "https://news.ycombinator.com/item?id=50808749",
-    "766 คะแนน"
-   ],
-   [
-    "The New Autodidacts",
-    "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-    "150 คะแนน"
+    "Plants That Live Off Fungi",
+    "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+    "5 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "larpcity/larp",
      "https://github.com/larpcity/larp",
-     "★12,523 HLSL"
+     "★13,910 HLSL"
     ],
     [
      "HKUDS/Game-Anything",
      "https://github.com/HKUDS/Game-Anything",
-     "★3,697 JavaScript"
-    ],
-    [
-     "MiniMax-AI/MFlashKV",
-     "https://github.com/MiniMax-AI/MFlashKV",
-     "★2,451 C++"
-    ],
-    [
-     "xikhar/pixelcore",
-     "https://github.com/xikhar/pixelcore",
-     "★2,043 JavaScript"
-    ],
-    [
-     "sai2fast/zword",
-     "https://github.com/sai2fast/zword",
-     "★1,462 Rust"
+     "★4,550 JavaScript"
     ],
     [
      "RitOnchain/awesome-claude-trading",
      "https://github.com/RitOnchain/awesome-claude-trading",
-     "★1,460 Python"
+     "★3,339 Python"
     ],
     [
-     "google-deepmind/formal-papers",
-     "https://github.com/google-deepmind/formal-papers",
-     "★1,421 Lean"
-    ],
-    [
-     "atomsprout/vphone-windows",
-     "https://github.com/atomsprout/vphone-windows",
-     "★1,348 PowerShell"
+     "MiniMax-AI/MFlashKV",
+     "https://github.com/MiniMax-AI/MFlashKV",
+     "★2,629 C++"
     ],
     [
      "Covex-Code/covex-neuron",
      "https://github.com/Covex-Code/covex-neuron",
-     "★1,258 Python"
+     "★2,384 Python"
     ],
     [
-     "MiniMax-AI/MiniMax-M4",
-     "https://github.com/MiniMax-AI/MiniMax-M4",
-     "★1,237 "
+     "xikhar/pixelcore",
+     "https://github.com/xikhar/pixelcore",
+     "★2,241 JavaScript"
+    ],
+    [
+     "sai2fast/zword",
+     "https://github.com/sai2fast/zword",
+     "★1,778 Rust"
+    ],
+    [
+     "atomsprout/vphone-windows",
+     "https://github.com/atomsprout/vphone-windows",
+     "★1,530 Swift"
+    ],
+    [
+     "QwinkleTee/fastsh",
+     "https://github.com/QwinkleTee/fastsh",
+     "★1,528 Rust"
+    ],
+    [
+     "google-deepmind/formal-papers",
+     "https://github.com/google-deepmind/formal-papers",
+     "★1,458 Lean"
     ]
    ],
    "by_lang": {
@@ -484,93 +484,93 @@
      [
       "RitOnchain/awesome-claude-trading",
       "https://github.com/RitOnchain/awesome-claude-trading",
-      "★1,460"
+      "★3,339"
      ],
      [
       "Covex-Code/covex-neuron",
       "https://github.com/Covex-Code/covex-neuron",
-      "★1,258"
+      "★2,384"
      ],
      [
       "datawhalechina/how-agentic",
       "https://github.com/datawhalechina/how-agentic",
-      "★1,223"
+      "★1,339"
      ],
      [
       "RX-003/g1-multiline-research",
       "https://github.com/RX-003/g1-multiline-research",
-      "★1,198"
+      "★1,248"
      ],
      [
       "shengshu-ai/Vidu-S3",
       "https://github.com/shengshu-ai/Vidu-S3",
-      "★947"
+      "★1,101"
      ]
     ],
     "TypeScript": [
      [
       "BilibiliSponsorBlock/plugin",
       "https://github.com/BilibiliSponsorBlock/plugin",
-      "★805"
+      "★902"
      ],
      [
       "vercel-labs/tui",
       "https://github.com/vercel-labs/tui",
-      "★693"
+      "★717"
      ],
      [
       "bruceblay/materia-ui",
       "https://github.com/bruceblay/materia-ui",
-      "★602"
+      "★645"
      ],
      [
       "DominikScholz/walzer",
       "https://github.com/DominikScholz/walzer",
-      "★490"
+      "★633"
      ],
      [
-      "sakuraoxo-clio/weiyu-vibevideo-skills",
-      "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-      "★430"
+      "coytx/gora",
+      "https://github.com/coytx/gora",
+      "★494"
      ]
     ],
     "Rust": [
      [
       "sai2fast/zword",
       "https://github.com/sai2fast/zword",
-      "★1,462"
-     ],
-     [
-      "EL4CTEO/rust-blender-mcp",
-      "https://github.com/EL4CTEO/rust-blender-mcp",
-      "★1,046"
-     ],
-     [
-      "nvdriver/nvdriver-windows",
-      "https://github.com/nvdriver/nvdriver-windows",
-      "★961"
+      "★1,778"
      ],
      [
       "QwinkleTee/fastsh",
       "https://github.com/QwinkleTee/fastsh",
-      "★936"
+      "★1,528"
+     ],
+     [
+      "EL4CTEO/rust-blender-mcp",
+      "https://github.com/EL4CTEO/rust-blender-mcp",
+      "★1,142"
+     ],
+     [
+      "nvdriver/nvdriver-windows",
+      "https://github.com/nvdriver/nvdriver-windows",
+      "★1,054"
      ],
      [
       "DimitriFourny/vibeOS",
       "https://github.com/DimitriFourny/vibeOS",
-      "★913"
+      "★966"
      ]
     ],
     "Go": [
      [
       "motease/tibridge-ce",
       "https://github.com/motease/tibridge-ce",
-      "★222"
+      "★266"
      ],
      [
       "ConnectChats/ConnectChats",
       "https://github.com/ConnectChats/ConnectChats",
-      "★190"
+      "★191"
      ],
      [
       "LostAttractor/kaguya",
@@ -578,41 +578,41 @@
       "★155"
      ],
      [
-      "mergefogspeed/telegram-file-to-link-bot",
-      "https://github.com/mergefogspeed/telegram-file-to-link-bot",
-      "★97"
+      "egoist/motionscript",
+      "https://github.com/egoist/motionscript",
+      "★126"
      ],
      [
-      "boracomet/ohmyGO",
-      "https://github.com/boracomet/ohmyGO",
-      "★97"
+      "Topazbroorbit/proton-vpn-unlimited-traffic",
+      "https://github.com/Topazbroorbit/proton-vpn-unlimited-traffic",
+      "★107"
      ]
     ],
     "Swift": [
      [
+      "atomsprout/vphone-windows",
+      "https://github.com/atomsprout/vphone-windows",
+      "★1,530"
+     ],
+     [
       "huami1314/WCLab",
       "https://github.com/huami1314/WCLab",
-      "★440"
+      "★465"
      ],
      [
       "igorsyrbu/openboard",
       "https://github.com/igorsyrbu/openboard",
-      "★429"
+      "★452"
      ],
      [
       "GoldenglowMeow/GGGateway",
       "https://github.com/GoldenglowMeow/GGGateway",
-      "★185"
+      "★198"
      ],
      [
       "a0s/ascii-reef",
       "https://github.com/a0s/ascii-reef",
-      "★148"
-     ],
-     [
-      "computer-agent-labs/dew",
-      "https://github.com/computer-agent-labs/dew",
-      "★119"
+      "★156"
      ]
     ]
    }
@@ -621,107 +621,127 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥7104"
+    "♥7439"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥2769"
-   ],
-   [
-    "Amazon-FMR/Ergo",
-    "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2773"
+    "♥2955"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥1765"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥1109"
+    "♥2015"
    ],
    [
     "baidu/Unlimited-SVG",
     "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥2873"
+    "♥2951"
    ],
    [
-    "CohereLabs/cohere-transcribe-2.0",
-    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "♥530"
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥1254"
    ],
    [
-    "thinkingmachines/Inkling-2-Mini",
-    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "♥4160"
+    "Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "♥2853"
    ],
    [
     "openbmb/MiniCPM5-15B-A2.5B",
     "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-    "♥1083"
+    "♥1147"
    ],
    [
-    "google/medgemma-2-E4B-it",
-    "https://huggingface.co/google/medgemma-2-E4B-it",
-    "♥527"
+    "CohereLabs/cohere-transcribe-2.0",
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "♥637"
+   ],
+   [
+    "Qwen/Qwen4-35B-A3B-FP8",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "♥813"
+   ],
+   [
+    "google/medgemma-2-26B-A4B-it",
+    "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+    "♥711"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "291,185,175 /สัปดาห์"
+    "289,373,104 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,404,089 /สัปดาห์"
+    "28,347,945 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,297,223 /สัปดาห์"
+    "11,334,503 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,003,051 /สัปดาห์"
+    "13,964,438 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,180,157 /สัปดาห์"
+    "9,013,803 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "93,968,793 /สัปดาห์"
+    "93,121,821 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "312,239,098 /สัปดาห์"
+    "310,710,837 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "480,139,770 /สัปดาห์"
+    "478,215,358 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,350,653 /สัปดาห์"
+    "2,257,218 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "50,110,699 /สัปดาห์"
+    "49,870,810 /สัปดาห์"
    ]
   ],
   "kev": [
+   [
+    "CVE-2026-142748 Microsoft .NET Framework",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "เพิ่มเมื่อ 2026-12-09"
+   ],
+   [
+    "CVE-2026-145717 F5 BIG-IP APM",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "เพิ่มเมื่อ 2026-12-09"
+   ],
+   [
+    "CVE-2026-144435 F5 AI Guardrails and Red Team",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "เพิ่มเมื่อ 2026-12-09"
+   ],
+   [
+    "CVE-2026-131530 Cisco Secure Email Gateway",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "เพิ่มเมื่อ 2026-12-09"
+   ],
    [
     "CVE-2026-145693 Microsoft Exchange Server",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
@@ -751,26 +771,6 @@
     "CVE-2026-125160 TYPO3 TYPO3 CMS",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
     "เพิ่มเมื่อ 2026-11-30"
-   ],
-   [
-    "CVE-2026-61500 Rejetto HTTP File Server (HFS)",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-    "เพิ่มเมื่อ 2026-11-30"
-   ],
-   [
-    "CVE-2026-120705 OSGeo GeoServer",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-    "เพิ่มเมื่อ 2026-11-27"
-   ],
-   [
-    "CVE-2026-129243 OSGeo GeoServer",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-    "เพิ่มเมื่อ 2026-11-27"
-   ],
-   [
-    "CVE-2026-136716 Drupal Core",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-    "เพิ่มเมื่อ 2026-11-27"
    ]
   ],
   "epss": [
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "AI Agents / Tool use",
-    "score": 14,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
@@ -845,20 +845,18 @@
    },
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "Open-weight / Local models",
-    "score": 11,
+    "score": 12,
     "hits": [
-     "local llm",
      "qwen"
     ],
     "heat": 100
@@ -995,14 +993,18 @@
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Anneal – Formal verification for Rust programs in Lean 4"
+    "text": "HN ใหม่ในท็อป: The internet needs new locks. Don't let NSA pick them"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+    "text": "HN ใหม่ในท็อป: Theta – A foundation model trained on neural network weights directly"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: HashiCorp has identified unauthorized access to HCP Terraform"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 5 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1038,11 +1040,11 @@
     "MiniMax: MiniMax M4"
    ],
    "hn_top": [
-    "Anneal – Formal verification for Rust programs in Lean 4",
-    "Nano Banana 3",
-    "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-    "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+    "The internet needs new locks. Don't let NSA pick them",
+    "Theta – A foundation model trained on neural network weights directly",
+    "HashiCorp has identified unauthorized access to HCP Terraform",
+    "Proofs for Free",
+    "LibreOffice downloads and donations surge as Europe grows wary of US tech"
    ]
   },
   "year": 2026,
