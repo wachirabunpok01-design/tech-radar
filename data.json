@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-11T05:51+00:00",
+ "updated": "2026-12-11T23:26+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00",
+   "time": "2026-12-11T23:26+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-11T05:51+00:00"
+   "time": "2026-12-11T23:26+00:00"
   }
  },
  "tables": [
@@ -195,53 +195,53 @@
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
+     "GPT-6.3 Astra (Max)",
+     "64.0",
+     "OpenAI",
+     "ดูรายละเอียดที่เว็บต้นทาง",
+     100
+    ],
+    [
+     "GPT-6.3 Astra (Xhigh)",
+     "62.0",
+     "OpenAI",
+     "ดูรายละเอียดที่เว็บต้นทาง",
+     97
+    ],
+    [
      "Claude Opus 5.5 (Max, Default Fallback)",
      "59.0",
      "Anthropic",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     100
+     92
     ],
     [
      "Gemini 4 Carbon (Medium)",
      "58.0",
      "Google",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     98
+     91
     ],
     [
      "GPT-6 Astra (Max)",
      "57.0",
      "OpenAI",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     97
+     89
     ],
     [
      "Claude Fable 5.2 (Medium, Default Fallback)",
      "56.0",
      "Anthropic",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     95
+     88
     ],
     [
      "GPT-6.2 Sol (Xhigh)",
      "56.0",
      "OpenAI",
      "ดูรายละเอียดที่เว็บต้นทาง",
-     95
-    ],
-    [
-     "GPT-6 Astra (Xhigh)",
-     "55.0",
-     "OpenAI",
-     "ดูรายละเอียดที่เว็บต้นทาง",
-     93
-    ],
-    [
-     "Gemini 4 Neon (Medium)",
-     "55.0",
-     "Google",
-     "ดูรายละเอียดที่เว็บต้นทาง",
-     93
+     88
     ]
    ],
    "note": "เวอร์ชันของ Index เปลี่ยนเป็นระยะ เทียบคะแนนข้ามช่วงเวลาตรง ๆ ไม่ได้",
@@ -314,6 +314,16 @@
  "live": {
   "or": [
    [
+    "OpenAI: GPT-6.3 Astra",
+    "https://openrouter.ai/openai/gpt-6.3-astra",
+    "2026-12-11 · context 1,050,000 · $8.00 / $40.00 ต่อล้าน tokens"
+   ],
+   [
+    "OpenAI: GPT-6.3 Astra (batch)",
+    "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+    "2026-12-11 · context 1,050,000 · $4.00 / $20.00 ต่อล้าน tokens"
+   ],
+   [
     "Google: Nano Banana 3",
     "https://openrouter.ai/google/gemini-nano-banana-3",
     "2026-12-08 · context 131,072 · $1.50 / $7.50 ต่อล้าน tokens"
@@ -352,78 +362,68 @@
     "Z.ai: GLM 5.4",
     "https://openrouter.ai/z-ai/glm-5.4",
     "2026-12-02 · context 1,048,576 · $1.40 / $4.40 ต่อล้าน tokens"
-   ],
-   [
-    "Amazon Ergo",
-    "https://openrouter.ai/amazon/ergo-1.0",
-    "2026-12-01 · context 1,048,576 · $1.00 / $3.00 ต่อล้าน tokens"
-   ],
-   [
-    "Amazon Ergo (TEE)",
-    "https://openrouter.ai/amazon/ergo-1.0:tee",
-    "2026-12-01 · context 1,048,576 · $0.77 / $2.39 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Is your son an open source AI hacker?",
-    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "33 คะแนน"
+    "GPT-6.3 Astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "923 คะแนน"
    ],
    [
-    "GitLab pushes a prompt injection to every instance",
-    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "534 คะแนน"
+    "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "425 คะแนน"
    ],
    [
-    "Pretraining data can play a large role in misalignment",
-    "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "108 คะแนน"
+    "Portable Markdown – A PDF Alternative",
+    "https://portablemarkdown.com",
+    "89 คะแนน"
    ],
    [
-    "Bring back netbooks please",
-    "https://jetgirl.art/bring-back-netbooks-please/",
-    "298 คะแนน"
+    "Jank is being renamed to ClojureNative",
+    "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "229 คะแนน"
    ],
    [
-    "Evangelion UI",
-    "https://www.ff.bio/ui/evangelion",
-    "494 คะแนน"
+    "Show HN: I built a retro game console for my kids",
+    "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "25 คะแนน"
    ],
    [
-    "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-    "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "332 คะแนน"
+    "OpenFace – A permanent archive for open-source AI models",
+    "https://openface.co/",
+    "835 คะแนน"
    ],
    [
-    "Attention really is all you need",
-    "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "461 คะแนน"
+    "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "https://arxiv.org/abs/2509.24372",
+    "160 คะแนน"
    ],
    [
-    "Gemini Transcribe 1",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "470 คะแนน"
+    "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "114 คะแนน"
    ],
    [
-    "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-    "119 คะแนน"
+    "Crush v1.0",
+    "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "157 คะแนน"
    ],
    [
-    "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-    "https://thanosapollo.org/posts/romacs-intro/",
-    "179 คะแนน"
+    "Lean is cool, but have you heard of Dafny?",
+    "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "135 คะแนน"
    ],
    [
-    "Artex: AI autonomous penetration testing system",
-    "https://github.com/BaaRai/ARTEX",
-    "91 คะแนน"
+    "A Kind Thing More People Should Do",
+    "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "39 คะแนน"
    ],
    [
-    "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "https://twitter.com/echinaceous/status/2130878499208724658",
-    "54 คะแนน"
+    "Radius",
+    "https://earendil.com/posts/radius/",
+    "225 คะแนน"
    ]
   ],
   "gh": {
@@ -431,188 +431,188 @@
     [
      "larpcity/larp",
      "https://github.com/larpcity/larp",
-     "★15,717 HLSL"
-    ],
-    [
-     "HKUDS/Game-Anything",
-     "https://github.com/HKUDS/Game-Anything",
-     "★5,925 JavaScript"
+     "★16,076 HLSL"
     ],
     [
      "tiann/iDroid",
      "https://github.com/tiann/iDroid",
-     "★5,557 C++"
+     "★7,996 C++"
     ],
     [
-     "RitOnchain/awesome-claude-trading",
-     "https://github.com/RitOnchain/awesome-claude-trading",
-     "★4,238 Python"
-    ],
-    [
-     "51bodila/quant-trading-math",
-     "https://github.com/51bodila/quant-trading-math",
-     "★3,080 Python"
-    ],
-    [
-     "Covex-Code/covex-neuron",
-     "https://github.com/Covex-Code/covex-neuron",
-     "★2,969 Python"
-    ],
-    [
-     "MiniMax-AI/MFlashKV",
-     "https://github.com/MiniMax-AI/MFlashKV",
-     "★2,909 C++"
-    ],
-    [
-     "sai2fast/zword",
-     "https://github.com/sai2fast/zword",
-     "★2,267 Rust"
+     "HKUDS/Game-Anything",
+     "https://github.com/HKUDS/Game-Anything",
+     "★6,210 JavaScript"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★2,142 Python"
+     "★4,904 Python"
+    ],
+    [
+     "RitOnchain/awesome-claude-trading",
+     "https://github.com/RitOnchain/awesome-claude-trading",
+     "★4,351 Python"
+    ],
+    [
+     "51bodila/quant-trading-math",
+     "https://github.com/51bodila/quant-trading-math",
+     "★3,417 Python"
+    ],
+    [
+     "skuza-oss/vodka",
+     "https://github.com/skuza-oss/vodka",
+     "★3,377 HLSL"
+    ],
+    [
+     "Covex-Code/covex-neuron",
+     "https://github.com/Covex-Code/covex-neuron",
+     "★3,372 Python"
+    ],
+    [
+     "MiniMax-AI/MFlashKV",
+     "https://github.com/MiniMax-AI/MFlashKV",
+     "★2,996 C++"
     ],
     [
      "Misakago/langcore-live2d-studio",
      "https://github.com/Misakago/langcore-live2d-studio",
-     "★1,987 TypeScript"
+     "★2,619 TypeScript"
     ]
    ],
    "by_lang": {
     "Python": [
      [
+      "51bodila/all-uncensored-ai",
+      "https://github.com/51bodila/all-uncensored-ai",
+      "★4,904"
+     ],
+     [
       "RitOnchain/awesome-claude-trading",
       "https://github.com/RitOnchain/awesome-claude-trading",
-      "★4,238"
+      "★4,351"
      ],
      [
       "51bodila/quant-trading-math",
       "https://github.com/51bodila/quant-trading-math",
-      "★3,080"
+      "★3,417"
      ],
      [
       "Covex-Code/covex-neuron",
       "https://github.com/Covex-Code/covex-neuron",
-      "★2,969"
+      "★3,372"
      ],
      [
-      "51bodila/all-uncensored-ai",
-      "https://github.com/51bodila/all-uncensored-ai",
-      "★2,142"
-     ],
-     [
-      "shengshu-ai/Vidu-S3",
-      "https://github.com/shengshu-ai/Vidu-S3",
-      "★1,277"
+      "anshpay/simbox",
+      "https://github.com/anshpay/simbox",
+      "★1,940"
      ]
     ],
     "TypeScript": [
      [
       "Misakago/langcore-live2d-studio",
       "https://github.com/Misakago/langcore-live2d-studio",
-      "★1,987"
-     ],
-     [
-      "BilibiliSponsorBlock/plugin",
-      "https://github.com/BilibiliSponsorBlock/plugin",
-      "★1,185"
+      "★2,619"
      ],
      [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★987"
+      "★1,491"
+     ],
+     [
+      "BilibiliSponsorBlock/plugin",
+      "https://github.com/BilibiliSponsorBlock/plugin",
+      "★1,299"
      ],
      [
       "vercel-labs/tui",
       "https://github.com/vercel-labs/tui",
-      "★786"
+      "★807"
      ],
      [
       "DominikScholz/walzer",
       "https://github.com/DominikScholz/walzer",
-      "★694"
+      "★715"
      ]
     ],
     "Rust": [
      [
       "sai2fast/zword",
       "https://github.com/sai2fast/zword",
-      "★2,267"
+      "★2,506"
      ],
      [
       "QwinkleTee/fastsh",
       "https://github.com/QwinkleTee/fastsh",
-      "★1,906"
+      "★1,988"
      ],
      [
       "erkamyaman/sleepytoken",
       "https://github.com/erkamyaman/sleepytoken",
-      "★758"
+      "★909"
      ],
      [
       "agnogad/ohmyrust",
       "https://github.com/agnogad/ohmyrust",
-      "★449"
+      "★489"
      ],
      [
-      "renzyxreal/WacOS",
-      "https://github.com/renzyxreal/WacOS",
-      "★376"
+      "Rover1218/PixelPerch",
+      "https://github.com/Rover1218/PixelPerch",
+      "★446"
      ]
     ],
     "Go": [
      [
       "egoist/motionscript",
       "https://github.com/egoist/motionscript",
-      "★197"
+      "★212"
+     ],
+     [
+      "openface-ai/openface",
+      "https://github.com/openface-ai/openface",
+      "★152"
      ],
      [
       "boracomet/ohmyGO",
       "https://github.com/boracomet/ohmyGO",
-      "★100"
+      "★105"
      ],
      [
       "KJGX66F/HomeIPHunter",
       "https://github.com/KJGX66F/HomeIPHunter",
-      "★98"
+      "★103"
      ],
      [
       "browser-use/ui-harness",
       "https://github.com/browser-use/ui-harness",
       "★91"
-     ],
-     [
-      "Savagepakind/tcs-nqt-coding-practice-platform",
-      "https://github.com/Savagepakind/tcs-nqt-coding-practice-platform",
-      "★63"
      ]
     ],
     "Swift": [
      [
       "atomsprout/vphone-windows",
       "https://github.com/atomsprout/vphone-windows",
-      "★1,834"
+      "★1,982"
      ],
      [
       "huami1314/WCLab",
       "https://github.com/huami1314/WCLab",
-      "★504"
+      "★524"
      ],
      [
       "ThinkOffApp/tensorfold-iphone",
       "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "★193"
+      "★280"
      ],
      [
       "BradleyFarquharson/cohere-metal",
       "https://github.com/BradleyFarquharson/cohere-metal",
-      "★184"
+      "★187"
      ],
      [
       "computer-agent-labs/dew",
       "https://github.com/computer-agent-labs/dew",
-      "★142"
+      "★147"
      ]
     ]
    }
@@ -621,107 +621,112 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥8111"
+    "♥8530"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥3255"
-   ],
-   [
-    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥2618"
+    "♥3433"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥1461"
+    "♥1738"
    ],
    [
-    "baidu/Unlimited-SVG",
-    "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥3100"
-   ],
-   [
-    "CohereLabs/cohere-transcribe-2.0",
-    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "♥794"
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥3001"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥685"
+    "♥814"
    ],
    [
-    "Amazon-FMR/Ergo",
-    "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥2984"
+    "baidu/Unlimited-SVG",
+    "https://huggingface.co/baidu/Unlimited-SVG",
+    "♥3160"
+   ],
+   [
+    "CohereLabs/cohere-transcribe-2.0",
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "♥856"
    ],
    [
     "Nanbeige/Nanbeige4.3-3B",
     "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥654"
+    "♥977"
    ],
    [
-    "Qwen/Qwen4-35B-A3B-FP8",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "♥924"
+    "Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "♥3042"
+   ],
+   [
+    "strata-engine/Qwen4-35B-A3B-Strata",
+    "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "♥903"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "290,415,869 /สัปดาห์"
+    "291,153,095 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,566,254 /สัปดาห์"
+    "28,652,361 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,503,395 /สัปดาห์"
+    "11,527,697 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,063,885 /สัปดาห์"
+    "14,112,088 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,033,248 /สัปดาห์"
+    "9,099,529 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "93,213,378 /สัปดาห์"
+    "93,313,962 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "311,913,774 /สัปดาห์"
+    "312,686,557 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "480,265,436 /สัปดาห์"
+    "481,916,233 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,233,797 /สัปดาห์"
+    "2,239,384 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "49,957,210 /สัปดาห์"
+    "50,004,696 /สัปดาห์"
    ]
   ],
   "kev": [
+   [
+    "CVE-2026-140097 Vite Vite",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+    "เพิ่มเมื่อ 2026-12-11"
+   ],
    [
     "CVE-2026-136858 JetBrains TeamCity",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
@@ -766,18 +771,13 @@
     "CVE-2026-144435 F5 AI Guardrails and Red Team",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
     "เพิ่มเมื่อ 2026-12-09"
-   ],
-   [
-    "CVE-2026-131530 Cisco Secure Email Gateway",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-    "เพิ่มเมื่อ 2026-12-09"
    ]
   ],
   "epss": [
    [
     "CVE-2026-99999",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-99999",
-    "EPSS 0.008"
+    "EPSS 0.006"
    ],
    [
     "CVE-2026-99997",
@@ -829,30 +829,8 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: AI Agents / Tool use, Open-weight / Local models, Multimodal. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
-   {
-    "name": "AI Agents / Tool use",
-    "score": 13,
-    "hits": [
-     "agent",
-     "agents",
-     "tool use",
-     "tool-calling",
-     "mcp",
-     "autonomous"
-    ],
-    "heat": 100
-   },
-   {
-    "name": "Open-weight / Local models",
-    "score": 13,
-    "hits": [
-     "open-weight",
-     "qwen"
-    ],
-    "heat": 100
-   },
    {
     "name": "Multimodal",
     "score": 13,
@@ -864,14 +842,35 @@
     "heat": 100
    },
    {
+    "name": "AI Agents / Tool use",
+    "score": 12,
+    "hits": [
+     "agent",
+     "agents",
+     "tool use",
+     "tool-calling",
+     "mcp"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 12,
+    "hits": [
+     "open-source",
+     "qwen"
+    ],
+    "heat": 100
+   },
+   {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 100
+    "heat": 84
    }
   ],
   "recommendations": [
@@ -937,11 +936,11 @@
    },
    {
     "tier": "use",
-    "title": "Claude Opus 5.5 (Max, Default Fallback)",
-    "why": "นำด้านความสามารถ (AA 59.0) จาก Artificial Analysis — เหมาะเป็น default สำหรับงานทั่วไป/ยาก",
+    "title": "GPT-6.3 Astra (Max)",
+    "why": "นำด้านความสามารถ (AA 64.0) จาก Artificial Analysis — เหมาะเป็น default สำหรับงานทั่วไป/ยาก",
     "tags": [
      "ความสามารถสูง",
-     "Anthropic"
+     "OpenAI"
     ]
    },
    {
@@ -955,20 +954,20 @@
    },
    {
     "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
+    "title": "GPT-6.3 Astra (Xhigh)",
+    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
     "tags": [
-     "open-weight",
-     "local"
+     "ใหม่ในบอร์ด",
+     "OpenAI"
     ]
    },
    {
-    "tier": "use",
-    "title": "Coding assistants / IDE agents",
-    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
+    "tier": "watch",
+    "title": "GPT-6.3 Astra (Low)",
+    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
     "tags": [
-     "coding",
-     "devtools"
+     "ใหม่ในบอร์ด",
+     "OpenAI"
     ]
    }
   ],
@@ -978,37 +977,49 @@
   "has_prev": true,
   "items": [
    {
+    "kind": "ai_lead",
+    "text": "ผู้นำ AA เปลี่ยนจาก Claude Opus 5.5 (Max, Default Fallback) → GPT-6.3 Astra (Max)"
+   },
+   {
+    "kind": "ai_new",
+    "text": "โมเดลใหม่ใน Top: GPT-6.3 Astra (Max)"
+   },
+   {
+    "kind": "ai_new",
+    "text": "โมเดลใหม่ใน Top: GPT-6.3 Astra (Xhigh)"
+   },
+   {
     "kind": "dim",
     "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Fable 5.2 (xHigh) → Claude Opus 5.5 (Max)"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Is your son an open source AI hacker?"
+    "text": "HN ใหม่ในท็อป: GPT-6.3 Astra"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: GitLab pushes a prompt injection to every instance"
+    "text": "HN ใหม่ในท็อป: MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Pretraining data can play a large role in misalignment"
+    "text": "HN ใหม่ในท็อป: Portable Markdown – A PDF Alternative"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 7 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
    "ai_top": [
+    "GPT-6.3 Astra (Max)",
+    "GPT-6.3 Astra (Xhigh)",
     "Claude Opus 5.5 (Max, Default Fallback)",
     "Gemini 4 Carbon (Medium)",
-    "GPT-6 Astra (Max)",
-    "Claude Fable 5.2 (Medium, Default Fallback)",
-    "GPT-6.2 Sol (Xhigh)"
+    "GPT-6 Astra (Max)"
    ],
    "themes": [
+    "Multimodal",
     "AI Agents / Tool use",
     "Open-weight / Local models",
-    "Multimodal",
     "Coding assistants"
    ],
    "dim_leaders": [
@@ -1022,18 +1033,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "OpenAI: GPT-6.3 Astra",
+    "OpenAI: GPT-6.3 Astra (batch)",
     "Google: Nano Banana 3",
     "Meta: Muse Ember 1.1 (free)",
-    "Qwen: Qwen4 35B A3B",
-    "Qwen: Qwen4 35B A3B (TEE)",
-    "MiniMax: MiniMax M4"
+    "Qwen: Qwen4 35B A3B"
    ],
    "hn_top": [
-    "Is your son an open source AI hacker?",
-    "GitLab pushes a prompt injection to every instance",
-    "Pretraining data can play a large role in misalignment",
-    "Bring back netbooks please",
-    "Evangelion UI"
+    "GPT-6.3 Astra",
+    "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "Portable Markdown – A PDF Alternative",
+    "Jank is being renamed to ClojureNative",
+    "Show HN: I built a retro game console for my kids"
    ]
   },
   "year": 2026,
@@ -2436,6 +2447,32 @@
  "ai": {
   "compare": [
    {
+    "name": "GPT-6.3 Astra (Max)",
+    "org": "OpenAI",
+    "aa": 64.0,
+    "coding": null,
+    "agentic": null,
+    "price": null,
+    "speed": null,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
+    "new": true
+   },
+   {
+    "name": "GPT-6.3 Astra (Xhigh)",
+    "org": "OpenAI",
+    "aa": 62.0,
+    "coding": null,
+    "agentic": null,
+    "price": null,
+    "speed": null,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
+    "new": true
+   },
+   {
     "name": "Claude Opus 5.5 (Max, Default Fallback)",
     "org": "Anthropic",
     "aa": 59.0,
@@ -2553,19 +2590,6 @@
     "new": false
    },
    {
-    "name": "Claude Fable 5.1 (Max, Default Fallback)",
-    "org": "Anthropic",
-    "aa": 49.0,
-    "coding": null,
-    "agentic": null,
-    "price": null,
-    "speed": null,
-    "arena": 1512,
-    "webdev_rank": null,
-    "agent_rank": 7,
-    "new": false
-   },
-   {
     "name": "MiniMax-M4 (Max)",
     "org": "MiniMax",
     "aa": 47.0,
@@ -2592,6 +2616,19 @@
     "new": false
    },
    {
+    "name": "GPT-6.3 Astra (Low)",
+    "org": "OpenAI",
+    "aa": 43.0,
+    "coding": null,
+    "agentic": null,
+    "price": null,
+    "speed": null,
+    "arena": null,
+    "webdev_rank": null,
+    "agent_rank": null,
+    "new": true
+   },
+   {
     "name": "Claude Fable 5.1 (Medium, Default Fallback)",
     "org": "Anthropic",
     "aa": 43.0,
@@ -2603,35 +2640,11 @@
     "webdev_rank": null,
     "agent_rank": 7,
     "new": false
-   },
-   {
-    "name": "Claude Sonnet 5.5 (High, Default Fallback)",
-    "org": "Anthropic",
-    "aa": 41.0,
-    "coding": null,
-    "agentic": null,
-    "price": null,
-    "speed": null,
-    "arena": null,
-    "webdev_rank": 4,
-    "agent_rank": 5,
-    "new": false
-   },
-   {
-    "name": "Muse Wonder (High)",
-    "org": "Meta",
-    "aa": 41.0,
-    "coding": null,
-    "agentic": null,
-    "price": null,
-    "speed": null,
-    "arena": 1504,
-    "webdev_rank": null,
-    "agent_rank": null,
-    "new": false
    }
   ],
   "seen": [
+   "GPT-6.3 Astra (Max)",
+   "GPT-6.3 Astra (Xhigh)",
    "Claude Opus 5.5 (Max, Default Fallback)",
    "Gemini 4 Carbon (Medium)",
    "GPT-6 Astra (Max)",
@@ -2641,12 +2654,10 @@
    "Gemini 4 Neon (Medium)",
    "GPT-6.1 Sol (Xhigh)",
    "GPT-6.1 Sol (High)",
-   "Claude Fable 5.1 (Max, Default Fallback)",
    "MiniMax-M4 (Max)",
    "Gemini 4 Neon (Low)",
-   "Claude Fable 5.1 (Medium, Default Fallback)",
-   "Claude Sonnet 5.5 (High, Default Fallback)",
-   "Muse Wonder (High)"
+   "GPT-6.3 Astra (Low)",
+   "Claude Fable 5.1 (Medium, Default Fallback)"
   ],
   "arena_count": 8
  }
