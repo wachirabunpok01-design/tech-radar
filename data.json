@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-11T23:26+00:00",
+ "updated": "2026-12-12T14:46+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00",
+   "time": "2026-12-12T14:46+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-11T23:26+00:00"
+   "time": "2026-12-12T14:46+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-11",
+   "date": "ดึงเมื่อ 2026-12-12",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -366,117 +366,117 @@
   ],
   "hn": [
    [
+    "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "128 คะแนน"
+   ],
+   [
+    "Search smuggling: AI rigs its research to prove its point",
+    "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "366 คะแนน"
+   ],
+   [
+    "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+    "https://engineersneedart.com/blog/phosphor/phosphor.html",
+    "33 คะแนน"
+   ],
+   [
     "GPT-6.3 Astra",
     "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "923 คะแนน"
+    "1573 คะแนน"
    ],
    [
-    "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-    "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-    "425 คะแนน"
+    "What the Old Internet Was and Why It Was Better",
+    "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "39 คะแนน"
    ],
    [
-    "Portable Markdown – A PDF Alternative",
-    "https://portablemarkdown.com",
-    "89 คะแนน"
+    "Show HN: Building a Peer to Peer \"Internet\"",
+    "https://github.com/plainprince/pwb",
+    "60 คะแนน"
    ],
    [
-    "Jank is being renamed to ClojureNative",
-    "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-    "229 คะแนน"
+    "Notes on the TRACE Act",
+    "https://neilmacintyre.com/posts/trace-act/",
+    "198 คะแนน"
+   ],
+   [
+    "Which UK city leaves you with the most money after rent?",
+    "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+    "18 คะแนน"
+   ],
+   [
+    "Theorems That Scale",
+    "https://theorem.dev/blog/theorems-that-scale/",
+    "22 คะแนน"
+   ],
+   [
+    "How Diplomats See the World",
+    "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "399 คะแนน"
+   ],
+   [
+    "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+    "https://github.com/Azzurriii/egron",
+    "5 คะแนน"
    ],
    [
     "Show HN: I built a retro game console for my kids",
     "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "25 คะแนน"
-   ],
-   [
-    "OpenFace – A permanent archive for open-source AI models",
-    "https://openface.co/",
-    "835 คะแนน"
-   ],
-   [
-    "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "https://arxiv.org/abs/2509.24372",
-    "160 คะแนน"
-   ],
-   [
-    "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "114 คะแนน"
-   ],
-   [
-    "Crush v1.0",
-    "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-    "157 คะแนน"
-   ],
-   [
-    "Lean is cool, but have you heard of Dafny?",
-    "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-    "135 คะแนน"
-   ],
-   [
-    "A Kind Thing More People Should Do",
-    "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-    "39 คะแนน"
-   ],
-   [
-    "Radius",
-    "https://earendil.com/posts/radius/",
-    "225 คะแนน"
+    "318 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "larpcity/larp",
-     "https://github.com/larpcity/larp",
-     "★16,076 HLSL"
-    ],
-    [
      "tiann/iDroid",
      "https://github.com/tiann/iDroid",
-     "★7,996 C++"
+     "★9,485 C++"
     ],
     [
      "HKUDS/Game-Anything",
      "https://github.com/HKUDS/Game-Anything",
-     "★6,210 JavaScript"
+     "★6,411 JavaScript"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★4,904 Python"
-    ],
-    [
-     "RitOnchain/awesome-claude-trading",
-     "https://github.com/RitOnchain/awesome-claude-trading",
-     "★4,351 Python"
-    ],
-    [
-     "51bodila/quant-trading-math",
-     "https://github.com/51bodila/quant-trading-math",
-     "★3,417 Python"
+     "★5,523 Python"
     ],
     [
      "skuza-oss/vodka",
      "https://github.com/skuza-oss/vodka",
-     "★3,377 HLSL"
+     "★4,788 HLSL"
     ],
     [
-     "Covex-Code/covex-neuron",
-     "https://github.com/Covex-Code/covex-neuron",
-     "★3,372 Python"
+     "RitOnchain/awesome-claude-trading",
+     "https://github.com/RitOnchain/awesome-claude-trading",
+     "★4,400 Python"
     ],
     [
-     "MiniMax-AI/MFlashKV",
-     "https://github.com/MiniMax-AI/MFlashKV",
-     "★2,996 C++"
+     "51bodila/quant-trading-math",
+     "https://github.com/51bodila/quant-trading-math",
+     "★3,611 Python"
     ],
     [
      "Misakago/langcore-live2d-studio",
      "https://github.com/Misakago/langcore-live2d-studio",
-     "★2,619 TypeScript"
+     "★2,829 TypeScript"
+    ],
+    [
+     "QwenLM/Qwen-SVG",
+     "https://github.com/QwenLM/Qwen-SVG",
+     "★2,821 "
+    ],
+    [
+     "anshpay/simbox",
+     "https://github.com/anshpay/simbox",
+     "★2,634 Python"
+    ],
+    [
+     "sai2fast/zword",
+     "https://github.com/sai2fast/zword",
+     "★2,620 Rust"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "51bodila/all-uncensored-ai",
       "https://github.com/51bodila/all-uncensored-ai",
-      "★4,904"
+      "★5,523"
      ],
      [
       "RitOnchain/awesome-claude-trading",
       "https://github.com/RitOnchain/awesome-claude-trading",
-      "★4,351"
+      "★4,400"
      ],
      [
       "51bodila/quant-trading-math",
       "https://github.com/51bodila/quant-trading-math",
-      "★3,417"
-     ],
-     [
-      "Covex-Code/covex-neuron",
-      "https://github.com/Covex-Code/covex-neuron",
-      "★3,372"
+      "★3,611"
      ],
      [
       "anshpay/simbox",
       "https://github.com/anshpay/simbox",
-      "★1,940"
+      "★2,634"
+     ],
+     [
+      "RitOnchain/awesome-free-ai-apis",
+      "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "★2,408"
      ]
     ],
     "TypeScript": [
      [
       "Misakago/langcore-live2d-studio",
       "https://github.com/Misakago/langcore-live2d-studio",
-      "★2,619"
+      "★2,829"
      ],
      [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★1,491"
-     ],
-     [
-      "BilibiliSponsorBlock/plugin",
-      "https://github.com/BilibiliSponsorBlock/plugin",
-      "★1,299"
-     ],
-     [
-      "vercel-labs/tui",
-      "https://github.com/vercel-labs/tui",
-      "★807"
+      "★1,604"
      ],
      [
       "DominikScholz/walzer",
       "https://github.com/DominikScholz/walzer",
-      "★715"
+      "★739"
+     ],
+     [
+      "bruceblay/materia-ui",
+      "https://github.com/bruceblay/materia-ui",
+      "★697"
+     ],
+     [
+      "haskaomni/koma-rig",
+      "https://github.com/haskaomni/koma-rig",
+      "★379"
      ]
     ],
     "Rust": [
      [
       "sai2fast/zword",
       "https://github.com/sai2fast/zword",
-      "★2,506"
+      "★2,620"
      ],
      [
       "QwinkleTee/fastsh",
       "https://github.com/QwinkleTee/fastsh",
-      "★1,988"
+      "★2,028"
      ],
      [
       "erkamyaman/sleepytoken",
       "https://github.com/erkamyaman/sleepytoken",
-      "★909"
-     ],
-     [
-      "agnogad/ohmyrust",
-      "https://github.com/agnogad/ohmyrust",
-      "★489"
+      "★1,019"
      ],
      [
       "Rover1218/PixelPerch",
       "https://github.com/Rover1218/PixelPerch",
-      "★446"
+      "★535"
+     ],
+     [
+      "marselnenaj/tachyon",
+      "https://github.com/marselnenaj/tachyon",
+      "★364"
      ]
     ],
     "Go": [
      [
-      "egoist/motionscript",
-      "https://github.com/egoist/motionscript",
-      "★212"
-     ],
-     [
       "openface-ai/openface",
       "https://github.com/openface-ai/openface",
-      "★152"
+      "★301"
      ],
      [
-      "boracomet/ohmyGO",
-      "https://github.com/boracomet/ohmyGO",
-      "★105"
+      "egoist/motionscript",
+      "https://github.com/egoist/motionscript",
+      "★237"
      ],
      [
       "KJGX66F/HomeIPHunter",
       "https://github.com/KJGX66F/HomeIPHunter",
-      "★103"
+      "★123"
      ],
      [
       "browser-use/ui-harness",
       "https://github.com/browser-use/ui-harness",
       "★91"
+     ],
+     [
+      "Falknat/VoxAuth",
+      "https://github.com/Falknat/VoxAuth",
+      "★80"
      ]
     ],
     "Swift": [
      [
       "atomsprout/vphone-windows",
       "https://github.com/atomsprout/vphone-windows",
-      "★1,982"
+      "★2,041"
      ],
      [
       "huami1314/WCLab",
       "https://github.com/huami1314/WCLab",
-      "★524"
+      "★613"
      ],
      [
       "ThinkOffApp/tensorfold-iphone",
       "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "★280"
+      "★319"
      ],
      [
       "BradleyFarquharson/cohere-metal",
       "https://github.com/BradleyFarquharson/cohere-metal",
-      "★187"
+      "★189"
      ],
      [
-      "computer-agent-labs/dew",
-      "https://github.com/computer-agent-labs/dew",
-      "★147"
+      "huami1314/Facet",
+      "https://github.com/huami1314/Facet",
+      "★150"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥8530"
-   ],
-   [
-    "unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥3433"
+    "♥8770"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥1738"
+    "♥1867"
+   ],
+   [
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥3530"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3001"
+    "♥3192"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥814"
-   ],
-   [
-    "baidu/Unlimited-SVG",
-    "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥3160"
+    "♥876"
    ],
    [
     "CohereLabs/cohere-transcribe-2.0",
     "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "♥856"
+    "♥896"
+   ],
+   [
+    "baidu/Unlimited-SVG",
+    "https://huggingface.co/baidu/Unlimited-SVG",
+    "♥3185"
    ],
    [
     "Nanbeige/Nanbeige4.3-3B",
     "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥977"
+    "♥1178"
+   ],
+   [
+    "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "♥674"
    ],
    [
     "Amazon-FMR/Ergo",
     "https://huggingface.co/Amazon-FMR/Ergo",
-    "♥3042"
-   ],
-   [
-    "strata-engine/Qwen4-35B-A3B-Strata",
-    "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-    "♥903"
+    "♥3073"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "291,153,095 /สัปดาห์"
+    "291,590,219 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,652,361 /สัปดาห์"
+    "28,623,713 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,527,697 /สัปดาห์"
+    "11,482,352 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,112,088 /สัปดาห์"
+    "14,157,868 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,099,529 /สัปดาห์"
+    "9,111,436 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "93,313,962 /สัปดาห์"
+    "93,496,049 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "312,686,557 /สัปดาห์"
+    "313,270,501 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "481,916,233 /สัปดาห์"
+    "482,832,934 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,239,384 /สัปดาห์"
+    "2,236,796 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "50,004,696 /สัปดาห์"
+    "50,061,296 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -829,8 +829,17 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Open-weight / Local models, Multimodal, AI Agents / Tool use. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
+   {
+    "name": "Open-weight / Local models",
+    "score": 13,
+    "hits": [
+     "open-source",
+     "qwen"
+    ],
+    "heat": 100
+   },
    {
     "name": "Multimodal",
     "score": 13,
@@ -843,7 +852,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -854,23 +863,14 @@
     "heat": 100
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 12,
-    "hits": [
-     "open-source",
-     "qwen"
-    ],
-    "heat": 100
-   },
-   {
     "name": "Coding assistants",
-    "score": 7,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 84
+    "heat": 100
    }
   ],
   "recommendations": [
@@ -954,20 +954,20 @@
    },
    {
     "tier": "watch",
-    "title": "GPT-6.3 Astra (Xhigh)",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "title": "Open-weight / local models",
+    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
     "tags": [
-     "ใหม่ในบอร์ด",
-     "OpenAI"
+     "open-weight",
+     "local"
     ]
    },
    {
-    "tier": "watch",
-    "title": "GPT-6.3 Astra (Low)",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "tier": "use",
+    "title": "Coding assistants / IDE agents",
+    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
     "tags": [
-     "ใหม่ในบอร์ด",
-     "OpenAI"
+     "coding",
+     "devtools"
     ]
    }
   ],
@@ -977,35 +977,19 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "ai_lead",
-    "text": "ผู้นำ AA เปลี่ยนจาก Claude Opus 5.5 (Max, Default Fallback) → GPT-6.3 Astra (Max)"
-   },
-   {
-    "kind": "ai_new",
-    "text": "โมเดลใหม่ใน Top: GPT-6.3 Astra (Max)"
-   },
-   {
-    "kind": "ai_new",
-    "text": "โมเดลใหม่ใน Top: GPT-6.3 Astra (Xhigh)"
-   },
-   {
-    "kind": "dim",
-    "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Fable 5.2 (xHigh) → Claude Opus 5.5 (Max)"
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: GPT-6.3 Astra"
+    "text": "HN ใหม่ในท็อป: Search smuggling: AI rigs its research to prove its point"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Portable Markdown – A PDF Alternative"
+    "text": "HN ใหม่ในท็อป: Phosphor3D (rendering 3D in HTML5 like it's 1996)"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 7 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1017,9 +1001,9 @@
     "GPT-6 Astra (Max)"
    ],
    "themes": [
+    "Open-weight / Local models",
     "Multimodal",
     "AI Agents / Tool use",
-    "Open-weight / Local models",
     "Coding assistants"
    ],
    "dim_leaders": [
@@ -1040,11 +1024,11 @@
     "Qwen: Qwen4 35B A3B"
    ],
    "hn_top": [
+    "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "Search smuggling: AI rigs its research to prove its point",
+    "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
     "GPT-6.3 Astra",
-    "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-    "Portable Markdown – A PDF Alternative",
-    "Jank is being renamed to ClojureNative",
-    "Show HN: I built a retro game console for my kids"
+    "What the Old Internet Was and Why It Was Better"
    ]
   },
   "year": 2026,
@@ -2457,7 +2441,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "GPT-6.3 Astra (Xhigh)",
@@ -2470,7 +2454,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -2626,7 +2610,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "Claude Fable 5.1 (Medium, Default Fallback)",
