@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:57+00:00",
+ "updated": "2026-12-13T21:30+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -9,8 +9,8 @@
    "GPT-6 Astra (Max)"
   ],
   "themes": [
-   "Multimodal",
    "AI Agents / Tool use",
+   "Multimodal",
    "Open-weight / Local models",
    "Coding assistants"
   ],
@@ -32,36 +32,36 @@
    "Qwen: Qwen4 35B A3B"
   ],
   "hn_top": [
-   "I found re-used images in Alzheimer's papers",
-   "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-   "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-   "The abc conjecture [pdf]",
-   "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors"
+   "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "AI is writing the equivalent of the public internet every 15 days",
+   "Ask HN: What are you working on? (December 2026)",
+   "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "Google Fi adds Verizon as a second 5G network"
   ]
  },
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: AI Agents / Tool use, Multimodal, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
-    "name": "Multimodal",
-    "score": 14,
-    "hits": [
-     "multimodal",
-     "vision",
-     "image"
-    ],
-    "heat": 100
-   },
-   {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 13,
     "hits": [
      "agent",
      "agents",
      "tool use",
      "tool-calling",
      "mcp"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Multimodal",
+    "score": 13,
+    "hits": [
+     "multimodal",
+     "vision",
+     "image"
     ],
     "heat": 100
    },
@@ -75,7 +75,7 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 11,
     "hits": [
      "coding",
      "copilot",
@@ -187,56 +187,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00",
+   "time": "2026-12-13T21:30+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-13T05:57+00:00"
+   "time": "2026-12-13T21:30+00:00"
   }
  }
 }
