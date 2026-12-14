@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-13T21:30+00:00",
+ "updated": "2026-12-14T13:59+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00",
+   "time": "2026-12-14T13:59+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-13T21:30+00:00"
+   "time": "2026-12-14T13:59+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-13",
+   "date": "ดึงเมื่อ 2026-12-14",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -314,6 +314,11 @@
  "live": {
   "or": [
    [
+    "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "2026-12-14 · context 1,048,576 · $0.15 / $0.60 ต่อล้าน tokens"
+   ],
+   [
     "OpenAI: GPT-6.3 Astra",
     "https://openrouter.ai/openai/gpt-6.3-astra",
     "2026-12-11 · context 1,050,000 · $8.00 / $40.00 ต่อล้าน tokens"
@@ -357,73 +362,68 @@
     "Recursive: Flint 1.1 (free)",
     "https://openrouter.ai/recursive/flint-v1.1:free",
     "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
-   ],
-   [
-    "Z.ai: GLM 5.4",
-    "https://openrouter.ai/z-ai/glm-5.4",
-    "2026-12-02 · context 1,048,576 · $1.40 / $4.40 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "DeepSeek-v4.1-Flash-1214",
+    "https://api-docs.deepseek.com/zh-cn/updates/",
+    "399 คะแนน"
+   ],
+   [
+    "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "588 คะแนน"
+   ],
+   [
+    "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "156 คะแนน"
+   ],
+   [
+    "Advent of NT4",
+    "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+    "55 คะแนน"
+   ],
+   [
+    "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "18 คะแนน"
+   ],
+   [
+    "I’m leaving Canonical and planning to support open source software in Namibia",
+    "https://vurt.org/articles/leaving-canonical/",
+    "538 คะแนน"
+   ],
+   [
+    "Falsehoods programmers believe about fonts (2018)",
+    "https://github.com/RoelN/Font-Falsehoods",
+    "4 คะแนน"
+   ],
+   [
+    "HashiCorp HCP Terraform is still down after the weekend",
+    "https://status.hashicorp.com",
+    "15 คะแนน"
+   ],
+   [
     "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
     "https://gravitylinux.org/blog/m4-release/",
-    "137 คะแนน"
+    "620 คะแนน"
    ],
    [
-    "AI is writing the equivalent of the public internet every 15 days",
-    "https://www.sid.ai/research/llm-output-vs-human-text",
-    "189 คะแนน"
-   ],
-   [
-    "Ask HN: What are you working on? (December 2026)",
-    "https://news.ycombinator.com/item?id=50880426",
-    "58 คะแนน"
-   ],
-   [
-    "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "162 คะแนน"
-   ],
-   [
-    "Google Fi adds Verizon as a second 5G network",
-    "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-    "92 คะแนน"
-   ],
-   [
-    "Native macOS on OnePlus Pad 2 Pro",
-    "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "Strudel Flow: a flow-based musical sequencer",
+    "https://xyflow.com/strudel-flow",
     "21 คะแนน"
    ],
    [
-    "Bild AI (YC W25) Is a Founding Product Engineer",
-    "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-    "1 คะแนน"
+    "Show HN: Clackety – Mechanical keyboard sounds for the web",
+    "https://clackety.hunvreus.workers.dev/",
+    "20 คะแนน"
    ],
    [
-    "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-    "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-    "134 คะแนน"
-   ],
-   [
-    "Consider the Lobster (2004) [pdf]",
-    "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-    "60 คะแนน"
-   ],
-   [
-    "First steps on a new server",
-    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "302 คะแนน"
-   ],
-   [
-    "A guide through civil court for people who show up alone",
-    "https://free.law/justice-initiatives/litigant-portal/",
-    "45 คะแนน"
-   ],
-   [
-    "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "249 คะแนน"
+    "Loading the Dice in SQLite",
+    "https://philipotoole.com/loading-the-dice-in-sqlite/",
+    "46 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "tiann/iDroid",
      "https://github.com/tiann/iDroid",
-     "★11,416 C++"
+     "★12,544 C++"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★6,177 Python"
+     "★6,540 Python"
     ],
     [
      "RitOnchain/awesome-claude-trading",
      "https://github.com/RitOnchain/awesome-claude-trading",
-     "★4,509 Python"
+     "★4,549 Python"
     ],
     [
      "51bodila/quant-trading-math",
      "https://github.com/51bodila/quant-trading-math",
-     "★3,769 Python"
+     "★3,868 Python"
     ],
     [
      "anshpay/simbox",
      "https://github.com/anshpay/simbox",
-     "★3,111 Python"
+     "★3,281 Python"
     ],
     [
      "Misakago/langcore-live2d-studio",
      "https://github.com/Misakago/langcore-live2d-studio",
-     "★3,082 TypeScript"
+     "★3,225 TypeScript"
     ],
     [
      "QwenLM/Qwen-SVG",
      "https://github.com/QwenLM/Qwen-SVG",
-     "★3,081 "
-    ],
-    [
-     "sai2fast/zword",
-     "https://github.com/sai2fast/zword",
-     "★2,775 Rust"
+     "★3,198 "
     ],
     [
      "RitOnchain/awesome-free-ai-apis",
      "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "★2,714 Python"
+     "★2,801 Python"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★1,922 Python"
+     "★2,272 Python"
+    ],
+    [
+     "anomalyco/tear",
+     "https://github.com/anomalyco/tear",
+     "★1,771 TypeScript"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "51bodila/all-uncensored-ai",
       "https://github.com/51bodila/all-uncensored-ai",
-      "★6,177"
+      "★6,540"
      ],
      [
       "RitOnchain/awesome-claude-trading",
       "https://github.com/RitOnchain/awesome-claude-trading",
-      "★4,509"
+      "★4,549"
      ],
      [
       "51bodila/quant-trading-math",
       "https://github.com/51bodila/quant-trading-math",
-      "★3,769"
+      "★3,868"
      ],
      [
       "anshpay/simbox",
       "https://github.com/anshpay/simbox",
-      "★3,111"
+      "★3,281"
      ],
      [
       "RitOnchain/awesome-free-ai-apis",
       "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "★2,714"
+      "★2,801"
      ]
     ],
     "TypeScript": [
      [
       "Misakago/langcore-live2d-studio",
       "https://github.com/Misakago/langcore-live2d-studio",
-      "★3,082"
+      "★3,225"
      ],
      [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★1,740"
+      "★1,771"
      ],
      [
-      "DominikScholz/walzer",
-      "https://github.com/DominikScholz/walzer",
-      "★785"
+      "philschmidd/veyra-wallet",
+      "https://github.com/philschmidd/veyra-wallet",
+      "★494"
      ],
      [
       "haskaomni/koma-rig",
       "https://github.com/haskaomni/koma-rig",
-      "★378"
+      "★381"
      ],
      [
       "antfu/sketch-svg-match",
       "https://github.com/antfu/sketch-svg-match",
-      "★369"
+      "★378"
      ]
     ],
     "Rust": [
      [
-      "sai2fast/zword",
-      "https://github.com/sai2fast/zword",
-      "★2,775"
-     ],
-     [
       "erkamyaman/sleepytoken",
       "https://github.com/erkamyaman/sleepytoken",
-      "★1,207"
-     ],
-     [
-      "Rover1218/PixelPerch",
-      "https://github.com/Rover1218/PixelPerch",
-      "★781"
+      "★1,420"
      ],
      [
       "anomalyco/baku",
       "https://github.com/anomalyco/baku",
-      "★436"
+      "★548"
      ],
      [
       "marselnenaj/tachyon",
       "https://github.com/marselnenaj/tachyon",
-      "★377"
+      "★385"
+     ],
+     [
+      "portable-markdown/pmd-rs",
+      "https://github.com/portable-markdown/pmd-rs",
+      "★310"
+     ],
+     [
+      "VGLALALA/vodka-rdna",
+      "https://github.com/VGLALALA/vodka-rdna",
+      "★282"
      ]
     ],
     "Go": [
      [
       "openface-ai/openface",
       "https://github.com/openface-ai/openface",
-      "★410"
+      "★443"
      ],
      [
       "egoist/motionscript",
       "https://github.com/egoist/motionscript",
-      "★260"
+      "★265"
      ],
      [
       "Falknat/VoxAuth",
       "https://github.com/Falknat/VoxAuth",
-      "★176"
+      "★175"
      ],
      [
-      "Gullix-Development-Team/Gullix",
-      "https://github.com/Gullix-Development-Team/Gullix",
-      "★102"
+      "LowerPyromancerLobby/react-todo-list-app",
+      "https://github.com/LowerPyromancerLobby/react-todo-list-app",
+      "★108"
      ],
      [
       "browser-use/ui-harness",
       "https://github.com/browser-use/ui-harness",
-      "★100"
+      "★104"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★667"
+      "★847"
      ],
      [
       "ThinkOffApp/tensorfold-iphone",
       "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "★380"
+      "★399"
+     ],
+     [
+      "Lunarion31/Sweep",
+      "https://github.com/Lunarion31/Sweep",
+      "★345"
      ],
      [
       "BradleyFarquharson/cohere-metal",
       "https://github.com/BradleyFarquharson/cohere-metal",
-      "★193"
-     ],
-     [
-      "computer-agent-labs/dew",
-      "https://github.com/computer-agent-labs/dew",
-      "★149"
+      "★194"
      ],
      [
       "blosmo/holodisc",
       "https://github.com/blosmo/holodisc",
-      "★144"
+      "★152"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥9222"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2041"
+    "♥9418"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥3723"
+    "♥3797"
+   ],
+   [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2123"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3432"
+    "♥3520"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥998"
+    "♥1050"
+   ],
+   [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "♥836"
    ],
    [
     "CohereLabs/cohere-transcribe-2.0",
     "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "♥952"
+    "♥990"
    ],
    [
     "Nanbeige/Nanbeige4.3-3B",
     "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1315"
+    "♥1478"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥566"
+    "♥665"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥804"
-   ],
-   [
-    "baidu/Unlimited-SVG",
-    "https://huggingface.co/baidu/Unlimited-SVG",
-    "♥3233"
+    "♥850"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "292,772,599 /สัปดาห์"
+    "293,771,700 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,635,697 /สัปดาห์"
+    "28,536,169 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,471,006 /สัปดาห์"
+    "11,443,998 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,249,480 /สัปดาห์"
+    "14,244,264 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,136,945 /สัปดาห์"
+    "9,184,033 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "94,260,668 /สัปดาห์"
+    "94,608,887 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "314,641,629 /สัปดาห์"
+    "315,488,186 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "485,396,043 /สัปดาห์"
+    "486,749,011 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,236,056 /สัปดาห์"
+    "2,241,265 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "50,346,382 /สัปดาห์"
+    "50,158,134 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -829,11 +829,31 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: AI Agents / Tool use, Multimodal, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Open-weight / Local models, Multimodal, AI Agents / Tool use. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
+    "name": "Open-weight / Local models",
+    "score": 17,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Multimodal",
+    "score": 14,
+    "hits": [
+     "multimodal",
+     "vision",
+     "image",
+     "audio"
+    ],
+    "heat": 100
+   },
+   {
     "name": "AI Agents / Tool use",
-    "score": 13,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -844,26 +864,8 @@
     "heat": 100
    },
    {
-    "name": "Multimodal",
-    "score": 13,
-    "hits": [
-     "multimodal",
-     "vision",
-     "image"
-    ],
-    "heat": 100
-   },
-   {
-    "name": "Open-weight / Local models",
-    "score": 12,
-    "hits": [
-     "qwen"
-    ],
-    "heat": 100
-   },
-   {
     "name": "Coding assistants",
-    "score": 11,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
@@ -885,11 +887,11 @@
    },
    {
     "tier": "use",
-    "title": "Claude Opus 5.5 (Max) · WebDev",
+    "title": "GPT-6.3 Astra (Max) · WebDev",
     "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend",
     "tags": [
      "WebDev",
-     "anthropic",
+     "openai",
      "เขียนเว็บ, UI, frontend"
     ]
    },
@@ -976,19 +978,23 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+    "kind": "dim",
+    "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Opus 5.5 (Max) → GPT-6.3 Astra (Max)"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: AI is writing the equivalent of the public internet every 15 days"
+    "text": "HN ใหม่ในท็อป: DeepSeek-v4.1-Flash-1214"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Ask HN: What are you working on? (December 2026)"
+    "text": "HN ใหม่ในท็อป: GitHub Sponsors is still not paying thousands of dollars to open source devs"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1000,14 +1006,14 @@
     "GPT-6 Astra (Max)"
    ],
    "themes": [
-    "AI Agents / Tool use",
-    "Multimodal",
     "Open-weight / Local models",
+    "Multimodal",
+    "AI Agents / Tool use",
     "Coding assistants"
    ],
    "dim_leaders": [
     "text:Gemini 4 Carbon (High)",
-    "webdev:Claude Opus 5.5 (Max)",
+    "webdev:GPT-6.3 Astra (Max)",
     "agent:Claude Fable 5.2 (Max)",
     "vision:Claude Fable 5 (High)",
     "search:Amazon-Web-Search-Agent",
@@ -1016,25 +1022,25 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "DeepSeek: DeepSeek V4.1 Flash 1214",
     "OpenAI: GPT-6.3 Astra",
     "OpenAI: GPT-6.3 Astra (batch)",
     "Google: Nano Banana 3",
-    "Meta: Muse Ember 1.1 (free)",
-    "Qwen: Qwen4 35B A3B"
+    "Meta: Muse Ember 1.1 (free)"
    ],
    "hn_top": [
-    "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "AI is writing the equivalent of the public internet every 15 days",
-    "Ask HN: What are you working on? (December 2026)",
-    "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "Google Fi adds Verizon as a second 5G network"
+    "DeepSeek-v4.1-Flash-1214",
+    "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "Advent of NT4",
+    "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
    ]
   },
   "year": 2026,
   "schema": 3
  },
  "dimensions": {
-  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→Gemini 4 Carbon (High), WebDev→Claude Opus 5.5 (Max), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
+  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→Gemini 4 Carbon (High), WebDev→GPT-6.3 Astra (Max), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
   "boards": [
    {
     "id": "text",
@@ -1153,104 +1159,104 @@
     "use": "เขียนเว็บ, UI, frontend",
     "tip": "เน้นงานสร้างเว็บและโค้ดหน้าบ้าน — สำคัญถ้าคุณใช้ AI ช่วยเขียนแอป",
     "score_kind": "elo",
-    "date": "2026-12-10",
-    "leader": "Claude Opus 5.5 (Max)",
+    "date": "2026-12-13",
+    "leader": "GPT-6.3 Astra (Max)",
     "items": [
      {
       "rank": 1,
-      "name": "Claude Opus 5.5 (Max)",
-      "org": "anthropic",
-      "score": 1817.3623296783314,
-      "votes": 6167,
-      "date": "2026-12-10",
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "score": 1951.279963333168,
+      "votes": 1576,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1817",
+      "score_label": "1951",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~6,167"
+      "meta": "โหวต/สังเกต ~1,576"
      },
      {
       "rank": 2,
-      "name": "Claude Fable 5.2 (xHigh)",
+      "name": "Claude Opus 5.5 (Max)",
       "org": "anthropic",
-      "score": 1815.4926677047265,
-      "votes": 3113,
-      "date": "2026-12-10",
+      "score": 1817.6679250130092,
+      "votes": 6292,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1815",
-      "bar": 100,
-      "meta": "โหวต/สังเกต ~3,113"
+      "score_label": "1818",
+      "bar": 93,
+      "meta": "โหวต/สังเกต ~6,292"
      },
      {
       "rank": 3,
-      "name": "GPT-6.2 Astra (Max)",
-      "org": "openai",
-      "score": 1772.242950648959,
-      "votes": 3787,
-      "date": "2026-12-10",
+      "name": "Claude Fable 5.2 (xHigh)",
+      "org": "anthropic",
+      "score": 1816.7024224471493,
+      "votes": 3259,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1772",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~3,787"
+      "score_label": "1817",
+      "bar": 93,
+      "meta": "โหวต/สังเกต ~3,259"
      },
      {
       "rank": 4,
-      "name": "Claude Sonnet 5.5 (xHigh)",
-      "org": "anthropic",
-      "score": 1771.628425648415,
-      "votes": 8278,
-      "date": "2026-12-10",
+      "name": "GPT-6.2 Astra (Max)",
+      "org": "openai",
+      "score": 1773.9986993061798,
+      "votes": 4001,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1772",
-      "bar": 97,
-      "meta": "โหวต/สังเกต ~8,278"
+      "score_label": "1774",
+      "bar": 91,
+      "meta": "โหวต/สังเกต ~4,001"
      },
      {
       "rank": 5,
-      "name": "GPT-6 Astra (Max)",
-      "org": "openai",
-      "score": 1764.6781412533594,
-      "votes": 10857,
-      "date": "2026-12-10",
+      "name": "Claude Sonnet 5.5 (xHigh)",
+      "org": "anthropic",
+      "score": 1770.9894930053324,
+      "votes": 8432,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1765",
-      "bar": 97,
-      "meta": "โหวต/สังเกต ~10,857"
+      "score_label": "1771",
+      "bar": 91,
+      "meta": "โหวต/สังเกต ~8,432"
      },
      {
       "rank": 6,
-      "name": "Gemini 4 Neon (xHigh)",
-      "org": "google",
-      "score": 1761.012838847995,
-      "votes": 4311,
-      "date": "2026-12-10",
+      "name": "GPT-6 Astra (Max)",
+      "org": "openai",
+      "score": 1765.230652399312,
+      "votes": 10981,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1761",
-      "bar": 97,
-      "meta": "โหวต/สังเกต ~4,311"
+      "score_label": "1765",
+      "bar": 90,
+      "meta": "โหวต/สังเกต ~10,981"
      },
      {
       "rank": 7,
       "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 1758.3277684907805,
-      "votes": 4592,
-      "date": "2026-12-10",
+      "score": 1759.154927529791,
+      "votes": 4719,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1758",
-      "bar": 97,
-      "meta": "โหวต/สังเกต ~4,592"
+      "score_label": "1759",
+      "bar": 90,
+      "meta": "โหวต/สังเกต ~4,719"
      },
      {
       "rank": 8,
-      "name": "GPT-6.2 Sol (Max)",
-      "org": "openai",
-      "score": 1752.6180143024728,
-      "votes": 3830,
-      "date": "2026-12-10",
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "score": 1757.013577256472,
+      "votes": 4572,
+      "date": "2026-12-13",
       "license": "Proprietary",
-      "score_label": "1753",
-      "bar": 96,
-      "meta": "โหวต/สังเกต ~3,830"
+      "score_label": "1757",
+      "bar": 90,
+      "meta": "โหวต/สังเกต ~4,572"
      }
     ]
    },
@@ -1924,9 +1930,9 @@
     "dim": "webdev",
     "label": "WebDev / Coding UI",
     "short": "WebDev",
-    "model": "Claude Opus 5.5 (Max)",
-    "org": "anthropic",
-    "score_label": "1817",
+    "model": "GPT-6.3 Astra (Max)",
+    "org": "openai",
+    "score_label": "1951",
     "use": "เขียนเว็บ, UI, frontend",
     "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend"
    },
@@ -2048,11 +2054,11 @@
     "appear": 3
    },
    {
-    "name": "Claude Opus 5.5 (Max)",
-    "org": "anthropic",
+    "name": "GPT-6.3 Astra (Max)",
+    "org": "openai",
     "ranks": {
      "webdev": 1,
-     "agent": 3
+     "agent": 2
     },
     "appear": 2
    },
@@ -2062,6 +2068,15 @@
     "ranks": {
      "text": 3,
      "factual": 2
+    },
+    "appear": 2
+   },
+   {
+    "name": "Claude Opus 5.5 (Max)",
+    "org": "anthropic",
+    "ranks": {
+     "webdev": 2,
+     "agent": 3
     },
     "appear": 2
    },
@@ -2084,15 +2099,6 @@
     "appear": 2
    },
    {
-    "name": "Gemini 4 Neon (xHigh)",
-    "org": "google",
-    "ranks": {
-     "webdev": 6,
-     "agent": 4
-    },
-    "appear": 2
-   },
-   {
     "name": "Claude Opus 4.7",
     "org": "anthropic",
     "ranks": {
@@ -2102,11 +2108,11 @@
     "appear": 2
    },
    {
-    "name": "Muse Wonder (Max)",
-    "org": "meta",
+    "name": "Gemini 4 Neon (xHigh)",
+    "org": "google",
     "ranks": {
-     "text": 7,
-     "factual": 6
+     "webdev": 8,
+     "agent": 4
     },
     "appear": 2
    }
@@ -2307,6 +2313,24 @@
       "modality": "text+image+file+audio+video->text"
      },
      {
+      "name": "Z.ai: GLM Latest (free)",
+      "org": "~z-ai",
+      "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text->text",
+      "context": 1048576,
+      "blended": 0.0,
+      "modality": "text->text"
+     },
+     {
+      "name": "Z.ai: GLM 5.3 (free)",
+      "org": "z-ai",
+      "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text->text",
+      "context": 1048576,
+      "blended": 0.0,
+      "modality": "text->text"
+     },
+     {
       "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
       "org": "nvidia",
       "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
@@ -2330,24 +2354,6 @@
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
       "note": "context 1,000,000 · ~$0.00/ล้านผสม · text->text",
       "context": 1000000,
-      "blended": 0.0,
-      "modality": "text->text"
-     },
-     {
-      "name": "Recursive: Flint Latest (free)",
-      "org": "~recursive",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
-      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
-      "context": 262144,
-      "blended": 0.0,
-      "modality": "text->text"
-     },
-     {
-      "name": "Recursive: Flint 1.1 (free)",
-      "org": "recursive",
-      "url": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
-      "context": 262144,
       "blended": 0.0,
       "modality": "text->text"
      }
@@ -2437,7 +2443,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
+    "webdev_rank": 1,
     "agent_rank": 2,
     "new": false
    },
@@ -2450,7 +2456,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
+    "webdev_rank": 1,
     "agent_rank": 2,
     "new": false
    },
@@ -2463,7 +2469,7 @@
     "price": null,
     "speed": null,
     "arena": 1514,
-    "webdev_rank": 1,
+    "webdev_rank": 2,
     "agent_rank": 6,
     "new": false
    },
@@ -2489,7 +2495,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 5,
+    "webdev_rank": 6,
     "agent_rank": null,
     "new": false
    },
@@ -2502,7 +2508,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 2,
+    "webdev_rank": 3,
     "agent_rank": 1,
     "new": false
    },
@@ -2515,7 +2521,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 8,
+    "webdev_rank": null,
     "agent_rank": null,
     "new": false
    },
@@ -2528,7 +2534,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": 5,
+    "webdev_rank": 6,
     "agent_rank": null,
     "new": false
    },
@@ -2541,7 +2547,7 @@
     "price": null,
     "speed": null,
     "arena": 1523,
-    "webdev_rank": 6,
+    "webdev_rank": 8,
     "agent_rank": 4,
     "new": false
    },
@@ -2593,7 +2599,7 @@
     "price": null,
     "speed": null,
     "arena": 1523,
-    "webdev_rank": 6,
+    "webdev_rank": 8,
     "agent_rank": 4,
     "new": false
    },
@@ -2606,7 +2612,7 @@
     "price": null,
     "speed": null,
     "arena": null,
-    "webdev_rank": null,
+    "webdev_rank": 1,
     "agent_rank": 2,
     "new": false
    },
