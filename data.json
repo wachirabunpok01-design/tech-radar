@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-14T13:59+00:00",
+ "updated": "2026-12-15T11:59+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00",
+   "time": "2026-12-15T11:59+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-14T13:59+00:00"
+   "time": "2026-12-15T11:59+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-14",
+   "date": "ดึงเมื่อ 2026-12-15",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -316,7 +316,12 @@
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214",
     "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "2026-12-14 · context 1,048,576 · $0.15 / $0.60 ต่อล้าน tokens"
+    "2026-12-14 · context 1,048,576 · $0.02 / $0.38 ต่อล้าน tokens"
+   ],
+   [
+    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+    "2026-12-14 · context 1,048,576 · $0.05 / $0.20 ต่อล้าน tokens"
    ],
    [
     "OpenAI: GPT-6.3 Astra",
@@ -357,73 +362,68 @@
     "Recursive: Flint Latest (free)",
     "https://openrouter.ai/~recursive/flint-latest:free",
     "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
-   ],
-   [
-    "Recursive: Flint 1.1 (free)",
-    "https://openrouter.ai/recursive/flint-v1.1:free",
-    "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "Principles of Loop Engineering",
+    "https://jonathannen.com/principles-of-loop-engineering/",
+    "22 คะแนน"
+   ],
+   [
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "681 คะแนน"
+   ],
+   [
+    "Skydive",
+    "https://openai.com/index/meet-skydive/",
+    "1470 คะแนน"
+   ],
+   [
     "DeepSeek-v4.1-Flash-1214",
     "https://api-docs.deepseek.com/zh-cn/updates/",
-    "399 คะแนน"
+    "2209 คะแนน"
    ],
    [
-    "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "https://tadhglewis.dev/github-sponsors-not-paid/",
-    "588 คะแนน"
+    "How to get P-384 certificates from Let's Encrypt",
+    "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "164 คะแนน"
    ],
    [
-    "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "156 คะแนน"
+    "Qualcomm builds its next flagship phone chip like a laptop processor",
+    "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+    "76 คะแนน"
    ],
    [
-    "Advent of NT4",
-    "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-    "55 คะแนน"
+    "Technical Review at Oxide",
+    "https://rfd.shared.oxide.computer/rfd/0801",
+    "398 คะแนน"
    ],
    [
-    "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-    "18 คะแนน"
+    "Mecari – Japanese pronunciation and pitch accent predictor",
+    "https://google.github.io/mecari/",
+    "53 คะแนน"
    ],
    [
-    "I’m leaving Canonical and planning to support open source software in Namibia",
-    "https://vurt.org/articles/leaving-canonical/",
-    "538 คะแนน"
+    "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "https://github.com/ds-kimi/keytremor",
+    "357 คะแนน"
    ],
    [
-    "Falsehoods programmers believe about fonts (2018)",
-    "https://github.com/RoelN/Font-Falsehoods",
-    "4 คะแนน"
+    "Kill Your Darlings: Your Network Edge Needs to Go",
+    "https://taggart-tech.com/edge/",
+    "131 คะแนน"
    ],
    [
-    "HashiCorp HCP Terraform is still down after the weekend",
-    "https://status.hashicorp.com",
-    "15 คะแนน"
+    "Gemini Agent",
+    "https://gemini.google/overview/agent/",
+    "555 คะแนน"
    ],
    [
-    "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "https://gravitylinux.org/blog/m4-release/",
-    "620 คะแนน"
-   ],
-   [
-    "Strudel Flow: a flow-based musical sequencer",
-    "https://xyflow.com/strudel-flow",
-    "21 คะแนน"
-   ],
-   [
-    "Show HN: Clackety – Mechanical keyboard sounds for the web",
-    "https://clackety.hunvreus.workers.dev/",
-    "20 คะแนน"
-   ],
-   [
-    "Loading the Dice in SQLite",
-    "https://philipotoole.com/loading-the-dice-in-sqlite/",
-    "46 คะแนน"
+    "No home",
+    "https://ethanmarcotte.com/wrote/no-home/",
+    "463 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "tiann/iDroid",
      "https://github.com/tiann/iDroid",
-     "★12,544 C++"
+     "★13,571 C++"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★6,540 Python"
-    ],
-    [
-     "RitOnchain/awesome-claude-trading",
-     "https://github.com/RitOnchain/awesome-claude-trading",
-     "★4,549 Python"
+     "★6,844 Python"
     ],
     [
      "51bodila/quant-trading-math",
      "https://github.com/51bodila/quant-trading-math",
-     "★3,868 Python"
-    ],
-    [
-     "anshpay/simbox",
-     "https://github.com/anshpay/simbox",
-     "★3,281 Python"
+     "★3,941 Python"
     ],
     [
      "Misakago/langcore-live2d-studio",
      "https://github.com/Misakago/langcore-live2d-studio",
-     "★3,225 TypeScript"
-    ],
-    [
-     "QwenLM/Qwen-SVG",
-     "https://github.com/QwenLM/Qwen-SVG",
-     "★3,198 "
+     "★3,391 TypeScript"
     ],
     [
      "RitOnchain/awesome-free-ai-apis",
      "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "★2,801 Python"
+     "★2,908 Python"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★2,272 Python"
+     "★2,564 Python"
+    ],
+    [
+     "anomalyco/blood",
+     "https://github.com/anomalyco/blood",
+     "★1,966 "
     ],
     [
      "anomalyco/tear",
      "https://github.com/anomalyco/tear",
-     "★1,771 TypeScript"
+     "★1,862 TypeScript"
+    ],
+    [
+     "petergpt/cpp-3d-styles",
+     "https://github.com/petergpt/cpp-3d-styles",
+     "★1,851 C++"
+    ],
+    [
+     "walidboulanouar/freefall",
+     "https://github.com/walidboulanouar/freefall",
+     "★1,705 Python"
     ]
    ],
    "by_lang": {
@@ -484,93 +484,93 @@
      [
       "51bodila/all-uncensored-ai",
       "https://github.com/51bodila/all-uncensored-ai",
-      "★6,540"
-     ],
-     [
-      "RitOnchain/awesome-claude-trading",
-      "https://github.com/RitOnchain/awesome-claude-trading",
-      "★4,549"
+      "★6,844"
      ],
      [
       "51bodila/quant-trading-math",
       "https://github.com/51bodila/quant-trading-math",
-      "★3,868"
-     ],
-     [
-      "anshpay/simbox",
-      "https://github.com/anshpay/simbox",
-      "★3,281"
+      "★3,941"
      ],
      [
       "RitOnchain/awesome-free-ai-apis",
       "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "★2,801"
+      "★2,908"
+     ],
+     [
+      "ACE-Music/ACE-Music-V1-Flash",
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "★2,564"
+     ],
+     [
+      "walidboulanouar/freefall",
+      "https://github.com/walidboulanouar/freefall",
+      "★1,705"
      ]
     ],
     "TypeScript": [
      [
       "Misakago/langcore-live2d-studio",
       "https://github.com/Misakago/langcore-live2d-studio",
-      "★3,225"
+      "★3,391"
      ],
      [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★1,771"
+      "★1,862"
      ],
      [
-      "philschmidd/veyra-wallet",
-      "https://github.com/philschmidd/veyra-wallet",
-      "★494"
+      "future-agi/omega",
+      "https://github.com/future-agi/omega",
+      "★559"
      ],
      [
       "haskaomni/koma-rig",
       "https://github.com/haskaomni/koma-rig",
-      "★381"
+      "★385"
      ],
      [
       "antfu/sketch-svg-match",
       "https://github.com/antfu/sketch-svg-match",
-      "★378"
+      "★384"
      ]
     ],
     "Rust": [
      [
-      "erkamyaman/sleepytoken",
-      "https://github.com/erkamyaman/sleepytoken",
-      "★1,420"
-     ],
-     [
-      "anomalyco/baku",
-      "https://github.com/anomalyco/baku",
-      "★548"
-     ],
-     [
       "marselnenaj/tachyon",
       "https://github.com/marselnenaj/tachyon",
-      "★385"
+      "★403"
      ],
      [
       "portable-markdown/pmd-rs",
       "https://github.com/portable-markdown/pmd-rs",
-      "★310"
+      "★373"
      ],
      [
       "VGLALALA/vodka-rdna",
       "https://github.com/VGLALALA/vodka-rdna",
-      "★282"
+      "★372"
+     ],
+     [
+      "sahenjp/RustXNG",
+      "https://github.com/sahenjp/RustXNG",
+      "★271"
+     ],
+     [
+      "ProtonLumo/lumo-code",
+      "https://github.com/ProtonLumo/lumo-code",
+      "★244"
      ]
     ],
     "Go": [
      [
       "openface-ai/openface",
       "https://github.com/openface-ai/openface",
-      "★443"
+      "★467"
      ],
      [
       "egoist/motionscript",
       "https://github.com/egoist/motionscript",
-      "★265"
+      "★269"
      ],
      [
       "Falknat/VoxAuth",
@@ -578,95 +578,95 @@
       "★175"
      ],
      [
-      "LowerPyromancerLobby/react-todo-list-app",
-      "https://github.com/LowerPyromancerLobby/react-todo-list-app",
-      "★108"
+      "grahamhelton/atel",
+      "https://github.com/grahamhelton/atel",
+      "★174"
      ],
      [
-      "browser-use/ui-harness",
-      "https://github.com/browser-use/ui-harness",
-      "★104"
+      "antirez/macchinazero",
+      "https://github.com/antirez/macchinazero",
+      "★113"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★847"
-     ],
-     [
-      "ThinkOffApp/tensorfold-iphone",
-      "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "★399"
+      "★960"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★345"
-     ],
-     [
-      "BradleyFarquharson/cohere-metal",
-      "https://github.com/BradleyFarquharson/cohere-metal",
-      "★194"
+      "★388"
      ],
      [
       "blosmo/holodisc",
       "https://github.com/blosmo/holodisc",
-      "★152"
+      "★162"
+     ],
+     [
+      "mattt/mdexclude",
+      "https://github.com/mattt/mdexclude",
+      "★120"
+     ],
+     [
+      "jaytel0/direct-screen-sharing",
+      "https://github.com/jaytel0/direct-screen-sharing",
+      "★116"
      ]
     ]
    }
   },
   "hf": [
    [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "♥2520"
+   ],
+   [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥9418"
-   ],
-   [
-    "unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥3797"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2123"
+    "♥9757"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3520"
+    "♥3713"
+   ],
+   [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2206"
+   ],
+   [
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥3929"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1050"
-   ],
-   [
-    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥836"
-   ],
-   [
-    "CohereLabs/cohere-transcribe-2.0",
-    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "♥990"
-   ],
-   [
-    "Nanbeige/Nanbeige4.3-3B",
-    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1478"
+    "♥1143"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥665"
+    "♥781"
+   ],
+   [
+    "Nanbeige/Nanbeige4.3-3B",
+    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "♥1535"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥850"
+    "♥967"
+   ],
+   [
+    "ukisai/Swift-Qwen4-35B-A3B",
+    "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+    "♥516"
    ]
   ],
   "npm": [
@@ -688,12 +688,12 @@
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,244,264 /สัปดาห์"
+    "14,320,967 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,184,033 /สัปดาห์"
+    "9,235,418 /สัปดาห์"
    ],
    [
     "next",
@@ -713,7 +713,7 @@
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,241,265 /สัปดาห์"
+    "2,228,580 /สัปดาห์"
    ],
    [
     "ai",
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "Open-weight / Local models",
-    "score": 17,
+    "score": 18,
     "hits": [
      "deepseek",
      "qwen"
@@ -847,13 +847,13 @@
      "multimodal",
      "vision",
      "image",
-     "audio"
+     "video"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -865,13 +865,21 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 11,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
     "heat": 100
+   },
+   {
+    "name": "Edge / On-device AI",
+    "score": 1,
+    "hits": [
+     "edge"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -978,20 +986,20 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "dim",
-    "text": "ผู้นำมิติ webdev เปลี่ยน: Claude Opus 5.5 (Max) → GPT-6.3 Astra (Max)"
+    "kind": "theme_up",
+    "text": "ธีมขึ้นแรง: Edge / On-device AI"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: DeepSeek-v4.1-Flash-1214"
+    "text": "HN ใหม่ในท็อป: Principles of Loop Engineering"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: GitHub Sponsors is still not paying thousands of dollars to open source devs"
+    "text": "HN ใหม่ในท็อป: GPT-6.3 Astra is a beast at video creation and 3D modeling"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log"
+    "text": "HN ใหม่ในท็อป: Skydive"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
@@ -1009,7 +1017,8 @@
     "Open-weight / Local models",
     "Multimodal",
     "AI Agents / Tool use",
-    "Coding assistants"
+    "Coding assistants",
+    "Edge / On-device AI"
    ],
    "dim_leaders": [
     "text:Gemini 4 Carbon (High)",
@@ -1023,17 +1032,17 @@
    ],
    "or_top": [
     "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "OpenAI: GPT-6.3 Astra",
     "OpenAI: GPT-6.3 Astra (batch)",
-    "Google: Nano Banana 3",
-    "Meta: Muse Ember 1.1 (free)"
+    "Google: Nano Banana 3"
    ],
    "hn_top": [
+    "Principles of Loop Engineering",
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "Skydive",
     "DeepSeek-v4.1-Flash-1214",
-    "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "Advent of NT4",
-    "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
+    "How to get P-384 certificates from Let's Encrypt"
    ]
   },
   "year": 2026,
@@ -2220,21 +2229,21 @@
       "modality": "text->text"
      },
      {
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "org": "nvidia",
-      "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-      "note": "context 1,048,576 · ~$0.04/ล้านผสม · text->text",
-      "context": 1048576,
-      "blended": 0.0375,
-      "modality": "text->text"
-     },
-     {
-      "name": "Z.ai: GLM Flash Latest",
-      "org": "~z-ai",
-      "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+      "name": "Qwen: Qwen4 35B A3B",
+      "org": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image+video->text",
       "context": 1048576,
-      "blended": 0.047075,
+      "blended": 0.054,
+      "modality": "text+image+video->text"
+     },
+     {
+      "name": "Qwen: Qwen3.7 Flash",
+      "org": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen3.7-flash",
+      "note": "context 1,000,000 · ~$0.06/ล้านผสม · text+image+video->text",
+      "context": 1000000,
+      "blended": 0.055,
       "modality": "text+image+video->text"
      }
     ]
