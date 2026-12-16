@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:55+00:00",
+ "updated": "2026-12-16T17:11+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -33,11 +33,11 @@
    "DeepSeek: DeepSeek V4.1 Flash 1214"
   ],
   "hn_top": [
-   "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "Researcher releases iOS zero-day after no response from Apple",
-   "OpenPilot 1.0",
-   "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "Way faster lossless compression with LLMs"
+   "Gemini Titanium",
+   "Micron and Apple expand partnership with American-made memory",
+   "Allstate has been attacked almost continuously by AI tools",
+   "Opensky – Open-source alternative to OpenAI Skydive",
+   "Decoupling the Unix Dynamic Linker from the C Library"
   ]
  },
  "trends": {
@@ -48,7 +48,7 @@
     "name": "Open-weight / Local models",
     "score": 16,
     "hits": [
-     "open-weight",
+     "open-source",
      "deepseek",
      "qwen"
     ],
@@ -199,56 +199,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00",
+   "time": "2026-12-16T17:11+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   }
  }
 }

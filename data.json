@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-16T05:55+00:00",
+ "updated": "2026-12-16T17:11+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00",
+   "time": "2026-12-16T17:11+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-16T05:55+00:00"
+   "time": "2026-12-16T17:11+00:00"
   }
  },
  "tables": [
@@ -359,71 +359,71 @@
     "2026-12-08 · context 131,072 · $1.50 / $7.50 ต่อล้าน tokens"
    ],
    [
-    "Meta: Muse Ember 1.1 (free)",
-    "https://openrouter.ai/meta/muse-ember-1.1:free",
-    "2026-12-08 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
+    "Meta: Muse Ember 1.1",
+    "https://openrouter.ai/meta/muse-ember-1.1",
+    "2026-12-08 · context 1,048,576 · $0.07 / $0.35 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "Gemini Titanium",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "202 คะแนน"
+   ],
+   [
+    "Micron and Apple expand partnership with American-made memory",
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "184 คะแนน"
+   ],
+   [
+    "Allstate has been attacked almost continuously by AI tools",
+    "https://www.allstate.com/serviceupdate",
+    "59 คะแนน"
+   ],
+   [
+    "Opensky – Open-source alternative to OpenAI Skydive",
+    "https://github.com/saadkamal/opensky",
+    "127 คะแนน"
+   ],
+   [
+    "Decoupling the Unix Dynamic Linker from the C Library",
+    "https://arxiv.org/abs/2612.23815",
+    "128 คะแนน"
+   ],
+   [
+    "Statular (YC S23) Is Hiring a Founding Engineer",
+    "https://www.workatastartup.com/jobs/130698",
+    "1 คะแนน"
+   ],
+   [
+    "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "https://blog.ui.com/article/introducing-unifi-remote",
+    "182 คะแนน"
+   ],
+   [
+    "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "163 คะแนน"
+   ],
+   [
+    "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "https://cloud-lab-lovis.vercel.app",
+    "350 คะแนน"
+   ],
+   [
     "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
     "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "437 คะแนน"
+    "933 คะแนน"
    ],
    [
     "Researcher releases iOS zero-day after no response from Apple",
     "https://github.com/lostfnm/hotd0g",
-    "1987 คะแนน"
+    "2434 คะแนน"
    ],
    [
-    "OpenPilot 1.0",
-    "https://blog.comma.ai/openpilot1.0/",
-    "731 คะแนน"
-   ],
-   [
-    "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "https://www.health100.com/phr_privacy_policy",
-    "357 คะแนน"
-   ],
-   [
-    "Way faster lossless compression with LLMs",
-    "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "85 คะแนน"
-   ],
-   [
-    "Gemini Decision 2",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "319 คะแนน"
-   ],
-   [
-    "AI attack tools are making margin calls on tech debt",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "91 คะแนน"
-   ],
-   [
-    "The 'magical' Shell history: Atuin",
-    "https://swissmakers.ch/en/shell-history-atuin/",
-    "21 คะแนน"
-   ],
-   [
-    "We call upon Congress to protect open source and open-weight A.I.",
-    "https://openintelligence.foundation/protect-open-models/",
-    "603 คะแนน"
-   ],
-   [
-    "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-    "https://sparkyniner.github.io/undertone/",
-    "9 คะแนน"
-   ],
-   [
-    "MacKenzie Scott donates $1B to Feeding America",
-    "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-    "77 คะแนน"
-   ],
-   [
-    "Hospital closures cut patient mortality by shifting patients to better hospitals",
-    "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-    "82 คะแนน"
+    "OpenAI: Dynamic Weird Machine Programming",
+    "https://openai.com/index/dynamic-weird-machine-programming/",
+    "53 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★9,703 Python"
+     "★16,177 Python"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★7,033 Python"
+     "★7,115 Python"
     ],
     [
      "RitOnchain/awesome-free-ai-apis",
      "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "★3,001 Python"
+     "★3,030 Python"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★2,757 Python"
+     "★2,876 Python"
     ],
     [
      "anomalyco/blood",
      "https://github.com/anomalyco/blood",
-     "★2,125 "
-    ],
-    [
-     "petergpt/cpp-3d-styles",
-     "https://github.com/petergpt/cpp-3d-styles",
-     "★2,001 C++"
-    ],
-    [
-     "anomalyco/tear",
-     "https://github.com/anomalyco/tear",
-     "★1,913 TypeScript"
-    ],
-    [
-     "lostfnm/hotd0g",
-     "https://github.com/lostfnm/hotd0g",
-     "★1,381 Objective-C"
+     "★2,214 "
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★1,179 JavaScript"
+     "★2,088 JavaScript"
     ],
     [
-     "51bodila/awesome-chatgpt-trading",
-     "https://github.com/51bodila/awesome-chatgpt-trading",
-     "★1,132 Python"
+     "petergpt/cpp-3d-styles",
+     "https://github.com/petergpt/cpp-3d-styles",
+     "★2,075 C++"
+    ],
+    [
+     "anomalyco/tear",
+     "https://github.com/anomalyco/tear",
+     "★1,946 TypeScript"
+    ],
+    [
+     "lostfnm/hotd0g",
+     "https://github.com/lostfnm/hotd0g",
+     "★1,781 Objective-C"
+    ],
+    [
+     "future-agi/omega",
+     "https://github.com/future-agi/omega",
+     "★1,301 TypeScript"
     ]
    ],
    "by_lang": {
@@ -484,39 +484,44 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★9,703"
+      "★16,177"
      ],
      [
       "51bodila/all-uncensored-ai",
       "https://github.com/51bodila/all-uncensored-ai",
-      "★7,033"
+      "★7,115"
      ],
      [
       "RitOnchain/awesome-free-ai-apis",
       "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "★3,001"
+      "★3,030"
      ],
      [
       "ACE-Music/ACE-Music-V1-Flash",
       "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "★2,757"
+      "★2,876"
      ],
      [
       "51bodila/awesome-chatgpt-trading",
       "https://github.com/51bodila/awesome-chatgpt-trading",
-      "★1,132"
+      "★1,144"
      ]
     ],
     "TypeScript": [
      [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★1,913"
+      "★1,946"
      ],
      [
       "future-agi/omega",
       "https://github.com/future-agi/omega",
-      "★965"
+      "★1,301"
+     ],
+     [
+      "felixpy/tailfin",
+      "https://github.com/felixpy/tailfin",
+      "★244"
      ],
      [
       "soflomart/proof-of-humanity",
@@ -524,95 +529,90 @@
       "★239"
      ],
      [
-      "felixpy/tailfin",
-      "https://github.com/felixpy/tailfin",
-      "★228"
-     ],
-     [
       "tinyhumansai/problems-of-life",
       "https://github.com/tinyhumansai/problems-of-life",
-      "★219"
+      "★224"
      ]
     ],
     "Rust": [
      [
+      "lymvista/DeskDive",
+      "https://github.com/lymvista/DeskDive",
+      "★714"
+     ],
+     [
       "VGLALALA/vodka-rdna",
       "https://github.com/VGLALALA/vodka-rdna",
-      "★439"
+      "★464"
      ],
      [
       "portable-markdown/pmd-rs",
       "https://github.com/portable-markdown/pmd-rs",
-      "★391"
+      "★398"
      ],
      [
       "sahenjp/RustXNG",
       "https://github.com/sahenjp/RustXNG",
-      "★294"
+      "★303"
      ],
      [
       "ProtonLumo/lumo-code",
       "https://github.com/ProtonLumo/lumo-code",
-      "★251"
-     ],
-     [
-      "todo-laterx/zalux-r",
-      "https://github.com/todo-laterx/zalux-r",
-      "★210"
+      "★252"
      ]
     ],
     "Go": [
      [
-      "openface-ai/openface",
-      "https://github.com/openface-ai/openface",
-      "★479"
-     ],
-     [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★387"
+      "★498"
+     ],
+     [
+      "openface-ai/openface",
+      "https://github.com/openface-ai/openface",
+      "★484"
      ],
      [
       "grahamhelton/atel",
       "https://github.com/grahamhelton/atel",
-      "★207"
+      "★225"
      ],
      [
       "Falknat/VoxAuth",
       "https://github.com/Falknat/VoxAuth",
-      "★203"
+      "★207"
      ],
      [
-      "antirez/macchinazero",
-      "https://github.com/antirez/macchinazero",
-      "★134"
+      "KJGX66F/HomeGuardian",
+      "https://github.com/KJGX66F/HomeGuardian",
+      "★146"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★1,021"
+      "★1,116"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★399"
-     ],
-     [
-      "seg6/underlay",
-      "https://github.com/seg6/underlay",
-      "★179"
-     ],
-     [
-      "blosmo/holodisc",
-      "https://github.com/blosmo/holodisc",
-      "★167"
+      "★404"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★167"
+      "★226"
+     ],
+     [
+      "seg6/underlay",
+      "https://github.com/seg6/underlay",
+      "★183"
+     ],
+     [
+      "blosmo/holodisc",
+      "https://github.com/blosmo/holodisc",
+      "★170"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥2940"
+    "♥3139"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥9986"
-   ],
-   [
-    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3885"
+    "♥10088"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1232"
+    "♥1265"
+   ],
+   [
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥3955"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2296"
-   ],
-   [
-    "unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4057"
+    "♥2323"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥896"
+    "♥935"
    ],
    [
-    "Nanbeige/Nanbeige4.3-3B",
-    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1609"
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥4086"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥1064"
+    "♥1092"
+   ],
+   [
+    "Nanbeige/Nanbeige4.3-3B",
+    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "♥1623"
    ],
    [
     "ukisai/Swift-Qwen4-35B-A3B",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥587"
+    "♥598"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "295,477,741 /สัปดาห์"
+    "297,604,908 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,476,483 /สัปดาห์"
+    "28,621,844 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,477,302 /สัปดาห์"
+    "11,528,968 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,320,967 /สัปดาห์"
+    "14,332,632 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,235,418 /สัปดาห์"
+    "9,415,513 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "95,293,893 /สัปดาห์"
+    "95,983,522 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "317,389,986 /สัปดาห์"
+    "320,126,999 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "489,073,567 /สัปดาห์"
+    "492,771,478 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,228,580 /สัปดาห์"
+    "2,230,587 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "50,647,060 /สัปดาห์"
+    "51,077,854 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -835,7 +835,7 @@
     "name": "Open-weight / Local models",
     "score": 16,
     "hits": [
-     "open-weight",
+     "open-source",
      "deepseek",
      "qwen"
     ],
@@ -1000,15 +1000,15 @@
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
+    "text": "HN ใหม่ในท็อป: Gemini Titanium"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Researcher releases iOS zero-day after no response from Apple"
+    "text": "HN ใหม่ในท็อป: Micron and Apple expand partnership with American-made memory"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: OpenPilot 1.0"
+    "text": "HN ใหม่ในท็อป: Allstate has been attacked almost continuously by AI tools"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 6 รายการจากรอบก่อน"
@@ -1047,11 +1047,11 @@
     "DeepSeek: DeepSeek V4.1 Flash 1214"
    ],
    "hn_top": [
-    "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "Researcher releases iOS zero-day after no response from Apple",
-    "OpenPilot 1.0",
-    "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "Way faster lossless compression with LLMs"
+    "Gemini Titanium",
+    "Micron and Apple expand partnership with American-made memory",
+    "Allstate has been attacked almost continuously by AI tools",
+    "Opensky – Open-source alternative to OpenAI Skydive",
+    "Decoupling the Unix Dynamic Linker from the C Library"
    ]
   },
   "year": 2026,
@@ -2265,6 +2265,15 @@
     "tip": "ใช้เมื่องานไม่ใช่แค่ข้อความ",
     "items": [
      {
+      "name": "Meta: Muse Ember 1.1",
+      "org": "meta",
+      "url": "https://openrouter.ai/meta/muse-ember-1.1",
+      "note": "context 1,048,576 · ~$0.14/ล้านผสม · text+image+file+audio+video->text",
+      "context": 1048576,
+      "blended": 0.14,
+      "modality": "text+image+file+audio+video->text"
+     },
+     {
       "name": "Google: Gemini 2.5 Flash Lite",
       "org": "google",
       "url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
@@ -2308,15 +2317,6 @@
       "context": 1048576,
       "blended": 0.5625,
       "modality": "text+image+file+audio+video->text"
-     },
-     {
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "org": "google",
-      "url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
-      "note": "context 1,048,576 · ~$0.56/ล้านผสม · text+image+file+audio+video->text",
-      "context": 1048576,
-      "blended": 0.5625,
-      "modality": "text+image+file+audio+video->text"
      }
     ]
    },
@@ -2324,15 +2324,6 @@
     "title": "มีโหมด Reasoning",
     "tip": "โมเดลที่ OpenRouter ติดธง reasoning",
     "items": [
-     {
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "org": "meta",
-      "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "note": "context 1,048,576 · ~$0.00/ล้านผสม · text+image+file+audio+video->text",
-      "context": 1048576,
-      "blended": 0.0,
-      "modality": "text+image+file+audio+video->text"
-     },
      {
       "name": "Z.ai: GLM Latest (free)",
       "org": "~z-ai",
@@ -2375,6 +2366,15 @@
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
       "note": "context 1,000,000 · ~$0.00/ล้านผสม · text->text",
       "context": 1000000,
+      "blended": 0.0,
+      "modality": "text->text"
+     },
+     {
+      "name": "Recursive: Flint Latest (free)",
+      "org": "~recursive",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "note": "context 262,144 · ~$0.00/ล้านผสม · text->text",
+      "context": 262144,
       "blended": 0.0,
       "modality": "text->text"
      }
