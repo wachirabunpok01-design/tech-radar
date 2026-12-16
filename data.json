@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-15T11:59+00:00",
+ "updated": "2026-12-16T05:55+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00",
+   "time": "2026-12-16T05:55+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-15T11:59+00:00"
+   "time": "2026-12-16T05:55+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-15",
+   "date": "ดึงเมื่อ 2026-12-16",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -256,49 +256,49 @@
    "id": "lm",
    "tab": "LMArena",
    "title": "LMArena Text: ความชอบของผู้ใช้จริง",
-   "date": "ข้อมูลวันที่ 2026-11-22",
+   "date": "ข้อมูลวันที่ 2026-12-15",
    "why": "ผู้ใช้เปรียบเทียบคำตอบของสองโมเดลแบบไม่รู้ชื่อแล้วโหวต สะท้อนว่าคนชอบคำตอบแบบไหนจริง",
    "items": [
     [
+     "GPT-6.3 Astra (Max)",
+     "1546",
+     "openai",
+     "โหวต/สังเกต ~2,096",
+     100
+    ],
+    [
      "Gemini 4 Carbon (High)",
-     "1539",
+     "1538",
      "google",
-     "โหวต/สังเกต ~4,255",
+     "โหวต/สังเกต ~11,605",
      100
     ],
     [
      "Gemini 4 Argon (High)",
-     "1528",
+     "1531",
      "google",
-     "โหวต/สังเกต ~28,856",
+     "โหวต/สังเกต ~44,618",
      99
     ],
     [
-     "Gemini 4 Neon (High)",
-     "1523",
+     "Gemini 4 Neon (xHigh)",
+     "1521",
      "google",
-     "โหวต/สังเกต ~5,611",
-     99
+     "โหวต/สังเกต ~13,288",
+     98
     ],
     [
      "Claude Opus 5.5 (High)",
-     "1514",
+     "1511",
      "anthropic",
-     "โหวต/สังเกต ~18,959",
+     "โหวต/สังเกต ~24,035",
      98
     ],
     [
      "Claude Fable 5.1 (Max)",
-     "1512",
+     "1510",
      "anthropic",
-     "โหวต/สังเกต ~22,920",
-     98
-    ],
-    [
-     "Claude Opus 5 (Max)",
-     "1506",
-     "anthropic",
-     "โหวต/สังเกต ~35,495",
+     "โหวต/สังเกต ~26,964",
      98
     ]
    ],
@@ -314,9 +314,29 @@
  "live": {
   "or": [
    [
+    "Google: Lyria 4",
+    "https://openrouter.ai/google/lyria-4",
+    "2026-12-15 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
+   [
+    "MagicPath: Juice 1",
+    "https://openrouter.ai/juice/juice-1",
+    "2026-12-15 · context 32,000 · $4.00 / $22.00 ต่อล้าน tokens"
+   ],
+   [
+    "Qwen: Qwen3.8 Flash Next",
+    "https://openrouter.ai/qwen/qwen3.8-flash-next",
+    "2026-12-15 · context 262,144 · $0.15 / $0.50 ต่อล้าน tokens"
+   ],
+   [
+    "ScaleDown: Toolcall Fast (free)",
+    "https://openrouter.ai/scaledown/toolcall-fast:free",
+    "2026-12-15 · context 100,000 · $0.00 / $0.00 ต่อล้าน tokens"
+   ],
+   [
     "DeepSeek: DeepSeek V4.1 Flash 1214",
     "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "2026-12-14 · context 1,048,576 · $0.02 / $0.38 ต่อล้าน tokens"
+    "2026-12-14 · context 1,048,576 · $0.15 / $0.60 ต่อล้าน tokens"
    ],
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -342,277 +362,257 @@
     "Meta: Muse Ember 1.1 (free)",
     "https://openrouter.ai/meta/muse-ember-1.1:free",
     "2026-12-08 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
-   ],
-   [
-    "Qwen: Qwen4 35B A3B",
-    "https://openrouter.ai/qwen/qwen4-35b-a3b",
-    "2026-12-04 · context 1,048,576 · $0.02 / $0.14 ต่อล้าน tokens"
-   ],
-   [
-    "Qwen: Qwen4 35B A3B (TEE)",
-    "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-    "2026-12-04 · context 1,048,576 · $0.03 / $0.17 ต่อล้าน tokens"
-   ],
-   [
-    "MiniMax: MiniMax M4",
-    "https://openrouter.ai/minimax/minimax-m4",
-    "2026-12-03 · context 1,000,000 · $0.80 / $3.10 ต่อล้าน tokens"
-   ],
-   [
-    "Recursive: Flint Latest (free)",
-    "https://openrouter.ai/~recursive/flint-latest:free",
-    "2026-12-02 · context 262,144 · $0.00 / $0.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Principles of Loop Engineering",
-    "https://jonathannen.com/principles-of-loop-engineering/",
-    "22 คะแนน"
+    "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "437 คะแนน"
    ],
    [
-    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "681 คะแนน"
+    "Researcher releases iOS zero-day after no response from Apple",
+    "https://github.com/lostfnm/hotd0g",
+    "1987 คะแนน"
    ],
    [
-    "Skydive",
-    "https://openai.com/index/meet-skydive/",
-    "1470 คะแนน"
+    "OpenPilot 1.0",
+    "https://blog.comma.ai/openpilot1.0/",
+    "731 คะแนน"
    ],
    [
-    "DeepSeek-v4.1-Flash-1214",
-    "https://api-docs.deepseek.com/zh-cn/updates/",
-    "2209 คะแนน"
-   ],
-   [
-    "How to get P-384 certificates from Let's Encrypt",
-    "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-    "164 คะแนน"
-   ],
-   [
-    "Qualcomm builds its next flagship phone chip like a laptop processor",
-    "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-    "76 คะแนน"
-   ],
-   [
-    "Technical Review at Oxide",
-    "https://rfd.shared.oxide.computer/rfd/0801",
-    "398 คะแนน"
-   ],
-   [
-    "Mecari – Japanese pronunciation and pitch accent predictor",
-    "https://google.github.io/mecari/",
-    "53 คะแนน"
-   ],
-   [
-    "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "https://github.com/ds-kimi/keytremor",
+    "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "https://www.health100.com/phr_privacy_policy",
     "357 คะแนน"
    ],
    [
-    "Kill Your Darlings: Your Network Edge Needs to Go",
-    "https://taggart-tech.com/edge/",
-    "131 คะแนน"
+    "Way faster lossless compression with LLMs",
+    "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "85 คะแนน"
    ],
    [
-    "Gemini Agent",
-    "https://gemini.google/overview/agent/",
-    "555 คะแนน"
+    "Gemini Decision 2",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "319 คะแนน"
    ],
    [
-    "No home",
-    "https://ethanmarcotte.com/wrote/no-home/",
-    "463 คะแนน"
+    "AI attack tools are making margin calls on tech debt",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "91 คะแนน"
+   ],
+   [
+    "The 'magical' Shell history: Atuin",
+    "https://swissmakers.ch/en/shell-history-atuin/",
+    "21 คะแนน"
+   ],
+   [
+    "We call upon Congress to protect open source and open-weight A.I.",
+    "https://openintelligence.foundation/protect-open-models/",
+    "603 คะแนน"
+   ],
+   [
+    "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "https://sparkyniner.github.io/undertone/",
+    "9 คะแนน"
+   ],
+   [
+    "MacKenzie Scott donates $1B to Feeding America",
+    "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+    "77 คะแนน"
+   ],
+   [
+    "Hospital closures cut patient mortality by shifting patients to better hospitals",
+    "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+    "82 คะแนน"
    ]
   ],
   "gh": {
    "top": [
     [
-     "tiann/iDroid",
-     "https://github.com/tiann/iDroid",
-     "★13,571 C++"
+     "walidboulanouar/freefall",
+     "https://github.com/walidboulanouar/freefall",
+     "★9,703 Python"
     ],
     [
      "51bodila/all-uncensored-ai",
      "https://github.com/51bodila/all-uncensored-ai",
-     "★6,844 Python"
-    ],
-    [
-     "51bodila/quant-trading-math",
-     "https://github.com/51bodila/quant-trading-math",
-     "★3,941 Python"
-    ],
-    [
-     "Misakago/langcore-live2d-studio",
-     "https://github.com/Misakago/langcore-live2d-studio",
-     "★3,391 TypeScript"
+     "★7,033 Python"
     ],
     [
      "RitOnchain/awesome-free-ai-apis",
      "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "★2,908 Python"
+     "★3,001 Python"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★2,564 Python"
+     "★2,757 Python"
     ],
     [
      "anomalyco/blood",
      "https://github.com/anomalyco/blood",
-     "★1,966 "
-    ],
-    [
-     "anomalyco/tear",
-     "https://github.com/anomalyco/tear",
-     "★1,862 TypeScript"
+     "★2,125 "
     ],
     [
      "petergpt/cpp-3d-styles",
      "https://github.com/petergpt/cpp-3d-styles",
-     "★1,851 C++"
+     "★2,001 C++"
     ],
     [
-     "walidboulanouar/freefall",
-     "https://github.com/walidboulanouar/freefall",
-     "★1,705 Python"
+     "anomalyco/tear",
+     "https://github.com/anomalyco/tear",
+     "★1,913 TypeScript"
+    ],
+    [
+     "lostfnm/hotd0g",
+     "https://github.com/lostfnm/hotd0g",
+     "★1,381 Objective-C"
+    ],
+    [
+     "saadkamal/opensky",
+     "https://github.com/saadkamal/opensky",
+     "★1,179 JavaScript"
+    ],
+    [
+     "51bodila/awesome-chatgpt-trading",
+     "https://github.com/51bodila/awesome-chatgpt-trading",
+     "★1,132 Python"
     ]
    ],
    "by_lang": {
     "Python": [
      [
-      "51bodila/all-uncensored-ai",
-      "https://github.com/51bodila/all-uncensored-ai",
-      "★6,844"
+      "walidboulanouar/freefall",
+      "https://github.com/walidboulanouar/freefall",
+      "★9,703"
      ],
      [
-      "51bodila/quant-trading-math",
-      "https://github.com/51bodila/quant-trading-math",
-      "★3,941"
+      "51bodila/all-uncensored-ai",
+      "https://github.com/51bodila/all-uncensored-ai",
+      "★7,033"
      ],
      [
       "RitOnchain/awesome-free-ai-apis",
       "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "★2,908"
+      "★3,001"
      ],
      [
       "ACE-Music/ACE-Music-V1-Flash",
       "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "★2,564"
+      "★2,757"
      ],
      [
-      "walidboulanouar/freefall",
-      "https://github.com/walidboulanouar/freefall",
-      "★1,705"
+      "51bodila/awesome-chatgpt-trading",
+      "https://github.com/51bodila/awesome-chatgpt-trading",
+      "★1,132"
      ]
     ],
     "TypeScript": [
      [
-      "Misakago/langcore-live2d-studio",
-      "https://github.com/Misakago/langcore-live2d-studio",
-      "★3,391"
-     ],
-     [
       "anomalyco/tear",
       "https://github.com/anomalyco/tear",
-      "★1,862"
+      "★1,913"
      ],
      [
       "future-agi/omega",
       "https://github.com/future-agi/omega",
-      "★559"
+      "★965"
      ],
      [
-      "haskaomni/koma-rig",
-      "https://github.com/haskaomni/koma-rig",
-      "★385"
+      "soflomart/proof-of-humanity",
+      "https://github.com/soflomart/proof-of-humanity",
+      "★239"
      ],
      [
-      "antfu/sketch-svg-match",
-      "https://github.com/antfu/sketch-svg-match",
-      "★384"
+      "felixpy/tailfin",
+      "https://github.com/felixpy/tailfin",
+      "★228"
+     ],
+     [
+      "tinyhumansai/problems-of-life",
+      "https://github.com/tinyhumansai/problems-of-life",
+      "★219"
      ]
     ],
     "Rust": [
      [
-      "marselnenaj/tachyon",
-      "https://github.com/marselnenaj/tachyon",
-      "★403"
+      "VGLALALA/vodka-rdna",
+      "https://github.com/VGLALALA/vodka-rdna",
+      "★439"
      ],
      [
       "portable-markdown/pmd-rs",
       "https://github.com/portable-markdown/pmd-rs",
-      "★373"
-     ],
-     [
-      "VGLALALA/vodka-rdna",
-      "https://github.com/VGLALALA/vodka-rdna",
-      "★372"
+      "★391"
      ],
      [
       "sahenjp/RustXNG",
       "https://github.com/sahenjp/RustXNG",
-      "★271"
+      "★294"
      ],
      [
       "ProtonLumo/lumo-code",
       "https://github.com/ProtonLumo/lumo-code",
-      "★244"
+      "★251"
+     ],
+     [
+      "todo-laterx/zalux-r",
+      "https://github.com/todo-laterx/zalux-r",
+      "★210"
      ]
     ],
     "Go": [
      [
       "openface-ai/openface",
       "https://github.com/openface-ai/openface",
-      "★467"
+      "★479"
      ],
      [
-      "egoist/motionscript",
-      "https://github.com/egoist/motionscript",
-      "★269"
-     ],
-     [
-      "Falknat/VoxAuth",
-      "https://github.com/Falknat/VoxAuth",
-      "★175"
+      "icodehq/icode-dive",
+      "https://github.com/icodehq/icode-dive",
+      "★387"
      ],
      [
       "grahamhelton/atel",
       "https://github.com/grahamhelton/atel",
-      "★174"
+      "★207"
+     ],
+     [
+      "Falknat/VoxAuth",
+      "https://github.com/Falknat/VoxAuth",
+      "★203"
      ],
      [
       "antirez/macchinazero",
       "https://github.com/antirez/macchinazero",
-      "★113"
+      "★134"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★960"
+      "★1,021"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★388"
+      "★399"
+     ],
+     [
+      "seg6/underlay",
+      "https://github.com/seg6/underlay",
+      "★179"
      ],
      [
       "blosmo/holodisc",
       "https://github.com/blosmo/holodisc",
-      "★162"
+      "★167"
      ],
      [
-      "mattt/mdexclude",
-      "https://github.com/mattt/mdexclude",
-      "★120"
-     ],
-     [
-      "jaytel0/direct-screen-sharing",
-      "https://github.com/jaytel0/direct-screen-sharing",
-      "★116"
+      "os6/nocamera",
+      "https://github.com/os6/nocamera",
+      "★167"
      ]
     ]
    }
@@ -621,69 +621,69 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥2520"
+    "♥2940"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥9757"
+    "♥9986"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3713"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2206"
-   ],
-   [
-    "unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥3929"
+    "♥3885"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1143"
+    "♥1232"
+   ],
+   [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2296"
+   ],
+   [
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥4057"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥781"
+    "♥896"
    ],
    [
     "Nanbeige/Nanbeige4.3-3B",
     "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1535"
+    "♥1609"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥967"
+    "♥1064"
    ],
    [
     "ukisai/Swift-Qwen4-35B-A3B",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥516"
+    "♥587"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "293,771,700 /สัปดาห์"
+    "295,477,741 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,536,169 /สัปดาห์"
+    "28,476,483 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,443,998 /สัปดาห์"
+    "11,477,302 /สัปดาห์"
    ],
    [
     "solid-js",
@@ -698,17 +698,17 @@
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "94,608,887 /สัปดาห์"
+    "95,293,893 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "315,488,186 /สัปดาห์"
+    "317,389,986 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "486,749,011 /สัปดาห์"
+    "489,073,567 /สัปดาห์"
    ],
    [
     "@openai/agents",
@@ -718,10 +718,20 @@
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "50,158,134 /สัปดาห์"
+    "50,647,060 /สัปดาห์"
    ]
   ],
   "kev": [
+   [
+    "CVE-2026-142119 ONLYOFFICE Workspace",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+    "เพิ่มเมื่อ 2026-12-15"
+   ],
+   [
+    "CVE-2026-123903 Broadcom VMware vCenter Server",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+    "เพิ่มเมื่อ 2026-12-15"
+   ],
    [
     "CVE-2026-140097 Vite Vite",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
@@ -761,23 +771,13 @@
     "CVE-2026-142748 Microsoft .NET Framework",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
     "เพิ่มเมื่อ 2026-12-09"
-   ],
-   [
-    "CVE-2026-145717 F5 BIG-IP APM",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-    "เพิ่มเมื่อ 2026-12-09"
-   ],
-   [
-    "CVE-2026-144435 F5 AI Guardrails and Red Team",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-    "เพิ่มเมื่อ 2026-12-09"
    ]
   ],
   "epss": [
    [
     "CVE-2026-99999",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-99999",
-    "EPSS 0.006"
+    "EPSS 0.008"
    ],
    [
     "CVE-2026-99997",
@@ -833,8 +833,9 @@
   "themes": [
    {
     "name": "Open-weight / Local models",
-    "score": 18,
+    "score": 16,
     "hits": [
+     "open-weight",
      "deepseek",
      "qwen"
     ],
@@ -853,7 +854,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -865,7 +866,7 @@
    },
    {
     "name": "Coding assistants",
-    "score": 11,
+    "score": 10,
     "hits": [
      "coding",
      "copilot",
@@ -874,10 +875,10 @@
     "heat": 100
    },
    {
-    "name": "Edge / On-device AI",
+    "name": "Security / Exploit awareness",
     "score": 1,
     "hits": [
-     "edge"
+     "zero-day"
     ],
     "heat": 12
    }
@@ -885,11 +886,11 @@
   "recommendations": [
    {
     "tier": "use",
-    "title": "Gemini 4 Carbon (High) · Text",
+    "title": "GPT-6.3 Astra (Max) · Text",
     "why": "อันดับ 1 บน LMArena · Text — เหมาะงาน: chat, อธิบาย, ร่างข้อความ",
     "tags": [
      "Text",
-     "google",
+     "openai",
      "chat, อธิบาย, ร่างข้อความ"
     ]
    },
@@ -935,11 +936,11 @@
    },
    {
     "tier": "use",
-    "title": "Gemini 4 Carbon (High) · Factual",
+    "title": "GPT-6.3 Astra (Max) · Factual",
     "why": "อันดับ 1 บน LMArena · Factual — เหมาะงาน: คำตอบที่ต้องถูกต้อง",
     "tags": [
      "Factual",
-     "google",
+     "openai",
      "คำตอบที่ต้องถูกต้อง"
     ]
    },
@@ -950,15 +951,6 @@
     "tags": [
      "ความสามารถสูง",
      "OpenAI"
-    ]
-   },
-   {
-    "tier": "watch",
-    "title": "Gemini 4 Carbon (Medium)",
-    "why": "คนชอบสูงบน LMArena (1539) แม้คะแนนทดสอบอาจไม่สูงสุด — เหมาะงานสนทนา/เขียน",
-    "tags": [
-     "user preference",
-     "Google"
     ]
    },
    {
@@ -978,6 +970,15 @@
      "coding",
      "devtools"
     ]
+   },
+   {
+    "tier": "caution",
+    "title": "CVE-2026-142119 ONLYOFFICE Workspace",
+    "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
+    "tags": [
+     "security",
+     "KEV"
+    ]
    }
   ],
   "method": "นับคำจากแหล่งสด + อันดับโมเดล ไม่ใช่ความเห็นบรรณาธิการ — รีเฟรชอัตโนมัติทุกครั้งที่สคริปต์รัน"
@@ -987,22 +988,30 @@
   "items": [
    {
     "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: Edge / On-device AI"
+    "text": "ธีมขึ้นแรง: Security / Exploit awareness"
+   },
+   {
+    "kind": "dim",
+    "text": "ผู้นำมิติ text เปลี่ยน: Gemini 4 Carbon (High) → GPT-6.3 Astra (Max)"
+   },
+   {
+    "kind": "dim",
+    "text": "ผู้นำมิติ factual เปลี่ยน: Gemini 4 Carbon (High) → GPT-6.3 Astra (Max)"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Principles of Loop Engineering"
+    "text": "HN ใหม่ในท็อป: Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: GPT-6.3 Astra is a beast at video creation and 3D modeling"
+    "text": "HN ใหม่ในท็อป: Researcher releases iOS zero-day after no response from Apple"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Skydive"
+    "text": "HN ใหม่ในท็อป: OpenPilot 1.0"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 6 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1018,38 +1027,38 @@
     "Multimodal",
     "AI Agents / Tool use",
     "Coding assistants",
-    "Edge / On-device AI"
+    "Security / Exploit awareness"
    ],
    "dim_leaders": [
-    "text:Gemini 4 Carbon (High)",
+    "text:GPT-6.3 Astra (Max)",
     "webdev:GPT-6.3 Astra (Max)",
     "agent:Claude Fable 5.2 (Max)",
     "vision:Claude Fable 5 (High)",
     "search:Amazon-Web-Search-Agent",
-    "factual:Gemini 4 Carbon (High)",
+    "factual:GPT-6.3 Astra (Max)",
     "document:Claude Fable 5.1 (Max)",
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
-    "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "OpenAI: GPT-6.3 Astra",
-    "OpenAI: GPT-6.3 Astra (batch)",
-    "Google: Nano Banana 3"
+    "Google: Lyria 4",
+    "MagicPath: Juice 1",
+    "Qwen: Qwen3.8 Flash Next",
+    "ScaleDown: Toolcall Fast (free)",
+    "DeepSeek: DeepSeek V4.1 Flash 1214"
    ],
    "hn_top": [
-    "Principles of Loop Engineering",
-    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "Skydive",
-    "DeepSeek-v4.1-Flash-1214",
-    "How to get P-384 certificates from Let's Encrypt"
+    "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "Researcher releases iOS zero-day after no response from Apple",
+    "OpenPilot 1.0",
+    "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "Way faster lossless compression with LLMs"
    ]
   },
   "year": 2026,
   "schema": 3
  },
  "dimensions": {
-  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→Gemini 4 Carbon (High), WebDev→GPT-6.3 Astra (Max), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
+  "blurb": "ตอนนี้ผู้นำคนละมิติ: Text→GPT-6.3 Astra (Max), WebDev→GPT-6.3 Astra (Max), Agent→Claude Fable 5.2 (Max), Vision→Claude Fable 5 (High) — เลือกตามงาน ไม่ใช่ตามชื่อดังอย่างเดียว",
   "boards": [
    {
     "id": "text",
@@ -1059,104 +1068,104 @@
     "use": "chat, อธิบาย, ร่างข้อความ",
     "tip": "คะแนนจากโหวตผู้ใช้จริงในงานคุย/เขียนทั่วไป — เหมาะเป็น default สำหรับงานภาษา",
     "score_kind": "elo",
-    "date": "2026-11-22",
-    "leader": "Gemini 4 Carbon (High)",
+    "date": "2026-12-15",
+    "leader": "GPT-6.3 Astra (Max)",
     "items": [
      {
       "rank": 1,
-      "name": "Gemini 4 Carbon (High)",
-      "org": "google",
-      "score": 1538.8733656178997,
-      "votes": 4255,
-      "date": "2026-11-22",
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "score": 1545.989999654918,
+      "votes": 2096,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1539",
+      "score_label": "1546",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~4,255"
+      "meta": "โหวต/สังเกต ~2,096"
      },
      {
       "rank": 2,
-      "name": "Gemini 4 Argon (High)",
+      "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 1527.6707454486746,
-      "votes": 28856,
-      "date": "2026-11-22",
+      "score": 1538.3912719852137,
+      "votes": 11605,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1528",
-      "bar": 99,
-      "meta": "โหวต/สังเกต ~28,856"
+      "score_label": "1538",
+      "bar": 100,
+      "meta": "โหวต/สังเกต ~11,605"
      },
      {
       "rank": 3,
-      "name": "Gemini 4 Neon (High)",
+      "name": "Gemini 4 Argon (High)",
       "org": "google",
-      "score": 1522.8896905416118,
-      "votes": 5611,
-      "date": "2026-11-22",
+      "score": 1530.9224015076377,
+      "votes": 44618,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1523",
+      "score_label": "1531",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~5,611"
+      "meta": "โหวต/สังเกต ~44,618"
      },
      {
       "rank": 4,
-      "name": "Claude Opus 5.5 (High)",
-      "org": "anthropic",
-      "score": 1514.1182801107798,
-      "votes": 18959,
-      "date": "2026-11-22",
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "score": 1521.3396228347772,
+      "votes": 13288,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1514",
+      "score_label": "1521",
       "bar": 98,
-      "meta": "โหวต/สังเกต ~18,959"
+      "meta": "โหวต/สังเกต ~13,288"
      },
      {
       "rank": 5,
-      "name": "Claude Fable 5.1 (Max)",
+      "name": "Claude Opus 5.5 (High)",
       "org": "anthropic",
-      "score": 1511.7703155455783,
-      "votes": 22920,
-      "date": "2026-11-22",
+      "score": 1511.2366702565862,
+      "votes": 24035,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1512",
+      "score_label": "1511",
       "bar": 98,
-      "meta": "โหวต/สังเกต ~22,920"
+      "meta": "โหวต/สังเกต ~24,035"
      },
      {
       "rank": 6,
-      "name": "Claude Opus 5 (Max)",
+      "name": "Claude Fable 5.1 (Max)",
       "org": "anthropic",
-      "score": 1506.1795360065344,
-      "votes": 35495,
-      "date": "2026-11-22",
+      "score": 1509.935520869333,
+      "votes": 26964,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1506",
+      "score_label": "1510",
       "bar": 98,
-      "meta": "โหวต/สังเกต ~35,495"
+      "meta": "โหวต/สังเกต ~26,964"
      },
      {
       "rank": 7,
-      "name": "Muse Wonder (Max)",
-      "org": "meta",
-      "score": 1503.6619735295121,
-      "votes": 17102,
-      "date": "2026-11-22",
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "org": "google",
+      "score": 1506.8315922969489,
+      "votes": 12415,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1504",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~17,102"
+      "score_label": "1507",
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~12,415"
      },
      {
       "rank": 8,
-      "name": "Claude Opus 5 (High)",
+      "name": "Claude Opus 5 (Max)",
       "org": "anthropic",
-      "score": 1502.1947940909968,
-      "votes": 73350,
-      "date": "2026-11-22",
+      "score": 1506.2522254698279,
+      "votes": 35336,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1502",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~73,350"
+      "score_label": "1506",
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~35,336"
      }
     ]
    },
@@ -1168,104 +1177,104 @@
     "use": "เขียนเว็บ, UI, frontend",
     "tip": "เน้นงานสร้างเว็บและโค้ดหน้าบ้าน — สำคัญถ้าคุณใช้ AI ช่วยเขียนแอป",
     "score_kind": "elo",
-    "date": "2026-12-13",
+    "date": "2026-12-15",
     "leader": "GPT-6.3 Astra (Max)",
     "items": [
      {
       "rank": 1,
       "name": "GPT-6.3 Astra (Max)",
       "org": "openai",
-      "score": 1951.279963333168,
-      "votes": 1576,
-      "date": "2026-12-13",
+      "score": 1948.9930092413672,
+      "votes": 1727,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1951",
+      "score_label": "1949",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~1,576"
+      "meta": "โหวต/สังเกต ~1,727"
      },
      {
       "rank": 2,
       "name": "Claude Opus 5.5 (Max)",
       "org": "anthropic",
-      "score": 1817.6679250130092,
-      "votes": 6292,
-      "date": "2026-12-13",
+      "score": 1817.5561685956013,
+      "votes": 6333,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1818",
       "bar": 93,
-      "meta": "โหวต/สังเกต ~6,292"
+      "meta": "โหวต/สังเกต ~6,333"
      },
      {
       "rank": 3,
       "name": "Claude Fable 5.2 (xHigh)",
       "org": "anthropic",
-      "score": 1816.7024224471493,
-      "votes": 3259,
-      "date": "2026-12-13",
+      "score": 1816.6788961463783,
+      "votes": 3333,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1817",
       "bar": 93,
-      "meta": "โหวต/สังเกต ~3,259"
+      "meta": "โหวต/สังเกต ~3,333"
      },
      {
       "rank": 4,
       "name": "GPT-6.2 Astra (Max)",
       "org": "openai",
-      "score": 1773.9986993061798,
-      "votes": 4001,
-      "date": "2026-12-13",
+      "score": 1776.3140426800921,
+      "votes": 4094,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1774",
+      "score_label": "1776",
       "bar": 91,
-      "meta": "โหวต/สังเกต ~4,001"
+      "meta": "โหวต/สังเกต ~4,094"
      },
      {
       "rank": 5,
       "name": "Claude Sonnet 5.5 (xHigh)",
       "org": "anthropic",
-      "score": 1770.9894930053324,
-      "votes": 8432,
-      "date": "2026-12-13",
+      "score": 1770.942693507868,
+      "votes": 8426,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1771",
       "bar": 91,
-      "meta": "โหวต/สังเกต ~8,432"
+      "meta": "โหวต/สังเกต ~8,426"
      },
      {
       "rank": 6,
       "name": "GPT-6 Astra (Max)",
       "org": "openai",
-      "score": 1765.230652399312,
-      "votes": 10981,
-      "date": "2026-12-13",
+      "score": 1765.6767550768045,
+      "votes": 11005,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1765",
-      "bar": 90,
-      "meta": "โหวต/สังเกต ~10,981"
+      "score_label": "1766",
+      "bar": 91,
+      "meta": "โหวต/สังเกต ~11,005"
      },
      {
       "rank": 7,
       "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 1759.154927529791,
-      "votes": 4719,
-      "date": "2026-12-13",
+      "score": 1758.3599595018327,
+      "votes": 4819,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1759",
+      "score_label": "1758",
       "bar": 90,
-      "meta": "โหวต/สังเกต ~4,719"
+      "meta": "โหวต/สังเกต ~4,819"
      },
      {
       "rank": 8,
       "name": "Gemini 4 Neon (xHigh)",
       "org": "google",
-      "score": 1757.013577256472,
-      "votes": 4572,
-      "date": "2026-12-13",
+      "score": 1758.3505307175342,
+      "votes": 4673,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1757",
+      "score_label": "1758",
       "bar": 90,
-      "meta": "โหวต/สังเกต ~4,572"
+      "meta": "โหวต/สังเกต ~4,673"
      }
     ]
    },
@@ -1277,104 +1286,104 @@
     "use": "agent, tool-calling, automation",
     "tip": "วัดผลงาน agent จริง (ไม่ใช่แค่ chat) — ดูถ้าทำระบบ agent / IDE agent",
     "score_kind": "ratio",
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "leader": "Claude Fable 5.2 (Max)",
     "items": [
      {
       "rank": 1,
       "name": "Claude Fable 5.2 (Max)",
       "org": "anthropic",
-      "score": 0.32926081971629273,
-      "votes": 521222,
-      "date": "2026-12-12",
+      "score": 0.3327803427152597,
+      "votes": 528032,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "32.9%",
+      "score_label": "33.3%",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~521,222"
+      "meta": "โหวต/สังเกต ~528,032"
      },
      {
       "rank": 2,
-      "name": "GPT-6.3 Astra (Max)",
-      "org": "openai",
-      "score": 0.28393903573407536,
-      "votes": 70997,
-      "date": "2026-12-12",
+      "name": "Claude Opus 5.5 (Max)",
+      "org": "anthropic",
+      "score": 0.26160666124733983,
+      "votes": 378770,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "28.4%",
-      "bar": 86,
-      "meta": "โหวต/สังเกต ~70,997"
+      "score_label": "26.2%",
+      "bar": 79,
+      "meta": "โหวต/สังเกต ~378,770"
      },
      {
       "rank": 3,
-      "name": "Claude Opus 5.5 (Max)",
-      "org": "anthropic",
-      "score": 0.2596633778399915,
-      "votes": 377077,
-      "date": "2026-12-12",
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "score": 0.24003233478775948,
+      "votes": 202138,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "26.0%",
-      "bar": 79,
-      "meta": "โหวต/สังเกต ~377,077"
+      "score_label": "24.0%",
+      "bar": 72,
+      "meta": "โหวต/สังเกต ~202,138"
      },
      {
       "rank": 4,
       "name": "Gemini 4 Neon (xHigh)",
       "org": "google",
-      "score": 0.21684981622411825,
-      "votes": 279455,
-      "date": "2026-12-12",
+      "score": 0.23104574017189516,
+      "votes": 283478,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "21.7%",
-      "bar": 66,
-      "meta": "โหวต/สังเกต ~279,455"
+      "score_label": "23.1%",
+      "bar": 69,
+      "meta": "โหวต/สังเกต ~283,478"
      },
      {
       "rank": 5,
       "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 0.20705692190826322,
-      "votes": 1183300,
-      "date": "2026-12-12",
+      "score": 0.20979415765213005,
+      "votes": 1181277,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "20.7%",
+      "score_label": "21.0%",
       "bar": 63,
-      "meta": "โหวต/สังเกต ~1,183,300"
+      "meta": "โหวต/สังเกต ~1,181,277"
      },
      {
       "rank": 6,
       "name": "Claude Opus 5.5 (High)",
       "org": "anthropic",
-      "score": 0.18123735040477035,
-      "votes": 810013,
-      "date": "2026-12-12",
+      "score": 0.18092283768396505,
+      "votes": 810154,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "18.1%",
-      "bar": 55,
-      "meta": "โหวต/สังเกต ~810,013"
+      "bar": 54,
+      "meta": "โหวต/สังเกต ~810,154"
      },
      {
       "rank": 7,
-      "name": "Claude Fable 5.1 (Max)",
+      "name": "Claude Sonnet 5.5 (Max)",
       "org": "anthropic",
-      "score": 0.17695187592561124,
-      "votes": 200000,
-      "date": "2026-12-12",
+      "score": 0.1775560450423895,
+      "votes": 201486,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "17.7%",
-      "bar": 54,
-      "meta": "โหวต/สังเกต ~200,000"
+      "score_label": "17.8%",
+      "bar": 53,
+      "meta": "โหวต/สังเกต ~201,486"
      },
      {
       "rank": 8,
-      "name": "Claude Sonnet 5.5 (Max)",
+      "name": "Claude Fable 5.1 (Max)",
       "org": "anthropic",
-      "score": 0.1747700118966848,
-      "votes": 200436,
-      "date": "2026-12-12",
+      "score": 0.16734195387513223,
+      "votes": 203716,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "17.5%",
-      "bar": 53,
-      "meta": "โหวต/สังเกต ~200,436"
+      "score_label": "16.7%",
+      "bar": 50,
+      "meta": "โหวต/สังเกต ~203,716"
      }
     ]
    },
@@ -1604,104 +1613,104 @@
     "use": "คำตอบที่ต้องถูกต้อง",
     "tip": "เน้นความถูกต้องของข้อเท็จจริงมากกว่าความลื่นของภาษา",
     "score_kind": "elo",
-    "date": "2026-11-22",
-    "leader": "Gemini 4 Carbon (High)",
+    "date": "2026-12-15",
+    "leader": "GPT-6.3 Astra (Max)",
     "items": [
      {
       "rank": 1,
-      "name": "Gemini 4 Carbon (High)",
-      "org": "google",
-      "score": 1521.9053369529909,
-      "votes": 4255,
-      "date": "2026-11-22",
+      "name": "GPT-6.3 Astra (Max)",
+      "org": "openai",
+      "score": 1541.4821233300677,
+      "votes": 2096,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1522",
+      "score_label": "1541",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~4,255"
+      "meta": "โหวต/สังเกต ~2,096"
      },
      {
       "rank": 2,
-      "name": "Gemini 4 Neon (High)",
+      "name": "Gemini 4 Carbon (High)",
       "org": "google",
-      "score": 1509.4267855571368,
-      "votes": 5541,
-      "date": "2026-11-22",
+      "score": 1517.3371791706454,
+      "votes": 11605,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1509",
-      "bar": 99,
-      "meta": "โหวต/สังเกต ~5,541"
+      "score_label": "1517",
+      "bar": 98,
+      "meta": "โหวต/สังเกต ~11,605"
      },
      {
       "rank": 3,
-      "name": "Claude Opus 5.5 (High)",
-      "org": "anthropic",
-      "score": 1505.4799454729668,
-      "votes": 18884,
-      "date": "2026-11-22",
+      "name": "Gemini 4 Neon (xHigh)",
+      "org": "google",
+      "score": 1504.141620127043,
+      "votes": 13288,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1505",
-      "bar": 99,
-      "meta": "โหวต/สังเกต ~18,884"
+      "score_label": "1504",
+      "bar": 98,
+      "meta": "โหวต/สังเกต ~13,288"
      },
      {
       "rank": 4,
-      "name": "Claude Fable 5.1 (Max)",
+      "name": "Claude Opus 5.5 (High)",
       "org": "anthropic",
-      "score": 1497.8417364303625,
-      "votes": 22866,
-      "date": "2026-11-22",
+      "score": 1500.6718117050787,
+      "votes": 24035,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1498",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~22,866"
+      "score_label": "1501",
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~24,035"
      },
      {
       "rank": 5,
-      "name": "Gemini 4 Hydrogen (High)",
-      "org": "google",
-      "score": 1494.0717593060203,
-      "votes": 4737,
-      "date": "2026-11-22",
+      "name": "Claude Fable 5.1 (Max)",
+      "org": "anthropic",
+      "score": 1495.8283742871972,
+      "votes": 26964,
+      "date": "2026-12-15",
       "license": "Proprietary",
-      "score_label": "1494",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~4,737"
+      "score_label": "1496",
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~26,964"
      },
      {
       "rank": 6,
-      "name": "Muse Wonder (Max)",
-      "org": "meta",
-      "score": 1493.968521164708,
-      "votes": 16992,
-      "date": "2026-11-22",
+      "name": "Gemini 4 Hydrogen (xHigh)",
+      "org": "google",
+      "score": 1494.0088608585002,
+      "votes": 12415,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1494",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~16,992"
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~12,415"
      },
      {
       "rank": 7,
-      "name": "Gemini 4 Argon (High)",
-      "org": "google",
-      "score": 1492.881886913458,
-      "votes": 28710,
-      "date": "2026-11-22",
+      "name": "Claude Opus 4.6 (High)",
+      "org": "anthropic",
+      "score": 1492.9976658200212,
+      "votes": 83471,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1493",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~28,710"
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~83,471"
      },
      {
       "rank": 8,
-      "name": "Claude Opus 4.6 (High)",
-      "org": "anthropic",
-      "score": 1492.7669386681855,
-      "votes": 83782,
-      "date": "2026-11-22",
+      "name": "Muse Wonder (Max)",
+      "org": "meta",
+      "score": 1492.9647689859526,
+      "votes": 24233,
+      "date": "2026-12-15",
       "license": "Proprietary",
       "score_label": "1493",
-      "bar": 98,
-      "meta": "โหวต/สังเกต ~83,782"
+      "bar": 97,
+      "meta": "โหวต/สังเกต ~24,233"
      }
     ]
    },
@@ -1929,9 +1938,9 @@
     "dim": "text",
     "label": "สนทนา / เขียนทั่วไป",
     "short": "Text",
-    "model": "Gemini 4 Carbon (High)",
-    "org": "google",
-    "score_label": "1539",
+    "model": "GPT-6.3 Astra (Max)",
+    "org": "openai",
+    "score_label": "1546",
     "use": "chat, อธิบาย, ร่างข้อความ",
     "why": "อันดับ 1 บน LMArena · Text — เหมาะงาน: chat, อธิบาย, ร่างข้อความ"
    },
@@ -1941,7 +1950,7 @@
     "short": "WebDev",
     "model": "GPT-6.3 Astra (Max)",
     "org": "openai",
-    "score_label": "1951",
+    "score_label": "1949",
     "use": "เขียนเว็บ, UI, frontend",
     "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend"
    },
@@ -1951,7 +1960,7 @@
     "short": "Agent",
     "model": "Claude Fable 5.2 (Max)",
     "org": "anthropic",
-    "score_label": "32.9%",
+    "score_label": "33.3%",
     "use": "agent, tool-calling, automation",
     "why": "อันดับ 1 บน LMArena · Agent — เหมาะงาน: agent, tool-calling, automation"
    },
@@ -1979,9 +1988,9 @@
     "dim": "factual",
     "label": "ข้อเท็จจริง (Factuality)",
     "short": "Factual",
-    "model": "Gemini 4 Carbon (High)",
-    "org": "google",
-    "score_label": "1522",
+    "model": "GPT-6.3 Astra (Max)",
+    "org": "openai",
+    "score_label": "1541",
     "use": "คำตอบที่ต้องถูกต้อง",
     "why": "อันดับ 1 บน LMArena · Factual — เหมาะงาน: คำตอบที่ต้องถูกต้อง"
    },
@@ -2011,22 +2020,33 @@
     "name": "Claude Fable 5.1 (Max)",
     "org": "anthropic",
     "ranks": {
-     "text": 5,
-     "agent": 7,
+     "text": 6,
+     "agent": 8,
      "vision": 2,
-     "factual": 4,
+     "factual": 5,
      "document": 1
     },
     "appear": 5
    },
    {
+    "name": "GPT-6.3 Astra (Max)",
+    "org": "openai",
+    "ranks": {
+     "text": 1,
+     "webdev": 1,
+     "agent": 3,
+     "factual": 1
+    },
+    "appear": 4
+   },
+   {
     "name": "Gemini 4 Carbon (High)",
     "org": "google",
     "ranks": {
-     "text": 1,
+     "text": 2,
      "webdev": 7,
      "agent": 5,
-     "factual": 1
+     "factual": 2
     },
     "appear": 4
    },
@@ -2034,9 +2054,20 @@
     "name": "Claude Opus 5.5 (High)",
     "org": "anthropic",
     "ranks": {
-     "text": 4,
+     "text": 5,
      "agent": 6,
      "vision": 3,
+     "factual": 4
+    },
+    "appear": 4
+   },
+   {
+    "name": "Gemini 4 Neon (xHigh)",
+    "org": "google",
+    "ranks": {
+     "text": 4,
+     "webdev": 8,
+     "agent": 4,
      "factual": 3
     },
     "appear": 4
@@ -2045,47 +2076,28 @@
     "name": "Claude Opus 5 (High)",
     "org": "anthropic",
     "ranks": {
-     "text": 8,
      "vision": 5,
      "search": 6,
      "document": 2
     },
-    "appear": 4
+    "appear": 3
    },
    {
     "name": "Claude Opus 4.6 (High)",
     "org": "anthropic",
     "ranks": {
      "vision": 7,
-     "factual": 8,
+     "factual": 7,
      "document": 3
     },
     "appear": 3
-   },
-   {
-    "name": "GPT-6.3 Astra (Max)",
-    "org": "openai",
-    "ranks": {
-     "webdev": 1,
-     "agent": 2
-    },
-    "appear": 2
-   },
-   {
-    "name": "Gemini 4 Neon (High)",
-    "org": "google",
-    "ranks": {
-     "text": 3,
-     "factual": 2
-    },
-    "appear": 2
    },
    {
     "name": "Claude Opus 5.5 (Max)",
     "org": "anthropic",
     "ranks": {
      "webdev": 2,
-     "agent": 3
+     "agent": 2
     },
     "appear": 2
    },
@@ -2099,15 +2111,6 @@
     "appear": 2
    },
    {
-    "name": "Gemini 4 Argon (High)",
-    "org": "google",
-    "ranks": {
-     "text": 2,
-     "factual": 7
-    },
-    "appear": 2
-   },
-   {
     "name": "Claude Opus 4.7",
     "org": "anthropic",
     "ranks": {
@@ -2117,11 +2120,20 @@
     "appear": 2
    },
    {
-    "name": "Gemini 4 Neon (xHigh)",
+    "name": "Gemini 4 Hydrogen (xHigh)",
     "org": "google",
     "ranks": {
-     "webdev": 8,
-     "agent": 4
+     "text": 7,
+     "factual": 6
+    },
+    "appear": 2
+   },
+   {
+    "name": "GPT-6 Astra (Max)",
+    "org": "openai",
+    "ranks": {
+     "webdev": 6,
+     "search": 8
     },
     "appear": 2
    }
@@ -2220,15 +2232,6 @@
       "modality": "text+image+video->text"
      },
      {
-      "name": "Upstage: Solar Mini 4.5",
-      "org": "upstage",
-      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-      "note": "context 524,288 · ~$0.02/ล้านผสม · text->text",
-      "context": 524288,
-      "blended": 0.0175,
-      "modality": "text->text"
-     },
-     {
       "name": "Qwen: Qwen4 35B A3B",
       "org": "qwen",
       "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
@@ -2245,6 +2248,15 @@
       "context": 1000000,
       "blended": 0.055,
       "modality": "text+image+video->text"
+     },
+     {
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "org": "nvidia",
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+      "note": "context 1,048,576 · ~$0.06/ล้านผสม · text->text",
+      "context": 1048576,
+      "blended": 0.06,
+      "modality": "text->text"
      }
     ]
    },
@@ -2373,15 +2385,6 @@
     "tip": "งานปริมาณมากที่คุณภาพไม่ต้องท็อปสุด",
     "items": [
      {
-      "name": "Upstage: Solar Mini 4.5",
-      "org": "upstage",
-      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-      "note": "context 524,288 · ~$0.02/ล้านผสม · text->text",
-      "context": 524288,
-      "blended": 0.0175,
-      "modality": "text->text"
-     },
-     {
       "name": "Mistral: Mistral Nemo",
       "org": "mistralai",
       "url": "https://openrouter.ai/mistralai/mistral-nemo",
@@ -2425,6 +2428,15 @@
       "context": 1048576,
       "blended": 0.03425,
       "modality": "text+image+video->text"
+     },
+     {
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "org": "thinkingmachines",
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+      "note": "context 262,144 · ~$0.04/ล้านผสม · text+image->text",
+      "context": 262144,
+      "blended": 0.0422,
+      "modality": "text+image->text"
      }
     ]
    }
@@ -2451,9 +2463,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1546,
     "webdev_rank": 1,
-    "agent_rank": 2,
+    "agent_rank": 3,
     "new": false
    },
    {
@@ -2464,9 +2476,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1546,
     "webdev_rank": 1,
-    "agent_rank": 2,
+    "agent_rank": 3,
     "new": false
    },
    {
@@ -2477,7 +2489,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1514,
+    "arena": 1511,
     "webdev_rank": 2,
     "agent_rank": 6,
     "new": false
@@ -2490,7 +2502,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1539,
+    "arena": 1538,
     "webdev_rank": 7,
     "agent_rank": 5,
     "new": false
@@ -2555,7 +2567,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1523,
+    "arena": 1521,
     "webdev_rank": 8,
     "agent_rank": 4,
     "new": false
@@ -2607,7 +2619,7 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1523,
+    "arena": 1521,
     "webdev_rank": 8,
     "agent_rank": 4,
     "new": false
@@ -2620,9 +2632,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": null,
+    "arena": 1546,
     "webdev_rank": 1,
-    "agent_rank": 2,
+    "agent_rank": 3,
     "new": false
    },
    {
@@ -2633,9 +2645,9 @@
     "agentic": null,
     "price": null,
     "speed": null,
-    "arena": 1512,
+    "arena": 1510,
     "webdev_rank": null,
-    "agent_rank": 7,
+    "agent_rank": 8,
     "new": false
    }
   ],
