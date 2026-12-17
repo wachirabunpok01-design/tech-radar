@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-17T00:01+00:00",
+ "updated": "2026-12-17T05:49+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00",
+   "time": "2026-12-17T05:49+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   }
  },
  "tables": [
@@ -324,11 +324,6 @@
     "2026-12-15 · context 32,000 · $3.20 / $17.60 ต่อล้าน tokens"
    ],
    [
-    "Qwen: Qwen3.8 Flash Next",
-    "https://openrouter.ai/qwen/qwen3.8-flash-next",
-    "2026-12-15 · context 262,144 · $0.15 / $0.50 ต่อล้าน tokens"
-   ],
-   [
     "ScaleDown: Toolcall Fast (free)",
     "https://openrouter.ai/scaledown/toolcall-fast:free",
     "2026-12-15 · context 100,000 · $0.00 / $0.00 ต่อล้าน tokens"
@@ -336,7 +331,7 @@
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214",
     "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "2026-12-14 · context 1,048,576 · $0.15 / $0.60 ต่อล้าน tokens"
+    "2026-12-14 · context 1,048,576 · $0.03 / $0.46 ต่อล้าน tokens"
    ],
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -362,68 +357,73 @@
     "Meta: Muse Ember 1.1",
     "https://openrouter.ai/meta/muse-ember-1.1",
     "2026-12-08 · context 1,048,576 · $0.07 / $0.35 ต่อล้าน tokens"
+   ],
+   [
+    "Qwen: Qwen4 35B A3B",
+    "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "2026-12-04 · context 1,048,576 · $0.02 / $0.14 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
+    "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "https://news.ycombinator.com/item?id=50927980",
+    "951 คะแนน"
+   ],
+   [
     "The end of Anna's Archive",
     "https://annas-archive.gl/",
-    "2055 คะแนน"
+    "2733 คะแนน"
    ],
    [
-    "Own Your Phone Initiative",
+    "Own Your Phone",
     "https://www.ownyourphone.org/",
-    "565 คะแนน"
+    "914 คะแนน"
    ],
    [
-    "I don't want your goddamn Claude output",
-    "https://news.ycombinator.com/item?id=50927814",
-    "152 คะแนน"
+    "Linux privilege escalation on every kernel from v4.20",
+    "https://seclists.org/oss-sec/2026/q4/1214",
+    "259 คะแนน"
    ],
    [
-    "Gemini Live 1 and Gemini Live Duplex 1",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "205 คะแนน"
+    "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "52 คะแนน"
+   ],
+   [
+    "Windscribe Is Leaving Canada",
+    "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "250 คะแนน"
+   ],
+   [
+    "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "110 คะแนน"
    ],
    [
     "Tapping Don't Allow did not stop an app from accessing camera in iOS",
     "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "292 คะแนน"
+    "396 คะแนน"
+   ],
+   [
+    "Pixel Art for an Incompetent Artist",
+    "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+    "63 คะแนน"
+   ],
+   [
+    "Show HN: I'm 80 and built a wisdom playground with AI",
+    "https://wisdomtable.ai/",
+    "216 คะแนน"
+   ],
+   [
+    "Gemini Live 1 and Gemini Live Duplex 1",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "276 คะแนน"
    ],
    [
     "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-    "228 คะแนน"
-   ],
-   [
-    "Upcoming Critical PHP Security Release",
-    "https://www.php.net/archive/2026.php",
-    "45 คะแนน"
-   ],
-   [
-    "Xorg-Server 26.1.0",
-    "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-    "123 คะแนน"
-   ],
-   [
-    "AI undermines decades of research on effective problem solving",
-    "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "339 คะแนน"
-   ],
-   [
-    "Muse Ember 1.1",
-    "https://dev.meta.ai/models/muse-ember",
-    "98 คะแนน"
-   ],
-   [
-    "Micron and Apple expand partnership with American-made memory",
-    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "404 คะแนน"
-   ],
-   [
-    "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "122 คะแนน"
+    "317 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★18,187 Python"
-    ],
-    [
-     "ACE-Music/ACE-Music-V1-Flash",
-     "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★2,936 Python"
+     "★20,506 Python"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★2,855 JavaScript"
+     "★3,449 JavaScript"
+    ],
+    [
+     "ACE-Music/ACE-Music-V1-Flash",
+     "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "★3,363 Python"
     ],
     [
      "anomalyco/blood",
      "https://github.com/anomalyco/blood",
-     "★2,265 "
-    ],
-    [
-     "petergpt/cpp-3d-styles",
-     "https://github.com/petergpt/cpp-3d-styles",
-     "★2,100 C++"
+     "★2,281 "
     ],
     [
      "lostfnm/hotd0g",
      "https://github.com/lostfnm/hotd0g",
-     "★1,981 Objective-C"
+     "★2,132 Objective-C"
     ],
     [
-     "51bodila/awesome-chatgpt-trading",
-     "https://github.com/51bodila/awesome-chatgpt-trading",
-     "★1,151 Python"
-    ],
-    [
-     "huami1314/Facet",
-     "https://github.com/huami1314/Facet",
-     "★1,133 Swift"
+     "petergpt/cpp-3d-styles",
+     "https://github.com/petergpt/cpp-3d-styles",
+     "★2,127 C++"
     ],
     [
      "lymvista/DeskDive",
      "https://github.com/lymvista/DeskDive",
-     "★1,126 Rust"
+     "★1,429 Rust"
+    ],
+    [
+     "huami1314/Facet",
+     "https://github.com/huami1314/Facet",
+     "★1,189 Swift"
+    ],
+    [
+     "51bodila/awesome-chatgpt-trading",
+     "https://github.com/51bodila/awesome-chatgpt-trading",
+     "★1,154 Python"
     ],
     [
      "ShintoKosei/Opusetta",
      "https://github.com/ShintoKosei/Opusetta",
-     "★1,028 Kotlin"
+     "★1,037 Kotlin"
     ]
    ],
    "by_lang": {
@@ -484,34 +484,34 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★18,187"
+      "★20,506"
      ],
      [
       "ACE-Music/ACE-Music-V1-Flash",
       "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "★2,936"
+      "★3,363"
      ],
      [
       "51bodila/awesome-chatgpt-trading",
       "https://github.com/51bodila/awesome-chatgpt-trading",
-      "★1,151"
+      "★1,154"
      ],
      [
       "zhenbai123/GPT-code-video-skills",
       "https://github.com/zhenbai123/GPT-code-video-skills",
-      "★1,008"
+      "★1,032"
      ],
      [
       "cayden970207/nb3-pixel-character-craft",
       "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "★941"
+      "★974"
      ]
     ],
     "TypeScript": [
      [
-      "nexu-io/opendesign-tv",
-      "https://github.com/nexu-io/opendesign-tv",
-      "★349"
+      "nexu-io/opentv",
+      "https://github.com/nexu-io/opentv",
+      "★619"
      ],
      [
       "current/matter",
@@ -521,7 +521,7 @@
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★265"
+      "★292"
      ],
      [
       "soflomart/proof-of-humanity",
@@ -538,12 +538,12 @@
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★1,126"
+      "★1,430"
      ],
      [
       "VGLALALA/vodka-rdna",
       "https://github.com/VGLALALA/vodka-rdna",
-      "★496"
+      "★511"
      ],
      [
       "portable-markdown/pmd-rs",
@@ -556,31 +556,31 @@
       "★306"
      ],
      [
-      "Sundeepslow/softube-weiss-maximizer",
-      "https://github.com/Sundeepslow/softube-weiss-maximizer",
-      "★170"
+      "tangerineturtle1/Faceship",
+      "https://github.com/tangerineturtle1/Faceship",
+      "★193"
      ]
     ],
     "Go": [
      [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★506"
+      "★518"
      ],
      [
       "grahamhelton/atel",
       "https://github.com/grahamhelton/atel",
-      "★231"
+      "★234"
      ],
      [
       "Falknat/VoxAuth",
       "https://github.com/Falknat/VoxAuth",
-      "★207"
+      "★209"
      ],
      [
       "KJGX66F/HomeGuardian",
       "https://github.com/KJGX66F/HomeGuardian",
-      "★149"
+      "★157"
      ],
      [
       "antirez/macchinazero",
@@ -592,27 +592,27 @@
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★1,133"
+      "★1,189"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★407"
+      "★406"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★270"
+      "★317"
      ],
      [
       "seg6/underlay",
       "https://github.com/seg6/underlay",
-      "★184"
+      "★185"
      ],
      [
       "zicojiao/opendive",
       "https://github.com/zicojiao/opendive",
-      "★142"
+      "★151"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥3253"
+    "♥3337"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10163"
+    "♥10214"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4023"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2360"
+    "♥4070"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥977"
+    "♥1001"
    ],
    [
-    "ideogram-ai/Ideogram-4.6-dev",
-    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1303"
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2383"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4132"
+    "♥4160"
+   ],
+   [
+    "ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "♥1317"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥1133"
+    "♥1157"
    ],
    [
     "ukisai/Swift-Qwen4-35B-A3B",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥624"
+    "♥635"
    ],
    [
-    "Nanbeige/Nanbeige4.3-3B",
-    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1652"
+    "SteelmanLabs/Dexter-1-0.8B",
+    "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+    "♥574"
    ]
   ],
   "npm": [
@@ -872,6 +872,14 @@
      "ide"
     ],
     "heat": 100
+   },
+   {
+    "name": "Security / Exploit awareness",
+    "score": 1,
+    "hits": [
+     "cve"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -979,15 +987,15 @@
   "items": [
    {
     "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+   },
+   {
+    "kind": "hn",
     "text": "HN ใหม่ในท็อป: The end of Anna's Archive"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Own Your Phone Initiative"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: I don't want your goddamn Claude output"
+    "text": "HN ใหม่ในท็อป: Own Your Phone"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1005,7 +1013,8 @@
     "Open-weight / Local models",
     "Multimodal",
     "AI Agents / Tool use",
-    "Coding assistants"
+    "Coding assistants",
+    "Security / Exploit awareness"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1020,16 +1029,16 @@
    "or_top": [
     "Google: Lyria 4",
     "MagicPath: Juice 1",
-    "Qwen: Qwen3.8 Flash Next",
     "ScaleDown: Toolcall Fast (free)",
-    "DeepSeek: DeepSeek V4.1 Flash 1214"
+    "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
    ],
    "hn_top": [
+    "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "The end of Anna's Archive",
-    "Own Your Phone Initiative",
-    "I don't want your goddamn Claude output",
-    "Gemini Live 1 and Gemini Live Duplex 1",
-    "Tapping Don't Allow did not stop an app from accessing camera in iOS"
+    "Own Your Phone",
+    "Linux privilege escalation on every kernel from v4.20",
+    "Condemn Alpöge and Anthropic's anti-scientific behavior"
    ]
   },
   "year": 2026,
@@ -1809,104 +1818,104 @@
     "use": "generate รูปจากข้อความ",
     "tip": "บอร์ดสร้างภาพ — คนละกลุ่มกับ LLM แชท",
     "score_kind": "elo",
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "leader": "GPT-Image-2.5 Sunburst",
     "items": [
      {
       "rank": 1,
       "name": "GPT-Image-2.5 Sunburst",
       "org": "openai",
-      "score": 1428.9518260681232,
-      "votes": 92974,
-      "date": "2026-12-08",
+      "score": 1428.4616976296531,
+      "votes": 106442,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1429",
+      "score_label": "1428",
       "bar": 100,
-      "meta": "โหวต/สังเกต ~92,974"
+      "meta": "โหวต/สังเกต ~106,442"
      },
      {
       "rank": 2,
       "name": "GPT-Image-2.6 Sunburst (Medium)",
       "org": "openai",
-      "score": 1415.4870189906956,
-      "votes": 23370,
-      "date": "2026-12-08",
+      "score": 1415.376967352213,
+      "votes": 27810,
+      "date": "2026-12-16",
       "license": "Proprietary",
       "score_label": "1415",
       "bar": 99,
-      "meta": "โหวต/สังเกต ~23,370"
+      "meta": "โหวต/สังเกต ~27,810"
      },
      {
       "rank": 3,
       "name": "GPT-Image-2.5 Flare",
       "org": "openai",
-      "score": 1398.8037821197722,
-      "votes": 91690,
-      "date": "2026-12-08",
+      "score": 1399.2304939011674,
+      "votes": 105176,
+      "date": "2026-12-16",
       "license": "Proprietary",
       "score_label": "1399",
       "bar": 98,
-      "meta": "โหวต/สังเกต ~91,690"
+      "meta": "โหวต/สังเกต ~105,176"
      },
      {
       "rank": 4,
       "name": "GPT-Image-2 (Medium)",
       "org": "openai",
-      "score": 1380.7808547278978,
-      "votes": 122180,
-      "date": "2026-12-08",
+      "score": 1380.2843889907688,
+      "votes": 124549,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1381",
+      "score_label": "1380",
       "bar": 97,
-      "meta": "โหวต/สังเกต ~122,180"
+      "meta": "โหวต/สังเกต ~124,549"
      },
      {
       "rank": 5,
       "name": "MAI-Image-2.7",
       "org": "microsoft-ai",
-      "score": 1377.0068706039062,
-      "votes": 4680,
-      "date": "2026-12-08",
+      "score": 1377.543207588139,
+      "votes": 6846,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1377",
+      "score_label": "1378",
       "bar": 96,
-      "meta": "โหวต/สังเกต ~4,680"
+      "meta": "โหวต/สังเกต ~6,846"
      },
      {
       "rank": 6,
       "name": "GPT-Image-2.6 Flare (Medium)",
       "org": "openai",
-      "score": 1374.7992240528336,
-      "votes": 23187,
-      "date": "2026-12-08",
+      "score": 1375.7949485537533,
+      "votes": 27625,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1375",
+      "score_label": "1376",
       "bar": 96,
-      "meta": "โหวต/สังเกต ~23,187"
+      "meta": "โหวต/สังเกต ~27,625"
      },
      {
       "rank": 7,
-      "name": "Gemini Nano Banana 3",
-      "org": "google",
-      "score": 1355.5469743546325,
-      "votes": 2341,
-      "date": "2026-12-08",
+      "name": "Muse Image 2",
+      "org": "meta",
+      "score": 1367.5079681187242,
+      "votes": 7059,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1356",
-      "bar": 95,
-      "meta": "โหวต/สังเกต ~2,341"
+      "score_label": "1368",
+      "bar": 96,
+      "meta": "โหวต/สังเกต ~7,059"
      },
      {
       "rank": 8,
-      "name": "MAI-Image-2.6",
-      "org": "microsoft-ai",
-      "score": 1328.7320921797887,
-      "votes": 43505,
-      "date": "2026-12-08",
+      "name": "Gemini Nano Banana 3",
+      "org": "google",
+      "score": 1340.867685258869,
+      "votes": 9072,
+      "date": "2026-12-16",
       "license": "Proprietary",
-      "score_label": "1329",
-      "bar": 93,
-      "meta": "โหวต/สังเกต ~43,505"
+      "score_label": "1341",
+      "bar": 94,
+      "meta": "โหวต/สังเกต ~9,072"
      }
     ]
    }
@@ -1988,7 +1997,7 @@
     "short": "Image",
     "model": "GPT-Image-2.5 Sunburst",
     "org": "openai",
-    "score_label": "1429",
+    "score_label": "1428",
     "use": "generate รูปจากข้อความ",
     "why": "อันดับ 1 บน LMArena · Image — เหมาะงาน: generate รูปจากข้อความ"
    }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01+00:00",
+ "updated": "2026-12-17T05:49+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -12,7 +12,8 @@
    "Open-weight / Local models",
    "Multimodal",
    "AI Agents / Tool use",
-   "Coding assistants"
+   "Coding assistants",
+   "Security / Exploit awareness"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
@@ -27,16 +28,16 @@
   "or_top": [
    "Google: Lyria 4",
    "MagicPath: Juice 1",
-   "Qwen: Qwen3.8 Flash Next",
    "ScaleDown: Toolcall Fast (free)",
-   "DeepSeek: DeepSeek V4.1 Flash 1214"
+   "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
   ],
   "hn_top": [
+   "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "The end of Anna's Archive",
-   "Own Your Phone Initiative",
-   "I don't want your goddamn Claude output",
-   "Gemini Live 1 and Gemini Live Duplex 1",
-   "Tapping Don't Allow did not stop an app from accessing camera in iOS"
+   "Own Your Phone",
+   "Linux privilege escalation on every kernel from v4.20",
+   "Condemn Alpöge and Anthropic's anti-scientific behavior"
   ]
  },
  "trends": {
@@ -84,6 +85,14 @@
      "ide"
     ],
     "heat": 100
+   },
+   {
+    "name": "Security / Exploit awareness",
+    "score": 1,
+    "hits": [
+     "cve"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -189,56 +198,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00",
+   "time": "2026-12-17T05:49+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-17T00:01+00:00"
+   "time": "2026-12-17T05:49+00:00"
   }
  }
 }
