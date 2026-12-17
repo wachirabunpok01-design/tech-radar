@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:49+00:00",
+ "updated": "2026-12-17T12:59+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -35,9 +35,9 @@
   "hn_top": [
    "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "The end of Anna's Archive",
+   "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "Own Your Phone",
-   "Linux privilege escalation on every kernel from v4.20",
-   "Condemn Alpöge and Anthropic's anti-scientific behavior"
+   "2027 is prime year"
   ]
  },
  "trends": {
@@ -198,56 +198,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00",
+   "time": "2026-12-17T12:59+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-17T05:49+00:00"
+   "time": "2026-12-17T12:59+00:00"
   }
  }
 }
