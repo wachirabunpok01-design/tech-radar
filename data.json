@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-17T12:59+00:00",
+ "updated": "2026-12-17T19:44+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00",
+   "time": "2026-12-17T19:44+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-17T12:59+00:00"
+   "time": "2026-12-17T19:44+00:00"
   }
  },
  "tables": [
@@ -314,6 +314,16 @@
  "live": {
   "or": [
    [
+    "Mistral: Mistral 5 Flash",
+    "https://openrouter.ai/mistralai/mistral-5-flash",
+    "2026-12-17 · context 1,048,576 · $0.10 / $0.30 ต่อล้าน tokens"
+   ],
+   [
+    "Mistral: Mistral 5 Nano",
+    "https://openrouter.ai/mistralai/mistral-5-nano",
+    "2026-12-17 · context 1,048,576 · $0.05 / $0.15 ต่อล้าน tokens"
+   ],
+   [
     "Google: Lyria 4",
     "https://openrouter.ai/google/lyria-4",
     "2026-12-15 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
@@ -352,78 +362,68 @@
     "Google: Nano Banana 3",
     "https://openrouter.ai/google/gemini-nano-banana-3",
     "2026-12-08 · context 131,072 · $1.50 / $7.50 ต่อล้าน tokens"
-   ],
-   [
-    "Meta: Muse Ember 1.1",
-    "https://openrouter.ai/meta/muse-ember-1.1",
-    "2026-12-08 · context 1,048,576 · $0.07 / $0.35 ต่อล้าน tokens"
-   ],
-   [
-    "Qwen: Qwen4 35B A3B",
-    "https://openrouter.ai/qwen/qwen4-35b-a3b",
-    "2026-12-04 · context 1,048,576 · $0.02 / $0.15 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "https://news.ycombinator.com/item?id=50927980",
-    "1854 คะแนน"
+    "Mistral 5 Nano and Flash",
+    "https://mistral.ai/news/mistral-5/",
+    "231 คะแนน"
    ],
    [
-    "The end of Anna's Archive",
-    "https://annas-archive.gl/",
-    "3433 คะแนน"
+    "Bill C-22's passage is a generational mistake",
+    "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "909 คะแนน"
    ],
    [
-    "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "https://news.ycombinator.com/item?id=50933107",
-    "253 คะแนน"
+    "Goodbye Electron: Native desktop and web on Rune",
+    "https://opencode.ai/changelog/v2.6.0",
+    "613 คะแนน"
    ],
    [
-    "Own Your Phone",
-    "https://www.ownyourphone.org/",
-    "1386 คะแนน"
+    "Claude Conjectures",
+    "https://www.anthropic.com/conjectures",
+    "251 คะแนน"
    ],
    [
-    "2027 is prime year",
-    "https://community.wolfram.com/t/2027-is-prime-year/28811",
-    "166 คะแนน"
+    "1Password autofill leaked name, email and partial card numbers",
+    "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "87 คะแนน"
    ],
    [
-    "Windscribe Is Leaving Canada",
-    "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-    "547 คะแนน"
+    "A newly discovered material superconducts at a record-breaking 0°C",
+    "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+    "61 คะแนน"
    ],
    [
-    "Linux privilege escalation on every kernel from v4.20",
-    "https://seclists.org/oss-sec/2026/q4/1214",
-    "493 คะแนน"
+    "Mojo v1.3.0 Release",
+    "https://mojolang.org/releases/v1.3.0/",
+    "16 คะแนน"
    ],
    [
-    "Typography of Neon Genesis Evangelion (2019)",
-    "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-    "118 คะแนน"
+    "Ask HN: Google disabled my company's billing mail out of the blue",
+    "https://news.ycombinator.com/item?id=50936177",
+    "478 คะแนน"
    ],
    [
-    "FreeBSD 15.2",
-    "https://www.freebsd.org/releases/15.2R/relnotes/",
-    "151 คะแนน"
+    "Go 1.28 Release Candidate is released",
+    "https://go.dev/doc/go1.28",
+    "74 คะแนน"
    ],
    [
-    "Do you notice any change in the quality of software around you?",
-    "https://news.ycombinator.com/item?id=50934336",
-    "18 คะแนน"
+    "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "188 คะแนน"
    ],
    [
-    "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-    "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-    "225 คะแนน"
+    "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+    "https://tasklet.ai/careers/customer-success-engineer",
+    "1 คะแนน"
    ],
    [
-    "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "503 คะแนน"
+    "Bumbition – An alternative route to success in life",
+    "https://www.noahpinion.blog/p/bumbition",
+    "43 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★23,168 Python"
+     "★24,971 Python"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★4,164 JavaScript"
+     "★4,610 JavaScript"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★3,682 Python"
+     "★3,730 Python"
     ],
     [
      "anomalyco/blood",
      "https://github.com/anomalyco/blood",
-     "★2,315 "
+     "★2,359 "
     ],
     [
      "lostfnm/hotd0g",
      "https://github.com/lostfnm/hotd0g",
-     "★2,255 Objective-C"
+     "★2,293 Objective-C"
     ],
     [
      "petergpt/cpp-3d-styles",
      "https://github.com/petergpt/cpp-3d-styles",
-     "★2,163 C++"
+     "★2,189 C++"
     ],
     [
      "lymvista/DeskDive",
      "https://github.com/lymvista/DeskDive",
-     "★1,836 Rust"
+     "★2,113 Rust"
     ],
     [
      "azakhary/humanoit",
      "https://github.com/azakhary/humanoit",
-     "★1,268 JavaScript"
+     "★1,507 JavaScript"
+    ],
+    [
+     "SirilLM/siri-llm",
+     "https://github.com/SirilLM/siri-llm",
+     "★1,452 JavaScript"
     ],
     [
      "huami1314/Facet",
      "https://github.com/huami1314/Facet",
-     "★1,225 Swift"
-    ],
-    [
-     "51bodila/awesome-chatgpt-trading",
-     "https://github.com/51bodila/awesome-chatgpt-trading",
-     "★1,156 Python"
+     "★1,260 Swift"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★23,168"
+      "★24,971"
      ],
      [
       "ACE-Music/ACE-Music-V1-Flash",
       "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "★3,682"
+      "★3,730"
      ],
      [
       "51bodila/awesome-chatgpt-trading",
       "https://github.com/51bodila/awesome-chatgpt-trading",
-      "★1,156"
+      "★1,159"
      ],
      [
       "zhenbai123/GPT-code-video-skills",
       "https://github.com/zhenbai123/GPT-code-video-skills",
-      "★1,062"
+      "★1,071"
      ],
      [
       "cayden970207/nb3-pixel-character-craft",
       "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "★1,019"
+      "★1,049"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opentv",
       "https://github.com/nexu-io/opentv",
-      "★830"
+      "★973"
      ],
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★339"
+      "★351"
      ],
      [
       "current/matter",
       "https://github.com/current/matter",
-      "★319"
+      "★323"
+     ],
+     [
+      "wesbos/freshbos",
+      "https://github.com/wesbos/freshbos",
+      "★262"
      ],
      [
       "soflomart/proof-of-humanity",
       "https://github.com/soflomart/proof-of-humanity",
-      "★242"
-     ],
-     [
-      "tinyhumansai/problems-of-life",
-      "https://github.com/tinyhumansai/problems-of-life",
-      "★232"
+      "★244"
      ]
     ],
     "Rust": [
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★1,836"
+      "★2,113"
      ],
      [
       "VGLALALA/vodka-rdna",
       "https://github.com/VGLALALA/vodka-rdna",
-      "★531"
+      "★540"
      ],
      [
       "portable-markdown/pmd-rs",
       "https://github.com/portable-markdown/pmd-rs",
-      "★424"
+      "★434"
      ],
      [
       "sahenjp/RustXNG",
       "https://github.com/sahenjp/RustXNG",
-      "★309"
+      "★312"
      ],
      [
       "tangerineturtle1/Faceship",
       "https://github.com/tangerineturtle1/Faceship",
-      "★252"
+      "★297"
      ]
     ],
     "Go": [
      [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★528"
+      "★537"
+     ],
+     [
+      "challmy/Sharkode",
+      "https://github.com/challmy/Sharkode",
+      "★297"
      ],
      [
       "grahamhelton/atel",
       "https://github.com/grahamhelton/atel",
-      "★238"
+      "★242"
      ],
      [
       "Falknat/VoxAuth",
       "https://github.com/Falknat/VoxAuth",
-      "★210"
+      "★211"
      ],
      [
-      "KJGX66F/HomeGuardian",
-      "https://github.com/KJGX66F/HomeGuardian",
-      "★164"
-     ],
-     [
-      "antirez/macchinazero",
-      "https://github.com/antirez/macchinazero",
-      "★147"
+      "web-casa/divemakeup",
+      "https://github.com/web-casa/divemakeup",
+      "★170"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★1,225"
-     ],
-     [
-      "Lunarion31/Sweep",
-      "https://github.com/Lunarion31/Sweep",
-      "★408"
-     ],
-     [
-      "os6/nocamera",
-      "https://github.com/os6/nocamera",
-      "★389"
+      "★1,260"
      ],
      [
       "yushu-ing/MacOverseas",
       "https://github.com/yushu-ing/MacOverseas",
-      "★263"
+      "★475"
+     ],
+     [
+      "os6/nocamera",
+      "https://github.com/os6/nocamera",
+      "★448"
+     ],
+     [
+      "Lunarion31/Sweep",
+      "https://github.com/Lunarion31/Sweep",
+      "★410"
      ],
      [
       "DanielOu1208/stardive",
       "https://github.com/DanielOu1208/stardive",
-      "★201"
+      "★228"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥3438"
+    "♥3527"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10287"
-   ],
-   [
-    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4121"
+    "♥10354"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥1034"
+    "♥1058"
+   ],
+   [
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥4164"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2405"
+    "♥2426"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4185"
-   ],
-   [
-    "ideogram-ai/Ideogram-4.6-dev",
-    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1325"
+    "♥4211"
    ],
    [
     "ukisai/Swift-Qwen4-35B-A3B",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥639"
+    "♥652"
+   ],
+   [
+    "ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "♥1335"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥1172"
+    "♥1205"
    ],
    [
-    "SteelmanLabs/Dexter-1-0.8B",
-    "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-    "♥586"
+    "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "♥436"
    ]
   ],
   "npm": [
@@ -723,6 +723,16 @@
   ],
   "kev": [
    [
+    "CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG)",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+    "เพิ่มเมื่อ 2026-12-17"
+   ],
+   [
+    "CVE-2026-154269 Drupal Core",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+    "เพิ่มเมื่อ 2026-12-17"
+   ],
+   [
     "CVE-2022-32793 Apple Multiple Products",
     "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
     "เพิ่มเมื่อ 2026-12-16"
@@ -760,16 +770,6 @@
    [
     "CVE-2026-58073 Veeam Service Provider Console",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-    "เพิ่มเมื่อ 2026-12-16"
-   ],
-   [
-    "CVE-2026-41225 F5 BIG-IP",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-    "เพิ่มเมื่อ 2026-12-16"
-   ],
-   [
-    "CVE-2025-54249 Adobe Experience Manager",
-    "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
     "เพิ่มเมื่อ 2026-12-16"
    ]
   ],
@@ -829,17 +829,8 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Open-weight / Local models, Multimodal, AI Agents / Tool use. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, Open-weight / Local models, AI Agents / Tool use. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
-   {
-    "name": "Open-weight / Local models",
-    "score": 15,
-    "hits": [
-     "deepseek",
-     "qwen"
-    ],
-    "heat": 100
-   },
    {
     "name": "Multimodal",
     "score": 14,
@@ -848,6 +839,15 @@
      "vision",
      "image",
      "video"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 13,
+    "hits": [
+     "deepseek",
+     "qwen"
     ],
     "heat": 100
    },
@@ -972,7 +972,7 @@
    },
    {
     "tier": "caution",
-    "title": "CVE-2022-32793 Apple Multiple Products",
+    "title": "CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG)",
     "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
      "security",
@@ -987,15 +987,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+    "text": "HN ใหม่ในท็อป: Mistral 5 Nano and Flash"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: The end of Anna's Archive"
+    "text": "HN ใหม่ในท็อป: Bill C-22's passage is a generational mistake"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
+    "text": "HN ใหม่ในท็อป: Goodbye Electron: Native desktop and web on Rune"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1010,8 +1010,8 @@
     "GPT-6 Astra (Max)"
    ],
    "themes": [
-    "Open-weight / Local models",
     "Multimodal",
+    "Open-weight / Local models",
     "AI Agents / Tool use",
     "Coding assistants",
     "Security / Exploit awareness"
@@ -1027,18 +1027,18 @@
     "image:GPT-Image-2.5 Sunburst"
    ],
    "or_top": [
+    "Mistral: Mistral 5 Flash",
+    "Mistral: Mistral 5 Nano",
     "Google: Lyria 4",
     "MagicPath: Juice 1",
-    "ScaleDown: Toolcall Fast (free)",
-    "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
+    "ScaleDown: Toolcall Fast (free)"
    ],
    "hn_top": [
-    "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "The end of Anna's Archive",
-    "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "Own Your Phone",
-    "2027 is prime year"
+    "Mistral 5 Nano and Flash",
+    "Bill C-22's passage is a generational mistake",
+    "Goodbye Electron: Native desktop and web on Rune",
+    "Claude Conjectures",
+    "1Password autofill leaked name, email and partial card numbers"
    ]
   },
   "year": 2026,
