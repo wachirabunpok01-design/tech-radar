@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-16T17:11+00:00",
+ "updated": "2026-12-17T00:01+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00",
+   "time": "2026-12-17T00:01+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-16T17:11+00:00"
+   "time": "2026-12-17T00:01+00:00"
   }
  },
  "tables": [
@@ -191,7 +191,7 @@
    "id": "aa",
    "tab": "Artificial Analysis",
    "title": "Artificial Analysis: ความสามารถที่วัดแบบมาตรฐาน",
-   "date": "ดึงเมื่อ 2026-12-16",
+   "date": "ดึงเมื่อ 2026-12-17",
    "why": "ทีมเดียวกันรันชุดทดสอบมาตรฐานกับทุกโมเดล จึงเทียบข้ามค่ายได้ยุติธรรม และมีข้อมูลราคาและความเร็ว",
    "items": [
     [
@@ -321,7 +321,7 @@
    [
     "MagicPath: Juice 1",
     "https://openrouter.ai/juice/juice-1",
-    "2026-12-15 · context 32,000 · $4.00 / $22.00 ต่อล้าน tokens"
+    "2026-12-15 · context 32,000 · $3.20 / $17.60 ต่อล้าน tokens"
    ],
    [
     "Qwen: Qwen3.8 Flash Next",
@@ -341,7 +341,7 @@
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-    "2026-12-14 · context 1,048,576 · $0.05 / $0.20 ต่อล้าน tokens"
+    "2026-12-14 · context 1,048,576 · $0.05 / $0.15 ต่อล้าน tokens"
    ],
    [
     "OpenAI: GPT-6.3 Astra",
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "Gemini Titanium",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "202 คะแนน"
+    "The end of Anna's Archive",
+    "https://annas-archive.gl/",
+    "2055 คะแนน"
+   ],
+   [
+    "Own Your Phone Initiative",
+    "https://www.ownyourphone.org/",
+    "565 คะแนน"
+   ],
+   [
+    "I don't want your goddamn Claude output",
+    "https://news.ycombinator.com/item?id=50927814",
+    "152 คะแนน"
+   ],
+   [
+    "Gemini Live 1 and Gemini Live Duplex 1",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "205 คะแนน"
+   ],
+   [
+    "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "292 คะแนน"
+   ],
+   [
+    "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "228 คะแนน"
+   ],
+   [
+    "Upcoming Critical PHP Security Release",
+    "https://www.php.net/archive/2026.php",
+    "45 คะแนน"
+   ],
+   [
+    "Xorg-Server 26.1.0",
+    "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "123 คะแนน"
+   ],
+   [
+    "AI undermines decades of research on effective problem solving",
+    "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "339 คะแนน"
+   ],
+   [
+    "Muse Ember 1.1",
+    "https://dev.meta.ai/models/muse-ember",
+    "98 คะแนน"
    ],
    [
     "Micron and Apple expand partnership with American-made memory",
     "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "184 คะแนน"
+    "404 คะแนน"
    ],
    [
-    "Allstate has been attacked almost continuously by AI tools",
-    "https://www.allstate.com/serviceupdate",
-    "59 คะแนน"
-   ],
-   [
-    "Opensky – Open-source alternative to OpenAI Skydive",
-    "https://github.com/saadkamal/opensky",
-    "127 คะแนน"
-   ],
-   [
-    "Decoupling the Unix Dynamic Linker from the C Library",
-    "https://arxiv.org/abs/2612.23815",
-    "128 คะแนน"
-   ],
-   [
-    "Statular (YC S23) Is Hiring a Founding Engineer",
-    "https://www.workatastartup.com/jobs/130698",
-    "1 คะแนน"
-   ],
-   [
-    "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "https://blog.ui.com/article/introducing-unifi-remote",
-    "182 คะแนน"
-   ],
-   [
-    "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "163 คะแนน"
-   ],
-   [
-    "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "https://cloud-lab-lovis.vercel.app",
-    "350 คะแนน"
-   ],
-   [
-    "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "933 คะแนน"
-   ],
-   [
-    "Researcher releases iOS zero-day after no response from Apple",
-    "https://github.com/lostfnm/hotd0g",
-    "2434 คะแนน"
-   ],
-   [
-    "OpenAI: Dynamic Weird Machine Programming",
-    "https://openai.com/index/dynamic-weird-machine-programming/",
-    "53 คะแนน"
+    "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "122 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★16,177 Python"
-    ],
-    [
-     "51bodila/all-uncensored-ai",
-     "https://github.com/51bodila/all-uncensored-ai",
-     "★7,115 Python"
-    ],
-    [
-     "RitOnchain/awesome-free-ai-apis",
-     "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "★3,030 Python"
+     "★18,187 Python"
     ],
     [
      "ACE-Music/ACE-Music-V1-Flash",
      "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "★2,876 Python"
-    ],
-    [
-     "anomalyco/blood",
-     "https://github.com/anomalyco/blood",
-     "★2,214 "
+     "★2,936 Python"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★2,088 JavaScript"
+     "★2,855 JavaScript"
+    ],
+    [
+     "anomalyco/blood",
+     "https://github.com/anomalyco/blood",
+     "★2,265 "
     ],
     [
      "petergpt/cpp-3d-styles",
      "https://github.com/petergpt/cpp-3d-styles",
-     "★2,075 C++"
-    ],
-    [
-     "anomalyco/tear",
-     "https://github.com/anomalyco/tear",
-     "★1,946 TypeScript"
+     "★2,100 C++"
     ],
     [
      "lostfnm/hotd0g",
      "https://github.com/lostfnm/hotd0g",
-     "★1,781 Objective-C"
+     "★1,981 Objective-C"
     ],
     [
-     "future-agi/omega",
-     "https://github.com/future-agi/omega",
-     "★1,301 TypeScript"
+     "51bodila/awesome-chatgpt-trading",
+     "https://github.com/51bodila/awesome-chatgpt-trading",
+     "★1,151 Python"
+    ],
+    [
+     "huami1314/Facet",
+     "https://github.com/huami1314/Facet",
+     "★1,133 Swift"
+    ],
+    [
+     "lymvista/DeskDive",
+     "https://github.com/lymvista/DeskDive",
+     "★1,126 Rust"
+    ],
+    [
+     "ShintoKosei/Opusetta",
+     "https://github.com/ShintoKosei/Opusetta",
+     "★1,028 Kotlin"
     ]
    ],
    "by_lang": {
@@ -484,44 +484,44 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★16,177"
-     ],
-     [
-      "51bodila/all-uncensored-ai",
-      "https://github.com/51bodila/all-uncensored-ai",
-      "★7,115"
-     ],
-     [
-      "RitOnchain/awesome-free-ai-apis",
-      "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "★3,030"
+      "★18,187"
      ],
      [
       "ACE-Music/ACE-Music-V1-Flash",
       "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "★2,876"
+      "★2,936"
      ],
      [
       "51bodila/awesome-chatgpt-trading",
       "https://github.com/51bodila/awesome-chatgpt-trading",
-      "★1,144"
+      "★1,151"
+     ],
+     [
+      "zhenbai123/GPT-code-video-skills",
+      "https://github.com/zhenbai123/GPT-code-video-skills",
+      "★1,008"
+     ],
+     [
+      "cayden970207/nb3-pixel-character-craft",
+      "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "★941"
      ]
     ],
     "TypeScript": [
      [
-      "anomalyco/tear",
-      "https://github.com/anomalyco/tear",
-      "★1,946"
+      "nexu-io/opendesign-tv",
+      "https://github.com/nexu-io/opendesign-tv",
+      "★349"
      ],
      [
-      "future-agi/omega",
-      "https://github.com/future-agi/omega",
-      "★1,301"
+      "current/matter",
+      "https://github.com/current/matter",
+      "★317"
      ],
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★244"
+      "★265"
      ],
      [
       "soflomart/proof-of-humanity",
@@ -531,51 +531,46 @@
      [
       "tinyhumansai/problems-of-life",
       "https://github.com/tinyhumansai/problems-of-life",
-      "★224"
+      "★225"
      ]
     ],
     "Rust": [
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★714"
+      "★1,126"
      ],
      [
       "VGLALALA/vodka-rdna",
       "https://github.com/VGLALALA/vodka-rdna",
-      "★464"
+      "★496"
      ],
      [
       "portable-markdown/pmd-rs",
       "https://github.com/portable-markdown/pmd-rs",
-      "★398"
+      "★403"
      ],
      [
       "sahenjp/RustXNG",
       "https://github.com/sahenjp/RustXNG",
-      "★303"
+      "★306"
      ],
      [
-      "ProtonLumo/lumo-code",
-      "https://github.com/ProtonLumo/lumo-code",
-      "★252"
+      "Sundeepslow/softube-weiss-maximizer",
+      "https://github.com/Sundeepslow/softube-weiss-maximizer",
+      "★170"
      ]
     ],
     "Go": [
      [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★498"
-     ],
-     [
-      "openface-ai/openface",
-      "https://github.com/openface-ai/openface",
-      "★484"
+      "★506"
      ],
      [
       "grahamhelton/atel",
       "https://github.com/grahamhelton/atel",
-      "★225"
+      "★231"
      ],
      [
       "Falknat/VoxAuth",
@@ -585,6 +580,11 @@
      [
       "KJGX66F/HomeGuardian",
       "https://github.com/KJGX66F/HomeGuardian",
+      "★149"
+     ],
+     [
+      "antirez/macchinazero",
+      "https://github.com/antirez/macchinazero",
       "★146"
      ]
     ],
@@ -592,27 +592,27 @@
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★1,116"
+      "★1,133"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★404"
+      "★407"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★226"
+      "★270"
      ],
      [
       "seg6/underlay",
       "https://github.com/seg6/underlay",
-      "★183"
+      "★184"
      ],
      [
-      "blosmo/holodisc",
-      "https://github.com/blosmo/holodisc",
-      "★170"
+      "zicojiao/opendive",
+      "https://github.com/zicojiao/opendive",
+      "★142"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥3139"
+    "♥3253"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10088"
-   ],
-   [
-    "ideogram-ai/Ideogram-4.6-dev",
-    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "♥1265"
+    "♥10163"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥3955"
+    "♥4023"
    ],
    [
     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2323"
+    "♥2360"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥935"
+    "♥977"
+   ],
+   [
+    "ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "♥1303"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4086"
+    "♥4132"
    ],
    [
     "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "♥1092"
-   ],
-   [
-    "Nanbeige/Nanbeige4.3-3B",
-    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "♥1623"
+    "♥1133"
    ],
    [
     "ukisai/Swift-Qwen4-35B-A3B",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥598"
+    "♥624"
+   ],
+   [
+    "Nanbeige/Nanbeige4.3-3B",
+    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "♥1652"
    ]
   ],
   "npm": [
@@ -723,54 +723,54 @@
   ],
   "kev": [
    [
-    "CVE-2026-142119 ONLYOFFICE Workspace",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-    "เพิ่มเมื่อ 2026-12-15"
+    "CVE-2022-32793 Apple Multiple Products",
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-123903 Broadcom VMware vCenter Server",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-    "เพิ่มเมื่อ 2026-12-15"
+    "CVE-2022-26771 Apple Multiple Products",
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-140097 Vite Vite",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-    "เพิ่มเมื่อ 2026-12-11"
+    "CVE-2024-3157 Google Chromium",
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-136858 JetBrains TeamCity",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-    "เพิ่มเมื่อ 2026-12-10"
+    "CVE-2026-120017 SAP NetWeaver AS ABAP and ABAP Platform",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-    "เพิ่มเมื่อ 2026-12-10"
+    "CVE-2025-29927 Vercel Next.js",
+    "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-0342 Palo Alto Networks PAN-OS",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-    "เพิ่มเมื่อ 2026-12-10"
+    "CVE-2026-86934 Claris FileMaker Server",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-105519 Microsoft Windows",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-    "เพิ่มเมื่อ 2026-12-10"
+    "CVE-2026-58072 Veeam Service Provider Console",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-23871 Meta Platforms WhatsApp",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-    "เพิ่มเมื่อ 2026-12-09"
+    "CVE-2026-58073 Veeam Service Provider Console",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-52910 Linux Kernel",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-    "เพิ่มเมื่อ 2026-12-09"
+    "CVE-2026-41225 F5 BIG-IP",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+    "เพิ่มเมื่อ 2026-12-16"
    ],
    [
-    "CVE-2026-142748 Microsoft .NET Framework",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-    "เพิ่มเมื่อ 2026-12-09"
+    "CVE-2025-54249 Adobe Experience Manager",
+    "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+    "เพิ่มเมื่อ 2026-12-16"
    ]
   ],
   "epss": [
@@ -833,9 +833,8 @@
   "themes": [
    {
     "name": "Open-weight / Local models",
-    "score": 16,
+    "score": 15,
     "hits": [
-     "open-source",
      "deepseek",
      "qwen"
     ],
@@ -873,14 +872,6 @@
      "ide"
     ],
     "heat": 100
-   },
-   {
-    "name": "Security / Exploit awareness",
-    "score": 1,
-    "hits": [
-     "zero-day"
-    ],
-    "heat": 12
    }
   ],
   "recommendations": [
@@ -973,7 +964,7 @@
    },
    {
     "tier": "caution",
-    "title": "CVE-2026-142119 ONLYOFFICE Workspace",
+    "title": "CVE-2022-32793 Apple Multiple Products",
     "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
      "security",
@@ -987,31 +978,19 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: Security / Exploit awareness"
-   },
-   {
-    "kind": "dim",
-    "text": "ผู้นำมิติ text เปลี่ยน: Gemini 4 Carbon (High) → GPT-6.3 Astra (Max)"
-   },
-   {
-    "kind": "dim",
-    "text": "ผู้นำมิติ factual เปลี่ยน: Gemini 4 Carbon (High) → GPT-6.3 Astra (Max)"
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: The end of Anna's Archive"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Gemini Titanium"
+    "text": "HN ใหม่ในท็อป: Own Your Phone Initiative"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Micron and Apple expand partnership with American-made memory"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Allstate has been attacked almost continuously by AI tools"
+    "text": "HN ใหม่ในท็อป: I don't want your goddamn Claude output"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 6 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1026,8 +1005,7 @@
     "Open-weight / Local models",
     "Multimodal",
     "AI Agents / Tool use",
-    "Coding assistants",
-    "Security / Exploit awareness"
+    "Coding assistants"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1047,11 +1025,11 @@
     "DeepSeek: DeepSeek V4.1 Flash 1214"
    ],
    "hn_top": [
-    "Gemini Titanium",
-    "Micron and Apple expand partnership with American-made memory",
-    "Allstate has been attacked almost continuously by AI tools",
-    "Opensky – Open-source alternative to OpenAI Skydive",
-    "Decoupling the Unix Dynamic Linker from the C Library"
+    "The end of Anna's Archive",
+    "Own Your Phone Initiative",
+    "I don't want your goddamn Claude output",
+    "Gemini Live 1 and Gemini Live Duplex 1",
+    "Tapping Don't Allow did not stop an app from accessing camera in iOS"
    ]
   },
   "year": 2026,
