@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-18T17:42+00:00",
+ "updated": "2026-12-18T21:57+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00",
+   "time": "2026-12-18T21:57+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-18T17:42+00:00"
+   "time": "2026-12-18T21:57+00:00"
   }
  },
  "tables": [
@@ -324,6 +324,11 @@
     "2026-12-18 · context 1,048,576 · $1.50 / $7.50 ต่อล้าน tokens"
    ],
    [
+    "Google: Gemini Helium (batch)",
+    "https://openrouter.ai/google/gemini-helium:batch",
+    "2026-12-18 · context 1,048,576 · $0.75 / $3.75 ต่อล้าน tokens"
+   ],
+   [
     "Mistral: Mistral 5 Flash",
     "https://openrouter.ai/mistralai/mistral-5-flash",
     "2026-12-17 · context 1,048,576 · $0.08 / $0.24 ต่อล้าน tokens"
@@ -356,74 +361,69 @@
    [
     "DeepSeek: DeepSeek V4.1 Flash 1214",
     "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "2026-12-14 · context 1,048,576 · $0.03 / $0.55 ต่อล้าน tokens"
-   ],
-   [
-    "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-    "2026-12-14 · context 1,048,576 · $0.05 / $0.15 ต่อล้าน tokens"
+    "2026-12-14 · context 1,048,576 · $0.03 / $0.60 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Long Live Anna's Archive",
-    "https://murugappan.com/long-live-annas-archive/",
-    "711 คะแนน"
+    "Anna's Archive Torrent Swarm Triage",
+    "https://project-elyx.github.io/ATor/",
+    "638 คะแนน"
+   ],
+   [
+    "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "59 คะแนน"
+   ],
+   [
+    "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "https://github.com/V3sr/chonk.cpp",
+    "100 คะแนน"
+   ],
+   [
+    "New versions of CockroachDB are going to be closed source",
+    "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "68 คะแนน"
+   ],
+   [
+    "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "https://github.com/emberian/swarmholler",
+    "136 คะแนน"
    ],
    [
     "GPT‑Live‑1.2 with full-duplex video",
     "https://openai.com/index/introducing-gpt-live-1-2/",
-    "178 คะแนน"
+    "344 คะแนน"
    ],
    [
     "Gemini Helium",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "213 คะแนน"
+    "499 คะแนน"
    ],
    [
-    "Contabo got pwned. How bad is it? They'd like to know too",
-    "https://chalmovsky.com/posts/contabo",
-    "201 คะแนน"
+    "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "134 คะแนน"
    ],
    [
-    "Anthropic's Rattle Language",
-    "https://github.com/anthropics/rattle",
-    "194 คะแนน"
-   ],
-   [
-    "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-    "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-    "12 คะแนน"
+    "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "244 คะแนน"
    ],
    [
     "The Future of Libjpeg-Turbo",
     "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-    "84 คะแนน"
+    "207 คะแนน"
    ],
    [
-    "Lies, Damned Lies, and AI Benchmarks",
-    "https://hamel.dev/blog/posts/benchmarks/",
-    "343 คะแนน"
+    "Anthropic's Rattle Language",
+    "https://github.com/anthropics/rattle",
+    "465 คะแนน"
    ],
    [
-    "The Hacker News community in your city",
-    "https://meet.hn",
-    "702 คะแนน"
-   ],
-   [
-    "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "https://github.com/jonathanmuller/NoModem",
-    "526 คะแนน"
-   ],
-   [
-    "Using Apple's foundation models in Wolfram Language sessions",
-    "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-    "56 คะแนน"
-   ],
-   [
-    "IP address retention by ISPs approved in Germany",
-    "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-    "376 คะแนน"
+    "I Love APL and Tacit Programming [video]",
+    "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+    "16 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★29,752 Python"
-    ],
-    [
-     "saadkamal/opensky",
-     "https://github.com/saadkamal/opensky",
-     "★5,526 JavaScript"
-    ],
-    [
-     "lymvista/DeskDive",
-     "https://github.com/lymvista/DeskDive",
-     "★3,046 Rust"
-    ],
-    [
-     "anomalyco/blood",
-     "https://github.com/anomalyco/blood",
-     "★2,453 "
+     "★30,316 Python"
     ],
     [
      "anthropics/rattle",
      "https://github.com/anthropics/rattle",
-     "★2,112 Rust"
+     "★6,344 Rust"
+    ],
+    [
+     "saadkamal/opensky",
+     "https://github.com/saadkamal/opensky",
+     "★5,626 JavaScript"
+    ],
+    [
+     "lymvista/DeskDive",
+     "https://github.com/lymvista/DeskDive",
+     "★3,213 Rust"
+    ],
+    [
+     "anomalyco/blood",
+     "https://github.com/anomalyco/blood",
+     "★2,477 "
     ],
     [
      "azakhary/humanoit",
      "https://github.com/azakhary/humanoit",
-     "★2,025 JavaScript"
-    ],
-    [
-     "SirilLM/siri-llm",
-     "https://github.com/SirilLM/siri-llm",
-     "★1,993 JavaScript"
+     "★2,124 JavaScript"
     ],
     [
      "jonathanmuller/NoModem",
      "https://github.com/jonathanmuller/NoModem",
-     "★1,487 C"
+     "★2,021 C"
+    ],
+    [
+     "SirilLM/siri-llm",
+     "https://github.com/SirilLM/siri-llm",
+     "★2,019 JavaScript"
     ],
     [
      "nexu-io/opentv",
      "https://github.com/nexu-io/opentv",
-     "★1,414 TypeScript"
+     "★1,451 TypeScript"
     ],
     [
      "huami1314/Facet",
      "https://github.com/huami1314/Facet",
-     "★1,320 Swift"
+     "★1,324 Swift"
     ]
    ],
    "by_lang": {
@@ -484,88 +484,88 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★29,752"
+      "★30,316"
      ],
      [
       "cayden970207/nb3-pixel-character-craft",
       "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "★1,165"
+      "★1,180"
      ],
      [
       "zhenbai123/GPT-code-video-skills",
       "https://github.com/zhenbai123/GPT-code-video-skills",
-      "★1,115"
+      "★1,118"
      ],
      [
       "hejingzhouai/geminidock",
       "https://github.com/hejingzhouai/geminidock",
-      "★905"
+      "★907"
      ],
      [
-      "xzx34/PaperDraw",
-      "https://github.com/xzx34/PaperDraw",
-      "★849"
+      "TiElixir/blender-anything",
+      "https://github.com/TiElixir/blender-anything",
+      "★868"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opentv",
       "https://github.com/nexu-io/opentv",
-      "★1,414"
+      "★1,451"
      ],
      [
       "A7s-AI/a7s-builder",
       "https://github.com/A7s-AI/a7s-builder",
-      "★588"
+      "★595"
      ],
      [
       "xuliang2024/lowb",
       "https://github.com/xuliang2024/lowb",
-      "★514"
+      "★516"
      ],
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★458"
+      "★465"
      ],
      [
       "wesbos/freshbos",
       "https://github.com/wesbos/freshbos",
-      "★339"
+      "★352"
      ]
     ],
     "Rust": [
      [
-      "lymvista/DeskDive",
-      "https://github.com/lymvista/DeskDive",
-      "★3,046"
-     ],
-     [
       "anthropics/rattle",
       "https://github.com/anthropics/rattle",
-      "★2,112"
+      "★6,344"
+     ],
+     [
+      "lymvista/DeskDive",
+      "https://github.com/lymvista/DeskDive",
+      "★3,213"
      ],
      [
       "tangerineturtle1/Faceship",
       "https://github.com/tangerineturtle1/Faceship",
-      "★381"
+      "★393"
      ],
      [
       "rustyardorg/rustyard",
       "https://github.com/rustyardorg/rustyard",
-      "★346"
+      "★380"
      ],
      [
-      "bestfree06/otoy-octanerender-2025",
-      "https://github.com/bestfree06/otoy-octanerender-2025",
-      "★239"
+      "sarika-app/audio-imperia-nucleus-lite",
+      "https://github.com/sarika-app/audio-imperia-nucleus-lite",
+      "★263"
      ]
     ],
     "Go": [
      [
       "web-casa/divemakeup",
       "https://github.com/web-casa/divemakeup",
-      "★635"
+      "★731"
      ],
      [
       "icodehq/icode-dive",
@@ -575,7 +575,7 @@
      [
       "challmy/Sharkode",
       "https://github.com/challmy/Sharkode",
-      "★385"
+      "★388"
      ],
      [
       "grahamhelton/atel",
@@ -585,34 +585,34 @@
      [
       "KJGX66F/HomeGuardian",
       "https://github.com/KJGX66F/HomeGuardian",
-      "★181"
+      "★182"
      ]
     ],
     "Swift": [
      [
       "huami1314/Facet",
       "https://github.com/huami1314/Facet",
-      "★1,320"
+      "★1,324"
      ],
      [
       "yushu-ing/MacOverseas",
       "https://github.com/yushu-ing/MacOverseas",
-      "★858"
+      "★865"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★493"
+      "★497"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★413"
+      "★412"
      ],
      [
       "DanielOu1208/stardive",
       "https://github.com/DanielOu1208/stardive",
-      "★355"
+      "★399"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥3736"
-   ],
-   [
-    "Qwen/Qwen4-35B-A3B",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10500"
+    "♥3785"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥1323"
+    "♥1414"
+   ],
+   [
+    "Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "♥10548"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥1107"
+    "♥1125"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4208"
-   ],
-   [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2454"
+    "♥4239"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4272"
+    "♥4301"
    ],
    [
-    "ukisai/Swift-Qwen4-35B-A3B",
-    "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-    "♥680"
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2472"
    ],
    [
     "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "♥480"
+    "♥516"
+   ],
+   [
+    "ukisai/Swift-Qwen4-35B-A3B",
+    "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+    "♥694"
    ],
    [
     "LoyalAI/loyal-6gb",
     "https://huggingface.co/LoyalAI/loyal-6gb",
-    "♥465"
+    "♥481"
    ]
   ],
   "npm": [
@@ -723,54 +723,54 @@
   ],
   "kev": [
    [
-    "CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG)",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-    "เพิ่มเมื่อ 2026-12-17"
+    "CVE-2026-152070 Acronis Acronis Backup",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2026-154269 Drupal Core",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-    "เพิ่มเมื่อ 2026-12-17"
+    "CVE-2026-152079 Acronis Acronis Backup",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2026-133146 Ping Identity PingAM",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-    "เพิ่มเมื่อ 2026-12-17"
+    "CVE-2026-146888 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2022-32793 Apple Multiple Products",
-    "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-146879 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2022-26771 Apple Multiple Products",
-    "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-146868 Mitel MiCollab and MiVoice",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2024-3157 Google Chromium",
-    "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-146859 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2026-120017 SAP NetWeaver AS ABAP and ABAP Platform",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-146857 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2025-29927 Vercel Next.js",
-    "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-155117 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2026-86934 Claris FileMaker Server",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-155111 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+    "เพิ่มเมื่อ 2026-12-18"
    ],
    [
-    "CVE-2026-58072 Veeam Service Provider Console",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-    "เพิ่มเมื่อ 2026-12-16"
+    "CVE-2026-155112 Mitel MiCollab",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+    "เพิ่มเมื่อ 2026-12-18"
    ]
   ],
   "epss": [
@@ -829,25 +829,17 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, Open-weight / Local models, AI Agents / Tool use. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 17,
     "hits": [
      "multimodal",
      "vision",
      "image",
-     "video"
-    ],
-    "heat": 100
-   },
-   {
-    "name": "Open-weight / Local models",
-    "score": 13,
-    "hits": [
-     "deepseek",
-     "qwen"
+     "video",
+     "audio"
     ],
     "heat": 100
    },
@@ -864,14 +856,23 @@
     "heat": 100
    },
    {
+    "name": "Open-weight / Local models",
+    "score": 11,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 100
+   },
+   {
     "name": "Coding assistants",
-    "score": 7,
+    "score": 8,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 84
+    "heat": 96
    }
   ],
   "recommendations": [
@@ -946,29 +947,29 @@
    },
    {
     "tier": "watch",
-    "title": "Gemini Helium (High)",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "title": "Open-weight / local models",
+    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
     "tags": [
-     "ใหม่ในบอร์ด",
-     "Google"
+     "open-weight",
+     "local"
     ]
    },
    {
-    "tier": "watch",
-    "title": "Claude Sonnet 5.5 (High, Default Fallback)",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "tier": "use",
+    "title": "Coding assistants / IDE agents",
+    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
     "tags": [
-     "ใหม่ในบอร์ด",
-     "Anthropic"
+     "coding",
+     "devtools"
     ]
    },
    {
-    "tier": "watch",
-    "title": "Step 5",
-    "why": "เพิ่งเข้า Top 15 ของ AA ในรอบนี้ — น่าจับตาและทดสอบกับโจทย์จริงของคุณ",
+    "tier": "caution",
+    "title": "CVE-2026-152070 Acronis Acronis Backup",
+    "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
-     "ใหม่ในบอร์ด",
-     "StepFun"
+     "security",
+     "KEV"
     ]
    }
   ],
@@ -983,15 +984,15 @@
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Long Live Anna's Archive"
+    "text": "HN ใหม่ในท็อป: Anna's Archive Torrent Swarm Triage"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: GPT‑Live‑1.2 with full-duplex video"
+    "text": "HN ใหม่ในท็อป: Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Gemini Helium"
+    "text": "HN ใหม่ในท็อป: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
@@ -1007,8 +1008,8 @@
    ],
    "themes": [
     "Multimodal",
-    "Open-weight / Local models",
     "AI Agents / Tool use",
+    "Open-weight / Local models",
     "Coding assistants"
    ],
    "dim_leaders": [
@@ -1024,16 +1025,16 @@
    "or_top": [
     "Google: Gemini Helium Latest",
     "Google: Gemini Helium",
+    "Google: Gemini Helium (batch)",
     "Mistral: Mistral 5 Flash",
-    "Mistral: Mistral 5 Nano",
-    "Nex AGI: Nex-IC"
+    "Mistral: Mistral 5 Nano"
    ],
    "hn_top": [
-    "Long Live Anna's Archive",
-    "GPT‑Live‑1.2 with full-duplex video",
-    "Gemini Helium",
-    "Contabo got pwned. How bad is it? They'd like to know too",
-    "Anthropic's Rattle Language"
+    "Anna's Archive Torrent Swarm Triage",
+    "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "New versions of CockroachDB are going to be closed source",
+    "Swarmholler: Search Anna's Archive and other book and paper catalogs offline"
    ]
   },
   "year": 2026,
@@ -2538,7 +2539,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "MiniMax-M4 (Max)",
@@ -2590,7 +2591,7 @@
     "arena": null,
     "webdev_rank": 5,
     "agent_rank": 8,
-    "new": true
+    "new": false
    },
    {
     "name": "Step 5",
@@ -2603,7 +2604,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "Muse Wonder (High)",
@@ -2616,7 +2617,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    },
    {
     "name": "Grok 4.7 (High)",
@@ -2629,7 +2630,7 @@
     "arena": null,
     "webdev_rank": null,
     "agent_rank": null,
-    "new": true
+    "new": false
    }
   ],
   "seen": [
