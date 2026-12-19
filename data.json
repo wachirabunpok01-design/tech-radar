@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-19T21:14+00:00",
+ "updated": "2026-12-19T23:53+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00",
+   "time": "2026-12-19T23:53+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-19T21:14+00:00"
+   "time": "2026-12-19T23:53+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "Don't Pay Claude API Rates",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "202 คะแนน"
+   ],
+   [
+    "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "https://news.ycombinator.com/item?id=50968353",
-    "563 คะแนน"
-   ],
-   [
-    "Brilliant computer chip Diné weaving",
-    "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "90 คะแนน"
-   ],
-   [
-    "MIT + NO CLAUDE License (MITNC-1.0)",
-    "https://github.com/the-shop/mitnc",
-    "1332 คะแนน"
-   ],
-   [
-    "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "https://twitter.com/mark_k/status/2134189805395120497",
-    "1536 คะแนน"
+    "947 คะแนน"
    ],
    [
     "What code looks like when you're blind",
     "https://quin.fyi/posts/what-code-looks-like.html",
-    "27 คะแนน"
+    "149 คะแนน"
    ],
    [
-    "1Password to stop using Linux devices after fake job interview led to breach",
-    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "155 คะแนน"
-   ],
-   [
-    "The law of leaky abstractions (2002)",
-    "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-    "52 คะแนน"
-   ],
-   [
-    "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "https://news.ycombinator.com/item?id=50968901",
-    "150 คะแนน"
-   ],
-   [
-    "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "https://news.ycombinator.com/item?id=50962809",
-    "965 คะแนน"
-   ],
-   [
-    "Low Tech Webring Directory",
-    "https://emreed.net/LowTech_Directory",
-    "73 คะแนน"
-   ],
-   [
-    "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "41 คะแนน"
+    "City Wikis could make the internet kinda fun again",
+    "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "121 คะแนน"
    ],
    [
     "Woman experienced 'hibernation-like' state in winter for more than 30 years",
     "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "22 คะแนน"
+    "138 คะแนน"
+   ],
+   [
+    "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "54 คะแนน"
+   ],
+   [
+    "Notes from atop the A.I. summit",
+    "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "95 คะแนน"
+   ],
+   [
+    "FLAME: Modified LAME MP3 encoder",
+    "https://github.com/marcoarment/flame",
+    "85 คะแนน"
+   ],
+   [
+    "Brilliant computer chip Diné weaving",
+    "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "120 คะแนน"
+   ],
+   [
+    "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "https://twitter.com/mark_k/status/2134189805395120497",
+    "1860 คะแนน"
+   ],
+   [
+    "MIT + NO CLAUDE License (MITNC-1.0)",
+    "https://github.com/the-shop/mitnc",
+    "1581 คะแนน"
+   ],
+   [
+    "1Password to stop using Linux devices after fake job interview led to breach",
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "228 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★33,566 Python"
+     "★33,759 Python"
     ],
     [
      "anthropics/rattle",
      "https://github.com/anthropics/rattle",
-     "★20,163 Rust"
+     "★20,800 Rust"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★6,145 JavaScript"
+     "★6,186 JavaScript"
     ],
     [
      "jonathanmuller/NoModem",
      "https://github.com/jonathanmuller/NoModem",
-     "★5,075 C"
+     "★5,362 C"
     ],
     [
      "azakhary/humanoit",
      "https://github.com/azakhary/humanoit",
-     "★4,013 JavaScript"
+     "★4,112 JavaScript"
     ],
     [
      "lymvista/DeskDive",
      "https://github.com/lymvista/DeskDive",
-     "★3,946 Rust"
+     "★3,988 Rust"
     ],
     [
      "SirilLM/siri-llm",
      "https://github.com/SirilLM/siri-llm",
-     "★2,237 JavaScript"
+     "★2,239 JavaScript"
     ],
     [
      "nexu-io/opentv",
      "https://github.com/nexu-io/opentv",
-     "★1,612 TypeScript"
+     "★1,619 TypeScript"
+    ],
+    [
+     "the-shop/mitnc",
+     "https://github.com/the-shop/mitnc",
+     "★1,544 "
     ],
     [
      "stefaniaeth2/uncensored-ai-photo-video-generator",
      "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
      "★1,442 "
-    ],
-    [
-     "51bodila/101-percent-of-astra-6.3",
-     "https://github.com/51bodila/101-percent-of-astra-6.3",
-     "★1,260 PowerShell"
     ]
    ],
    "by_lang": {
@@ -484,34 +484,34 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★33,566"
+      "★33,759"
      ],
      [
       "cayden970207/nb3-pixel-character-craft",
       "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "★1,246"
+      "★1,248"
      ],
      [
       "Bndrwe/bob",
       "https://github.com/Bndrwe/bob",
-      "★1,044"
+      "★1,187"
+     ],
+     [
+      "emberian/swarmholler",
+      "https://github.com/emberian/swarmholler",
+      "★1,038"
      ],
      [
       "TiElixir/blender-anything",
       "https://github.com/TiElixir/blender-anything",
-      "★1,005"
-     ],
-     [
-      "xzx34/PaperDraw",
-      "https://github.com/xzx34/PaperDraw",
-      "★951"
+      "★1,016"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opentv",
       "https://github.com/nexu-io/opentv",
-      "★1,612"
+      "★1,619"
      ],
      [
       "xuliang2024/lowb",
@@ -526,46 +526,46 @@
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★480"
+      "★484"
      ],
      [
       "wesbos/freshbos",
       "https://github.com/wesbos/freshbos",
-      "★392"
+      "★395"
      ]
     ],
     "Rust": [
      [
       "anthropics/rattle",
       "https://github.com/anthropics/rattle",
-      "★20,163"
+      "★20,800"
      ],
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★3,946"
+      "★3,988"
      ],
      [
       "rustyardorg/rustyard",
       "https://github.com/rustyardorg/rustyard",
-      "★625"
+      "★654"
      ],
      [
-      "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
-      "https://github.com/sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
-      "★388"
+      "Web-lake/clo-enterprise-2026",
+      "https://github.com/Web-lake/clo-enterprise-2026",
+      "★399"
      ],
      [
-      "High-old-link/clip-studio-tabmate",
-      "https://github.com/High-old-link/clip-studio-tabmate",
-      "★388"
+      "arkadyteam/tracktion-hyperion",
+      "https://github.com/arkadyteam/tracktion-hyperion",
+      "★399"
      ]
     ],
     "Go": [
      [
       "web-casa/divemakeup",
       "https://github.com/web-casa/divemakeup",
-      "★1,007"
+      "★1,032"
      ],
      [
       "icodehq/icode-dive",
@@ -580,7 +580,7 @@
      [
       "manifold-security/chicane",
       "https://github.com/manifold-security/chicane",
-      "★78"
+      "★105"
      ],
      [
       "rtgdgh/Terraform-Provider-K8sconnect",
@@ -592,17 +592,17 @@
      [
       "yushu-ing/MacOverseas",
       "https://github.com/yushu-ing/MacOverseas",
-      "★1,105"
+      "★1,110"
      ],
      [
       "DanielOu1208/stardive",
       "https://github.com/DanielOu1208/stardive",
-      "★520"
+      "★525"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★513"
+      "★515"
      ],
      [
       "Lunarion31/Sweep",
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥4036"
+    "♥4064"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥1712"
+    "♥1743"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10710"
+    "♥10732"
    ],
    [
     "meta-models/Muse-Glimmer-1.5-30B",
     "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥728"
-   ],
-   [
-    "ACE-Music/ACE-Music-V1-Flash",
-    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥1200"
+    "♥771"
    ],
    [
     "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "♥623"
+    "♥645"
+   ],
+   [
+    "ACE-Music/ACE-Music-V1-Flash",
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "♥1216"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4375"
+    "♥4391"
    ],
    [
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4331"
+    "♥4354"
    ],
    [
     "apple/FLiTo",
     "https://huggingface.co/apple/FLiTo",
-    "♥513"
+    "♥530"
    ],
    [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2495"
+    "LoyalAI/loyal-6gb",
+    "https://huggingface.co/LoyalAI/loyal-6gb",
+    "♥556"
    ]
   ],
   "npm": [
@@ -829,17 +829,16 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 14,
     "hits": [
      "multimodal",
      "vision",
      "image",
-     "video",
-     "audio"
+     "video"
     ],
     "heat": 100
    },
@@ -856,22 +855,21 @@
     "heat": 100
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 9,
-    "hits": [
-     "open-source",
-     "deepseek",
-     "qwen"
-    ],
-    "heat": 100
-   },
-   {
     "name": "Coding assistants",
     "score": 7,
     "hits": [
      "coding",
      "copilot",
      "ide"
+    ],
+    "heat": 84
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 7,
+    "hits": [
+     "deepseek",
+     "qwen"
     ],
     "heat": 84
    }
@@ -947,15 +945,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
-    "tags": [
-     "open-weight",
-     "local"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -981,15 +970,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
+    "text": "HN ใหม่ในท็อป: Don't Pay Claude API Rates"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Brilliant computer chip Diné weaving"
+    "text": "HN ใหม่ในท็อป: Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: MIT + NO CLAUDE License (MITNC-1.0)"
+    "text": "HN ใหม่ในท็อป: What code looks like when you're blind"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1006,8 +995,8 @@
    "themes": [
     "Multimodal",
     "AI Agents / Tool use",
-    "Open-weight / Local models",
-    "Coding assistants"
+    "Coding assistants",
+    "Open-weight / Local models"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1027,11 +1016,11 @@
     "Google: Gemini Helium"
    ],
    "hn_top": [
-    "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-    "Brilliant computer chip Diné weaving",
-    "MIT + NO CLAUDE License (MITNC-1.0)",
-    "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "What code looks like when you're blind"
+    "Don't Pay Claude API Rates",
+    "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "What code looks like when you're blind",
+    "City Wikis could make the internet kinda fun again",
+    "Woman experienced 'hibernation-like' state in winter for more than 30 years"
    ]
   },
   "year": 2026,
