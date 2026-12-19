@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-19T05:07+00:00",
+ "updated": "2026-12-19T12:00+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00",
+   "time": "2026-12-19T12:00+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-19T05:07+00:00"
+   "time": "2026-12-19T12:00+00:00"
   }
  },
  "tables": [
@@ -324,6 +324,11 @@
     "2026-12-19 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
    ],
    [
+    "Meta: Muse Glimmer 1.5",
+    "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "2026-12-18 · context 1,048,576 · $0.30 / $1.20 ต่อล้าน tokens"
+   ],
+   [
     "Google: Gemini Helium Latest",
     "https://openrouter.ai/~google/gemini-helium-latest",
     "2026-12-18 · context 1,048,576 · $1.50 / $7.50 ต่อล้าน tokens"
@@ -357,73 +362,68 @@
     "Google: Lyria 4",
     "https://openrouter.ai/google/lyria-4",
     "2026-12-15 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
-   ],
-   [
-    "MagicPath: Juice 1",
-    "https://openrouter.ai/juice/juice-1",
-    "2026-12-15 · context 32,000 · $3.20 / $17.60 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
-    "Expanding our safeguards on AI research",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "217 คะแนน"
+    "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "https://news.ycombinator.com/item?id=50962809",
+    "227 คะแนน"
    ],
    [
     "Anna's Archive Torrent Swarm Triage",
     "https://project-elyx.github.io/ATor/",
-    "980 คะแนน"
-   ],
-   [
-    "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-    "https://weirdware.io/aurora/cyberpunk-performance.html",
-    "113 คะแนน"
+    "1226 คะแนน"
    ],
    [
     "Muse Glimmer 1.5",
     "https://dev.meta.ai/models/muse-glimmer",
-    "413 คะแนน"
+    "580 คะแนน"
+   ],
+   [
+    "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "279 คะแนน"
+   ],
+   [
+    "What Happened to 3dfx",
+    "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "34 คะแนน"
+   ],
+   [
+    "PureDarwin 2026.12: A Fresh Start",
+    "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "34 คะแนน"
+   ],
+   [
+    "The Missing IBM Slides",
+    "https://mylesmarino.com/posts/ibm",
+    "71 คะแนน"
+   ],
+   [
+    "GTA VI Now Playable at 30 FPS on Linux",
+    "https://portwatch-vi.xyz/",
+    "487 คะแนน"
+   ],
+   [
+    "Gemini Helium",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "724 คะแนน"
+   ],
+   [
+    "Gitlab.com now supports post-quantum SSH keys",
+    "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "117 คะแนน"
    ],
    [
     "Ask HN: How can one help improve open models?",
     "https://news.ycombinator.com/item?id=50960937",
-    "90 คะแนน"
+    "280 คะแนน"
    ],
    [
     "Redis confirms GitHub breach: Hijacked accounts hit signing key",
     "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-    "218 คะแนน"
-   ],
-   [
-    "1970s Houseplants",
-    "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-    "31 คะแนน"
-   ],
-   [
-    "Three bugs in Anthropic's verified Rattle parser",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "382 คะแนน"
-   ],
-   [
-    "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "https://github.com/V3sr/chonk.cpp",
-    "253 คะแนน"
-   ],
-   [
-    "New versions of CockroachDB are going to be closed source",
-    "https://www.cockroachlabs.com/blog/source-code-protection/",
-    "277 คะแนน"
-   ],
-   [
-    "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-    "https://github.com/emberian/swarmholler",
-    "251 คะแนน"
-   ],
-   [
-    "Bongo Cat",
-    "https://bongo.cat/",
-    "210 คะแนน"
+    "290 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★31,232 Python"
+     "★32,237 Python"
     ],
     [
      "anthropics/rattle",
      "https://github.com/anthropics/rattle",
-     "★11,356 Rust"
+     "★15,577 Rust"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★5,782 JavaScript"
+     "★5,953 JavaScript"
     ],
     [
      "lymvista/DeskDive",
      "https://github.com/lymvista/DeskDive",
-     "★3,469 Rust"
+     "★3,726 Rust"
     ],
     [
      "jonathanmuller/NoModem",
      "https://github.com/jonathanmuller/NoModem",
-     "★2,841 C"
+     "★3,711 C"
     ],
     [
      "azakhary/humanoit",
      "https://github.com/azakhary/humanoit",
-     "★2,529 JavaScript"
+     "★3,282 JavaScript"
     ],
     [
      "SirilLM/siri-llm",
      "https://github.com/SirilLM/siri-llm",
-     "★2,090 JavaScript"
+     "★2,173 JavaScript"
     ],
     [
      "nexu-io/opentv",
      "https://github.com/nexu-io/opentv",
-     "★1,502 TypeScript"
+     "★1,551 TypeScript"
+    ],
+    [
+     "stefaniaeth2/uncensored-ai-photo-video-generator",
+     "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+     "★1,287 "
     ],
     [
      "cayden970207/nb3-pixel-character-craft",
      "https://github.com/cayden970207/nb3-pixel-character-craft",
-     "★1,202 Python"
-    ],
-    [
-     "51bodila/101-percent-of-astra-6.3",
-     "https://github.com/51bodila/101-percent-of-astra-6.3",
-     "★1,065 PowerShell"
+     "★1,224 Python"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★31,232"
+      "★32,237"
      ],
      [
       "cayden970207/nb3-pixel-character-craft",
       "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "★1,202"
+      "★1,224"
      ],
      [
       "TiElixir/blender-anything",
       "https://github.com/TiElixir/blender-anything",
-      "★918"
+      "★946"
      ],
      [
       "xzx34/PaperDraw",
       "https://github.com/xzx34/PaperDraw",
-      "★895"
+      "★924"
      ],
      [
       "vanwayplus/open_solved_jepa",
       "https://github.com/vanwayplus/open_solved_jepa",
-      "★858"
+      "★866"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opentv",
       "https://github.com/nexu-io/opentv",
-      "★1,502"
-     ],
-     [
-      "A7s-AI/a7s-builder",
-      "https://github.com/A7s-AI/a7s-builder",
-      "★616"
+      "★1,551"
      ],
      [
       "xuliang2024/lowb",
       "https://github.com/xuliang2024/lowb",
-      "★568"
+      "★671"
+     ],
+     [
+      "A7s-AI/a7s-builder",
+      "https://github.com/A7s-AI/a7s-builder",
+      "★637"
      ],
      [
       "felixpy/tailfin",
       "https://github.com/felixpy/tailfin",
-      "★468"
+      "★474"
      ],
      [
       "wesbos/freshbos",
       "https://github.com/wesbos/freshbos",
-      "★371"
+      "★383"
      ]
     ],
     "Rust": [
      [
       "anthropics/rattle",
       "https://github.com/anthropics/rattle",
-      "★11,357"
+      "★15,577"
      ],
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★3,469"
+      "★3,726"
      ],
      [
       "rustyardorg/rustyard",
       "https://github.com/rustyardorg/rustyard",
-      "★439"
+      "★505"
      ],
      [
-      "Butlergerald04/eastwest-ministry-of-rock-2",
-      "https://github.com/Butlergerald04/eastwest-ministry-of-rock-2",
-      "★307"
+      "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+      "https://github.com/sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+      "★343"
      ],
      [
-      "Web-lake/clo-enterprise-2026",
-      "https://github.com/Web-lake/clo-enterprise-2026",
-      "★305"
+      "songjerry1994/orchestral-tools-metropolis-ark-2",
+      "https://github.com/songjerry1994/orchestral-tools-metropolis-ark-2",
+      "★342"
      ]
     ],
     "Go": [
      [
       "web-casa/divemakeup",
       "https://github.com/web-casa/divemakeup",
-      "★811"
+      "★920"
      ],
      [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★561"
+      "★563"
      ],
      [
       "KJGX66F/HomeGuardian",
       "https://github.com/KJGX66F/HomeGuardian",
-      "★185"
+      "★231"
+     ],
+     [
+      "rtgdgh/Terraform-Provider-K8sconnect",
+      "https://github.com/rtgdgh/Terraform-Provider-K8sconnect",
+      "★66"
      ],
      [
       "Doortrosteal/makemkv-bluray-dvd-ripper",
       "https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper",
       "★63"
-     ],
-     [
-      "browser-use/factory",
-      "https://github.com/browser-use/factory",
-      "★59"
      ]
     ],
     "Swift": [
      [
       "yushu-ing/MacOverseas",
       "https://github.com/yushu-ing/MacOverseas",
-      "★899"
+      "★1,034"
      ],
      [
       "os6/nocamera",
       "https://github.com/os6/nocamera",
-      "★503"
+      "★510"
      ],
      [
       "DanielOu1208/stardive",
       "https://github.com/DanielOu1208/stardive",
-      "★442"
+      "★485"
      ],
      [
       "Lunarion31/Sweep",
       "https://github.com/Lunarion31/Sweep",
-      "★414"
+      "★415"
      ],
      [
       "challmy/Sharkode",
       "https://github.com/challmy/Sharkode",
-      "★394"
+      "★401"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥3869"
+    "♥3935"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥1512"
+    "♥1580"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10610"
+    "♥10647"
    ],
    [
     "ACE-Music/ACE-Music-V1-Flash",
     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥1156"
-   ],
-   [
-    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4289"
+    "♥1170"
    ],
    [
     "unsloth/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4338"
+    "♥4355"
    ],
    [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "♥2488"
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥4311"
    ],
    [
     "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "♥568"
+    "♥592"
+   ],
+   [
+    "meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "♥517"
+   ],
+   [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "♥2498"
    ],
    [
     "LoyalAI/loyal-6gb",
     "https://huggingface.co/LoyalAI/loyal-6gb",
-    "♥508"
-   ],
-   [
-    "apple/FLiTo",
-    "https://huggingface.co/apple/FLiTo",
-    "♥444"
+    "♥518"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "298,903,560 /สัปดาห์"
+    "298,285,188 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,913,973 /สัปดาห์"
+    "29,060,009 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,676,350 /สัปดาห์"
+    "11,720,296 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,293,602 /สัปดาห์"
+    "14,202,068 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,419,462 /สัปดาห์"
+    "9,359,865 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "96,620,915 /สัปดาห์"
+    "96,225,500 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "323,233,691 /สัปดาห์"
+    "322,824,744 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "495,005,135 /สัปดาห์"
+    "493,857,008 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,197,261 /สัปดาห์"
+    "2,155,207 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "51,690,329 /สัปดาห์"
+    "51,706,937 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -829,15 +829,17 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
-    "score": 13,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "video",
+     "audio"
     ],
     "heat": 100
    },
@@ -854,6 +856,16 @@
     "heat": 100
    },
    {
+    "name": "Coding assistants",
+    "score": 8,
+    "hits": [
+     "coding",
+     "copilot",
+     "ide"
+    ],
+    "heat": 96
+   },
+   {
     "name": "Open-weight / Local models",
     "score": 8,
     "hits": [
@@ -861,16 +873,6 @@
      "qwen"
     ],
     "heat": 96
-   },
-   {
-    "name": "Coding assistants",
-    "score": 5,
-    "hits": [
-     "coding",
-     "copilot",
-     "ide"
-    ],
-    "heat": 60
    }
   ],
   "recommendations": [
@@ -944,15 +946,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
-    "tags": [
-     "open-weight",
-     "local"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -978,11 +971,11 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Expanding our safeguards on AI research"
+    "text": "HN ใหม่ในท็อป: Wix refunded my com domain transfer, locked my account, and now claims ownership"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook"
+    "text": "HN ใหม่ในท็อป: Muse Glimmer 1.5"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 2 รายการจากรอบก่อน"
@@ -999,8 +992,8 @@
    "themes": [
     "Multimodal",
     "AI Agents / Tool use",
-    "Open-weight / Local models",
-    "Coding assistants"
+    "Coding assistants",
+    "Open-weight / Local models"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1015,16 +1008,16 @@
    "or_top": [
     "Prime Intellect: INTELLECT-4",
     "Prime Intellect: INTELLECT-4 (free)",
+    "Meta: Muse Glimmer 1.5",
     "Google: Gemini Helium Latest",
-    "Google: Gemini Helium",
-    "Google: Gemini Helium (batch)"
+    "Google: Gemini Helium"
    ],
    "hn_top": [
-    "Expanding our safeguards on AI research",
+    "Wix refunded my com domain transfer, locked my account, and now claims ownership",
     "Anna's Archive Torrent Swarm Triage",
-    "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
     "Muse Glimmer 1.5",
-    "Ask HN: How can one help improve open models?"
+    "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "What Happened to 3dfx"
    ]
   },
   "year": 2026,
