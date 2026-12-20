@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-20T12:10+00:00",
+ "updated": "2026-12-20T17:19+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00",
+   "time": "2026-12-20T17:19+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "It's already too late",
+    "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "121 คะแนน"
+   ],
+   [
+    "Block Anthropic traffic from your websites",
+    "https://github.com/LEXUGE/robotic",
+    "979 คะแนน"
+   ],
+   [
     "Show HN: A web browser for going down rabbit holes",
     "https://news.ycombinator.com/item?id=50975131",
-    "90 คะแนน"
+    "258 คะแนน"
    ],
    [
     "TypeScript's new Content Mapper API is a big deal",
     "https://colinhacks.com/essays/typescript-content-mappers",
-    "220 คะแนน"
+    "403 คะแนน"
+   ],
+   [
+    "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+    "20 คะแนน"
+   ],
+   [
+    "Rome: Rise and Fall – A new C64 strategy game",
+    "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "101 คะแนน"
+   ],
+   [
+    "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "64 คะแนน"
    ],
    [
     "We Still Need to Memorise",
     "https://www.dcaulfield.com/memorisation-chatgpt",
-    "49 คะแนน"
-   ],
-   [
-    "The reconstructed Simula 1986 standard is now available",
-    "https://news.ycombinator.com/item?id=50929628",
-    "89 คะแนน"
-   ],
-   [
-    "Show HN: Supergif – Rethinking GIF compression 38 years later",
-    "https://github.com/jordanful/supergif",
-    "58 คะแนน"
-   ],
-   [
-    "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "https://news.ycombinator.com/item?id=50968353",
-    "1533 คะแนน"
+    "194 คะแนน"
    ],
    [
     "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
     "https://mightycamera.com/pro",
-    "15 คะแนน"
+    "130 คะแนน"
    ],
    [
-    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "282 คะแนน"
+    "40C3 – Schedule Calendar",
+    "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "133 คะแนน"
    ],
    [
-    "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "https://compute.cheap/models/deepseek-v4-1-flash",
-    "454 คะแนน"
+    "What if the genie helped us experience beauty in code?",
+    "https://newsletter.kentbeck.com/p/human-need-beauty",
+    "14 คะแนน"
    ],
    [
-    "Cloudflare blocks users who try to avoid being fingerprinted",
-    "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "43 คะแนน"
-   ],
-   [
-    "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-    "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "359 คะแนน"
-   ],
-   [
-    "Don't pay Claude API rates",
-    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "813 คะแนน"
+    "Was It Picasso's Work? Is It Yours?",
+    "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+    "26 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "walidboulanouar/freefall",
      "https://github.com/walidboulanouar/freefall",
-     "★35,046 Python"
+     "★35,624 Python"
     ],
     [
      "anthropics/rattle",
      "https://github.com/anthropics/rattle",
-     "★23,326 Rust"
+     "★24,631 Rust"
     ],
     [
      "the-shop/mitnc",
      "https://github.com/the-shop/mitnc",
-     "★7,117 "
+     "★10,249 "
     ],
     [
      "jonathanmuller/NoModem",
      "https://github.com/jonathanmuller/NoModem",
-     "★6,647 C"
+     "★7,128 C"
     ],
     [
      "saadkamal/opensky",
      "https://github.com/saadkamal/opensky",
-     "★6,393 JavaScript"
+     "★6,497 JavaScript"
     ],
     [
      "azakhary/humanoit",
      "https://github.com/azakhary/humanoit",
-     "★4,848 JavaScript"
+     "★5,193 JavaScript"
     ],
     [
      "lymvista/DeskDive",
      "https://github.com/lymvista/DeskDive",
-     "★4,255 Rust"
+     "★4,364 Rust"
     ],
     [
      "SirilLM/siri-llm",
      "https://github.com/SirilLM/siri-llm",
-     "★2,342 JavaScript"
+     "★2,378 JavaScript"
     ],
     [
      "Bndrwe/bob",
      "https://github.com/Bndrwe/bob",
-     "★1,951 Python"
+     "★2,205 Python"
     ],
     [
-     "nexu-io/opentv",
-     "https://github.com/nexu-io/opentv",
-     "★1,690 TypeScript"
+     "emberian/swarmholler",
+     "https://github.com/emberian/swarmholler",
+     "★1,865 Python"
     ]
    ],
    "by_lang": {
@@ -484,98 +484,98 @@
      [
       "walidboulanouar/freefall",
       "https://github.com/walidboulanouar/freefall",
-      "★35,046"
+      "★35,624"
      ],
      [
       "Bndrwe/bob",
       "https://github.com/Bndrwe/bob",
-      "★1,951"
+      "★2,205"
      ],
      [
       "emberian/swarmholler",
       "https://github.com/emberian/swarmholler",
-      "★1,673"
+      "★1,865"
      ],
      [
       "TiElixir/blender-anything",
       "https://github.com/TiElixir/blender-anything",
-      "★1,316"
+      "★1,493"
      ],
      [
       "khanhduytran0/3uFPSync",
       "https://github.com/khanhduytran0/3uFPSync",
-      "★1,045"
+      "★1,406"
      ]
     ],
     "TypeScript": [
      [
       "nexu-io/opentv",
       "https://github.com/nexu-io/opentv",
-      "★1,690"
+      "★1,729"
      ],
      [
       "xuliang2024/lowb",
       "https://github.com/xuliang2024/lowb",
-      "★822"
+      "★845"
      ],
      [
       "A7s-AI/a7s-builder",
       "https://github.com/A7s-AI/a7s-builder",
-      "★697"
+      "★702"
      ],
      [
       "wesbos/freshbos",
       "https://github.com/wesbos/freshbos",
-      "★400"
+      "★404"
      ],
      [
-      "current/matter",
-      "https://github.com/current/matter",
-      "★331"
+      "Sudhendra/pretrain-index",
+      "https://github.com/Sudhendra/pretrain-index",
+      "★395"
      ]
     ],
     "Rust": [
      [
       "anthropics/rattle",
       "https://github.com/anthropics/rattle",
-      "★23,326"
+      "★24,631"
      ],
      [
       "lymvista/DeskDive",
       "https://github.com/lymvista/DeskDive",
-      "★4,255"
+      "★4,364"
      ],
      [
       "rustyardorg/rustyard",
       "https://github.com/rustyardorg/rustyard",
-      "★781"
+      "★840"
+     ],
+     [
+      "sarika-app/audio-imperia-nucleus-lite",
+      "https://github.com/sarika-app/audio-imperia-nucleus-lite",
+      "★401"
      ],
      [
       "Web-lake/clo-enterprise-2026",
       "https://github.com/Web-lake/clo-enterprise-2026",
       "★401"
-     ],
-     [
-      "sarika-app/audio-imperia-nucleus-lite",
-      "https://github.com/sarika-app/audio-imperia-nucleus-lite",
-      "★400"
      ]
     ],
     "Go": [
      [
       "web-casa/divemakeup",
       "https://github.com/web-casa/divemakeup",
-      "★1,127"
+      "★1,162"
      ],
      [
       "icodehq/icode-dive",
       "https://github.com/icodehq/icode-dive",
-      "★568"
+      "★570"
      ],
      [
       "manifold-security/chicane",
       "https://github.com/manifold-security/chicane",
-      "★142"
+      "★156"
      ],
      [
       "rtgdgh/Terraform-Provider-K8sconnect",
@@ -592,27 +592,27 @@
      [
       "yushu-ing/MacOverseas",
       "https://github.com/yushu-ing/MacOverseas",
-      "★1,148"
-     ],
-     [
-      "DanielOu1208/stardive",
-      "https://github.com/DanielOu1208/stardive",
-      "★549"
-     ],
-     [
-      "os6/nocamera",
-      "https://github.com/os6/nocamera",
-      "★518"
-     ],
-     [
-      "challmy/Sharkode",
-      "https://github.com/challmy/Sharkode",
-      "★445"
+      "★1,162"
      ],
      [
       "soci-art/3uFPSync-iOS",
       "https://github.com/soci-art/3uFPSync-iOS",
-      "★397"
+      "★583"
+     ],
+     [
+      "DanielOu1208/stardive",
+      "https://github.com/DanielOu1208/stardive",
+      "★559"
+     ],
+     [
+      "os6/nocamera",
+      "https://github.com/os6/nocamera",
+      "★521"
+     ],
+     [
+      "challmy/Sharkode",
+      "https://github.com/challmy/Sharkode",
+      "★451"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥4181"
+    "♥4232"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥1851"
+    "♥1898"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥10827"
+    "♥10867"
    ],
    [
     "meta-models/Muse-Glimmer-1.5-30B",
     "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥915"
+    "♥974"
    ],
    [
     "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "♥687"
-   ],
-   [
-    "ACE-Music/ACE-Music-V1-Flash",
-    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "♥1234"
-   ],
-   [
-    "unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "♥4427"
-   ],
-   [
-    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "♥4420"
+    "♥700"
    ],
    [
     "apple/FLiTo",
     "https://huggingface.co/apple/FLiTo",
-    "♥569"
+    "♥591"
+   ],
+   [
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "♥4444"
+   ],
+   [
+    "ACE-Music/ACE-Music-V1-Flash",
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "♥1244"
+   ],
+   [
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "♥4437"
    ],
    [
     "LoyalAI/loyal-6gb",
     "https://huggingface.co/LoyalAI/loyal-6gb",
-    "♥591"
+    "♥605"
    ]
   ],
   "npm": [
@@ -817,7 +817,7 @@
    [
     "CVE-2027-20593",
     "https://nvd.nist.gov/vuln/detail/CVE-2027-20593",
-    "EPSS 0.004"
+    "EPSS 0.005"
    ],
    [
     "CVE-2026-99999",
@@ -829,15 +829,16 @@
  "schema": 2,
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
      "image",
+     "video",
      "audio"
     ],
     "heat": 100
@@ -855,23 +856,23 @@
     "heat": 100
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 8,
-    "hits": [
-     "deepseek",
-     "qwen"
-    ],
-    "heat": 96
-   },
-   {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 84
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 7,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 84
    }
   ],
   "recommendations": [
@@ -945,15 +946,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
-    "tags": [
-     "open-weight",
-     "local"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -979,15 +971,15 @@
   "items": [
    {
     "kind": "hn",
+    "text": "HN ใหม่ในท็อป: It's already too late"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Block Anthropic traffic from your websites"
+   },
+   {
+    "kind": "hn",
     "text": "HN ใหม่ในท็อป: Show HN: A web browser for going down rabbit holes"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: TypeScript's new Content Mapper API is a big deal"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: We Still Need to Memorise"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1004,8 +996,8 @@
    "themes": [
     "Multimodal",
     "AI Agents / Tool use",
-    "Open-weight / Local models",
-    "Coding assistants"
+    "Coding assistants",
+    "Open-weight / Local models"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1025,11 +1017,11 @@
     "Google: Gemini Helium"
    ],
    "hn_top": [
+    "It's already too late",
+    "Block Anthropic traffic from your websites",
     "Show HN: A web browser for going down rabbit holes",
     "TypeScript's new Content Mapper API is a big deal",
-    "We Still Need to Memorise",
-    "The reconstructed Simula 1986 standard is now available",
-    "Show HN: Supergif – Rethinking GIF compression 38 years later"
+    "The free-energy principle: a unified brain theory? (2010) [pdf]"
    ]
   },
   "year": 2026,

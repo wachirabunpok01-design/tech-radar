@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:10+00:00",
+ "updated": "2026-12-20T17:19+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -11,8 +11,8 @@
   "themes": [
    "Multimodal",
    "AI Agents / Tool use",
-   "Open-weight / Local models",
-   "Coding assistants"
+   "Coding assistants",
+   "Open-weight / Local models"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
@@ -32,24 +32,25 @@
    "Google: Gemini Helium"
   ],
   "hn_top": [
+   "It's already too late",
+   "Block Anthropic traffic from your websites",
    "Show HN: A web browser for going down rabbit holes",
    "TypeScript's new Content Mapper API is a big deal",
-   "We Still Need to Memorise",
-   "The reconstructed Simula 1986 standard is now available",
-   "Show HN: Supergif – Rethinking GIF compression 38 years later"
+   "The free-energy principle: a unified brain theory? (2010) [pdf]"
   ]
  },
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
      "image",
+     "video",
      "audio"
     ],
     "heat": 100
@@ -67,23 +68,23 @@
     "heat": 100
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 8,
-    "hits": [
-     "deepseek",
-     "qwen"
-    ],
-    "heat": 96
-   },
-   {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 84
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 7,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 84
    }
   ],
   "recommendations": [
@@ -157,15 +158,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
-    "tags": [
-     "open-weight",
-     "local"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -189,56 +181,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00",
+   "time": "2026-12-20T17:19+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-20T12:10+00:00"
+   "time": "2026-12-20T17:19+00:00"
   }
  }
 }
