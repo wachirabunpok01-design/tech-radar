@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:56+00:00",
+ "updated": "2026-12-20T12:10+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -32,11 +32,11 @@
    "Google: Gemini Helium"
   ],
   "hn_top": [
-   "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-   "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-   "AMD's Venice SoC: Navigating the Data Canals",
-   "Don't pay Claude API rates"
+   "Show HN: A web browser for going down rabbit holes",
+   "TypeScript's new Content Mapper API is a big deal",
+   "We Still Need to Memorise",
+   "The reconstructed Simula 1986 standard is now available",
+   "Show HN: Supergif – Rethinking GIF compression 38 years later"
   ]
  },
  "trends": {
@@ -77,13 +77,13 @@
    },
    {
     "name": "Coding assistants",
-    "score": 7,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 84
+    "heat": 72
    }
   ],
   "recommendations": [
@@ -189,56 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00",
+   "time": "2026-12-20T12:10+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-20T04:56+00:00"
+   "time": "2026-12-20T12:10+00:00"
   }
  }
 }
