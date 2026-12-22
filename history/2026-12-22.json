@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:41+00:00",
+ "updated": "2026-12-22T16:43+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -12,7 +12,8 @@
    "Multimodal",
    "AI Agents / Tool use",
    "Coding assistants",
-   "Open-weight / Local models"
+   "Open-weight / Local models",
+   "Security / Exploit awareness"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
@@ -32,11 +33,11 @@
    "Prime Intellect: INTELLECT-4"
   ],
   "hn_top": [
-   "\"I can't give you that tokenizer\"",
-   "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-   "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "Kimi K3.2 Flash",
-   "Opus 5.6 and Sonnet 5.6"
+   "Mistral Discovery: Frontier AI in the hands of scientists",
+   "Linux on Apple Silicon M1-M6",
+   "Endometriosis: A Cancer-Like Phenomenon",
+   "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "Bosch launches official heat pump APIs for local and remote access"
   ]
  },
  "trends": {
@@ -56,7 +57,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -68,23 +69,30 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 8,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 100
+    "heat": 96
    },
    {
     "name": "Open-weight / Local models",
-    "score": 8,
+    "score": 7,
     "hits": [
-     "open-source",
      "deepseek",
      "qwen"
     ],
-    "heat": 96
+    "heat": 84
+   },
+   {
+    "name": "Security / Exploit awareness",
+    "score": 1,
+    "hits": [
+     "vulnerability"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -181,57 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "lm": {
-   "ok": false,
-   "time": "2026-12-22T06:41+00:00",
-   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
+   "ok": true,
+   "time": "2026-12-22T16:43+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "dims": {
-   "ok": false,
-   "time": "2026-12-22T06:41+00:00",
-   "msg": "503 Server Error: Service Unavailable for url: https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=la"
+   "ok": true,
+   "time": "2026-12-22T16:43+00:00",
+   "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-22T06:41+00:00"
+   "time": "2026-12-22T16:43+00:00"
   }
  }
 }
