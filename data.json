@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-23T05:58+00:00",
+ "updated": "2026-12-23T13:44+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00",
+   "time": "2026-12-23T13:44+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-23T05:58+00:00"
+   "time": "2026-12-23T13:44+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "Starship Caught",
-    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "1302 คะแนน"
+    "Tell HN: Claude Is Stopping My Everything",
+    "https://news.ycombinator.com/item?id=51019938",
+    "749 คะแนน"
+   ],
+   [
+    "Undocumented Hacker News Features",
+    "https://github.com/minimaxir/hacker-news-undocumented",
+    "18 คะแนน"
+   ],
+   [
+    "Moonshot Kimi 3.2 Flash",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "260 คะแนน"
+   ],
+   [
+    "Companies Race to Make Their Cochlear Implants Invisible",
+    "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "16 คะแนน"
+   ],
+   [
+    "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "https://news.ycombinator.com/item?id=51020354",
+    "237 คะแนน"
    ],
    [
     "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
     "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-    "36 คะแนน"
+    "259 คะแนน"
    ],
    [
-    "Tell HN: Upvote interesting stories on /newest",
-    "https://news.ycombinator.com/item?id=51008888",
-    "677 คะแนน"
+    "Baldur's Gate II",
+    "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "169 คะแนน"
    ],
    [
-    "Mistral Discovery: Frontier AI in the hands of scientists",
-    "https://mistral.ai/news/mistral-discovery/",
-    "1416 คะแนน"
+    "Ask HN: What is your experience with DeepSeek harness?",
+    "https://news.ycombinator.com/item?id=51021542",
+    "55 คะแนน"
    ],
    [
-    "OpenRouter Introduces \"Verified ZDR\"",
-    "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "422 คะแนน"
+    "Microsoft's 1.4B Buildings",
+    "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "120 คะแนน"
    ],
    [
-    "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "https://news.ycombinator.com/item?id=51016411",
-    "333 คะแนน"
+    "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+    "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+    "33 คะแนน"
    ],
    [
-    "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "https://mistral.ai/pricing/",
-    "232 คะแนน"
+    "The UK Web Archive: continuing our work behind the scenes",
+    "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "17 คะแนน"
    ],
    [
-    "New York governor vetoes threat to the open web",
-    "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-    "388 คะแนน"
-   ],
-   [
-    "We're probably looking at the end of running \"stable versions\"",
-    "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-    "34 คะแนน"
-   ],
-   [
-    "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-    "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-    "22 คะแนน"
-   ],
-   [
-    "The bitter lesson is still upon us",
-    "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-    "49 คะแนน"
-   ],
-   [
-    "Clint Eastwood has died",
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "448 คะแนน"
+    "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+    "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+    "40 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "anthropics/rattle",
      "https://github.com/anthropics/rattle",
-     "★31,744 Rust"
+     "★32,056 Rust"
     ],
     [
      "the-shop/mitnc",
      "https://github.com/the-shop/mitnc",
-     "★22,435 "
+     "★23,070 "
     ],
     [
      "jonathanmuller/NoModem",
      "https://github.com/jonathanmuller/NoModem",
-     "★10,691 C"
+     "★10,856 C"
     ],
     [
      "Bndrwe/bob",
      "https://github.com/Bndrwe/bob",
-     "★3,173 Python"
+     "★3,340 Python"
     ],
     [
      "21ar/open-ui",
      "https://github.com/21ar/open-ui",
-     "★2,860 Python"
+     "★3,250 Python"
     ],
     [
      "julianpatrick73/Anime-AI-Image-Video-Generator",
      "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-     "★2,237 Python"
+     "★2,238 Python"
     ],
     [
      "khanhduytran0/3uFPSync",
      "https://github.com/khanhduytran0/3uFPSync",
-     "★2,057 Python"
+     "★2,071 Python"
     ],
     [
      "Sudhendra/pretrain-index",
      "https://github.com/Sudhendra/pretrain-index",
-     "★1,741 TypeScript"
+     "★1,753 TypeScript"
     ],
     [
      "51bodila/101-percent-of-astra-6.3",
      "https://github.com/51bodila/101-percent-of-astra-6.3",
-     "★1,547 PowerShell"
+     "★1,556 PowerShell"
     ],
     [
-     "stefaniaeth2/uncensored-ai-photo-video-generator",
-     "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-     "★1,447 "
+     "RitOnchain/opentick",
+     "https://github.com/RitOnchain/opentick",
+     "★1,425 HTML"
     ]
    ],
    "by_lang": {
@@ -484,66 +484,66 @@
      [
       "Bndrwe/bob",
       "https://github.com/Bndrwe/bob",
-      "★3,173"
+      "★3,340"
      ],
      [
       "21ar/open-ui",
       "https://github.com/21ar/open-ui",
-      "★2,860"
+      "★3,250"
      ],
      [
       "julianpatrick73/Anime-AI-Image-Video-Generator",
       "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "★2,237"
+      "★2,238"
      ],
      [
       "khanhduytran0/3uFPSync",
       "https://github.com/khanhduytran0/3uFPSync",
-      "★2,057"
+      "★2,071"
      ],
      [
       "erlansandi76/AI-Futa-Manhwa-Generator",
       "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-      "★1,302"
+      "★1,303"
      ]
     ],
     "TypeScript": [
      [
       "Sudhendra/pretrain-index",
       "https://github.com/Sudhendra/pretrain-index",
-      "★1,741"
+      "★1,753"
      ],
      [
       "3merillon/mote",
       "https://github.com/3merillon/mote",
-      "★362"
+      "★368"
+     ],
+     [
+      "zhu-j-faceonlive/diffusers.js",
+      "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "★282"
+     ],
+     [
+      "vharness/veriDSH",
+      "https://github.com/vharness/veriDSH",
+      "★268"
      ],
      [
       "wy51ai/weduboard",
       "https://github.com/wy51ai/weduboard",
       "★265"
-     ],
-     [
-      "vharness/veriDSH",
-      "https://github.com/vharness/veriDSH",
-      "★250"
-     ],
-     [
-      "yaojingang/AIChat",
-      "https://github.com/yaojingang/AIChat",
-      "★248"
      ]
     ],
     "Rust": [
      [
       "anthropics/rattle",
       "https://github.com/anthropics/rattle",
-      "★31,744"
+      "★32,056"
      ],
      [
       "qybaihe/skyphone",
       "https://github.com/qybaihe/skyphone",
-      "★850"
+      "★925"
      ],
      [
       "ftooling/fcode",
@@ -553,66 +553,66 @@
      [
       "HeroesLament/newmodem",
       "https://github.com/HeroesLament/newmodem",
-      "★251"
+      "★281"
      ],
      [
-      "GloriousEggroll/openbnet",
-      "https://github.com/GloriousEggroll/openbnet",
-      "★236"
+      "taylorotwell/tables",
+      "https://github.com/taylorotwell/tables",
+      "★255"
      ]
     ],
     "Go": [
      [
       "web-casa/divemakeup",
       "https://github.com/web-casa/divemakeup",
-      "★1,355"
+      "★1,373"
      ],
      [
       "manifold-security/chicane",
       "https://github.com/manifold-security/chicane",
-      "★215"
-     ],
-     [
-      "ThreeDotsLabs/bento",
-      "https://github.com/ThreeDotsLabs/bento",
-      "★117"
+      "★217"
      ],
      [
       "WhiteBr1ck/MyPlayerGO",
       "https://github.com/WhiteBr1ck/MyPlayerGO",
-      "★101"
+      "★153"
      ],
      [
-      "zhaoboy9692/txsp-media-relay",
-      "https://github.com/zhaoboy9692/txsp-media-relay",
-      "★94"
+      "ThreeDotsLabs/bento",
+      "https://github.com/ThreeDotsLabs/bento",
+      "★120"
+     ],
+     [
+      "Reukix/Reloc2",
+      "https://github.com/Reukix/Reloc2",
+      "★105"
      ]
     ],
     "Swift": [
      [
       "soci-art/3uFPSync-iOS",
       "https://github.com/soci-art/3uFPSync-iOS",
-      "★960"
-     ],
-     [
-      "challmy/Sharkode",
-      "https://github.com/challmy/Sharkode",
-      "★510"
+      "★966"
      ],
      [
       "PycKamil/skyfall",
       "https://github.com/PycKamil/skyfall",
-      "★413"
+      "★957"
+     ],
+     [
+      "challmy/Sharkode",
+      "https://github.com/challmy/Sharkode",
+      "★518"
      ],
      [
       "voice-cursor/open-voice-cursor",
       "https://github.com/voice-cursor/open-voice-cursor",
-      "★398"
+      "★403"
      ],
      [
       "adhikary97/RingScope",
       "https://github.com/adhikary97/RingScope",
-      "★373"
+      "★393"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥2426"
+    "♥2472"
    ],
    [
     "meta-models/Muse-Glimmer-1.5-30B",
     "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥1539"
+    "♥1579"
    ],
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥4751"
+    "♥4797"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥11338"
+    "♥11394"
    ],
    [
     "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "♥866"
+    "♥884"
    ],
    [
     "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "♥886"
+    "♥894"
    ],
    [
     "apple/FLiTo",
     "https://huggingface.co/apple/FLiTo",
-    "♥886"
+    "♥907"
    ],
    [
     "unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-    "♥756"
+    "♥777"
    ],
    [
     "LoyalAI/loyal-6gb",
     "https://huggingface.co/LoyalAI/loyal-6gb",
-    "♥847"
+    "♥855"
    ],
    [
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "♥836"
+    "♥870"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "294,549,902 /สัปดาห์"
+    "298,318,649 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "29,520,690 /สัปดาห์"
+    "29,555,984 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,636,639 /สัปดาห์"
+    "11,746,792 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "14,026,413 /สัปดาห์"
+    "14,161,308 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "9,145,991 /สัปดาห์"
+    "9,078,808 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "95,189,795 /สัปดาห์"
+    "97,031,088 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "319,344,787 /สัปดาห์"
+    "322,923,788 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "487,400,048 /สัปดาห์"
+    "492,283,606 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,106,379 /สัปดาห์"
+    "2,134,639 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "51,506,234 /สัปดาห์"
+    "51,641,111 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 18,
+    "score": 17,
     "hits": [
      "multimodal",
      "vision",
@@ -856,7 +856,7 @@
    },
    {
     "name": "Coding assistants",
-    "score": 10,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
@@ -867,12 +867,12 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 5,
+    "score": 6,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 60
+    "heat": 72
    }
   ],
   "recommendations": [
@@ -971,10 +971,18 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+    "text": "HN ใหม่ในท็อป: Tell HN: Claude Is Stopping My Everything"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Undocumented Hacker News Features"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Moonshot Kimi 3.2 Flash"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 1 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1009,11 +1017,11 @@
     "Anthropic: Claude Sonnet 5.6 (batch)"
    ],
    "hn_top": [
-    "Starship Caught",
-    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "Tell HN: Upvote interesting stories on /newest",
-    "Mistral Discovery: Frontier AI in the hands of scientists",
-    "OpenRouter Introduces \"Verified ZDR\""
+    "Tell HN: Claude Is Stopping My Everything",
+    "Undocumented Hacker News Features",
+    "Moonshot Kimi 3.2 Flash",
+    "Companies Race to Make Their Cochlear Implants Invisible",
+    "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
    ]
   },
   "year": 2026,
@@ -2199,22 +2207,22 @@
       "modality": "text+image+video->text"
      },
      {
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "org": "deepseek",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image->text",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+      "note": "context 1,048,576 · ~$0.04/ล้านผสม · text+image->text",
       "context": 1048576,
-      "blended": 0.04675,
+      "blended": 0.04125,
       "modality": "text+image->text"
      },
      {
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "org": "~deepseek",
-      "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-      "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image->text",
+      "name": "Qwen: Qwen4 35B A3B",
+      "org": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "note": "context 1,048,576 · ~$0.05/ล้านผสม · text+image+video->text",
       "context": 1048576,
-      "blended": 0.04675,
-      "modality": "text+image->text"
+      "blended": 0.0525,
+      "modality": "text+image+video->text"
      }
     ]
    },
@@ -2379,12 +2387,12 @@
       "modality": "text+image+video->text"
      },
      {
-      "name": "Google: Gemma 3 4B",
-      "org": "google",
-      "url": "https://openrouter.ai/google/gemma-3-4b-it",
-      "note": "context 131,072 · ~$0.04/ล้านผสม · text+image->text",
-      "context": 131072,
-      "blended": 0.042499999999999996,
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "org": "deepseek",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+      "note": "context 1,048,576 · ~$0.04/ล้านผสม · text+image->text",
+      "context": 1048576,
+      "blended": 0.04125,
       "modality": "text+image->text"
      },
      {
