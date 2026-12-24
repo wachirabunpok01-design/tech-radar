@@ -1,0 +1,243 @@
+{
+ "updated": "2026-12-24T01:26+00:00",
+ "snapshot": {
+  "ai_top": [
+   "GPT-6.3 Astra (Max)",
+   "Claude Opus 5.6 (Medium, Default Fallback)",
+   "GPT-6.3 Astra (Xhigh)",
+   "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "Claude Opus 5.5 (Max, Default Fallback)"
+  ],
+  "themes": [
+   "Multimodal",
+   "AI Agents / Tool use",
+   "Open-weight / Local models",
+   "Coding assistants"
+  ],
+  "dim_leaders": [
+   "text:GPT-6.3 Astra (Max)",
+   "webdev:GPT-6.3 Astra (Max)",
+   "agent:Claude Fable 5.2 (Max)",
+   "vision:Claude Fable 5 (High)",
+   "search:Amazon-Web-Search-Agent",
+   "factual:GPT-6.3 Astra (Max)",
+   "document:Claude Fable 5.1 (Max)",
+   "image:GPT-Image-2.5 Sunburst"
+  ],
+  "or_top": [
+   "OpenAI: GPT-6.2 Cyber",
+   "Anthropic: Claude Opus 5.6",
+   "Anthropic: Claude Opus 5.6 (batch)",
+   "Anthropic: Claude Sonnet 5.6",
+   "Anthropic: Claude Sonnet 5.6 (batch)"
+  ],
+  "hn_top": [
+   "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "We are entering the software singularity",
+   "Shellvetica",
+   "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "I Stand with ASML"
+  ]
+ },
+ "trends": {
+  "year": 2026,
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "themes": [
+   {
+    "name": "Multimodal",
+    "score": 13,
+    "hits": [
+     "multimodal",
+     "vision",
+     "image"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "AI Agents / Tool use",
+    "score": 11,
+    "hits": [
+     "agent",
+     "agents",
+     "tool use",
+     "tool-calling",
+     "mcp"
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 6,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 72
+   },
+   {
+    "name": "Coding assistants",
+    "score": 5,
+    "hits": [
+     "coding",
+     "copilot",
+     "ide"
+    ],
+    "heat": 60
+   }
+  ],
+  "recommendations": [
+   {
+    "tier": "use",
+    "title": "GPT-6.3 Astra (Max) · Text",
+    "why": "อันดับ 1 บน LMArena · Text — เหมาะงาน: chat, อธิบาย, ร่างข้อความ",
+    "tags": [
+     "Text",
+     "openai",
+     "chat, อธิบาย, ร่างข้อความ"
+    ]
+   },
+   {
+    "tier": "use",
+    "title": "GPT-6.3 Astra (Max) · WebDev",
+    "why": "อันดับ 1 บน LMArena · WebDev — เหมาะงาน: เขียนเว็บ, UI, frontend",
+    "tags": [
+     "WebDev",
+     "openai",
+     "เขียนเว็บ, UI, frontend"
+    ]
+   },
+   {
+    "tier": "watch",
+    "title": "Claude Fable 5.2 (Max) · Agent",
+    "why": "อันดับ 1 บน LMArena · Agent — เหมาะงาน: agent, tool-calling, automation",
+    "tags": [
+     "Agent",
+     "anthropic",
+     "agent, tool-calling, automation"
+    ]
+   },
+   {
+    "tier": "watch",
+    "title": "Claude Fable 5 (High) · Vision",
+    "why": "อันดับ 1 บน LMArena · Vision — เหมาะงาน: อ่านรูป, screenshot, UI review",
+    "tags": [
+     "Vision",
+     "anthropic",
+     "อ่านรูป, screenshot, UI review"
+    ]
+   },
+   {
+    "tier": "watch",
+    "title": "Amazon-Web-Search-Agent · Search",
+    "why": "อันดับ 1 บน LMArena · Search — เหมาะงาน: search-augmented, research",
+    "tags": [
+     "Search",
+     "amazon",
+     "search-augmented, research"
+    ]
+   },
+   {
+    "tier": "use",
+    "title": "GPT-6.3 Astra (Max) · Factual",
+    "why": "อันดับ 1 บน LMArena · Factual — เหมาะงาน: คำตอบที่ต้องถูกต้อง",
+    "tags": [
+     "Factual",
+     "openai",
+     "คำตอบที่ต้องถูกต้อง"
+    ]
+   },
+   {
+    "tier": "use",
+    "title": "GPT-6.3 Astra (Max)",
+    "why": "นำด้านความสามารถ (AA 61.0) จาก Artificial Analysis — เหมาะเป็น default สำหรับงานทั่วไป/ยาก",
+    "tags": [
+     "ความสามารถสูง",
+     "OpenAI"
+    ]
+   },
+   {
+    "tier": "watch",
+    "title": "Open-weight / local models",
+    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
+    "tags": [
+     "open-weight",
+     "local"
+    ]
+   },
+   {
+    "tier": "use",
+    "title": "Coding assistants / IDE agents",
+    "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
+    "tags": [
+     "coding",
+     "devtools"
+    ]
+   },
+   {
+    "tier": "caution",
+    "title": "CVE-2026-156442 Quantum CatDV",
+    "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
+    "tags": [
+     "security",
+     "KEV"
+    ]
+   }
+  ],
+  "method": "นับคำจากแหล่งสด + อันดับโมเดล ไม่ใช่ความเห็นบรรณาธิการ — รีเฟรชอัตโนมัติทุกครั้งที่สคริปต์รัน"
+ },
+ "status": {
+  "aa": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "lm": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "or": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "hn": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "gh": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "hf": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "npm": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "kev": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "epss": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "trends": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "dims": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00",
+   "msg": "8 boards"
+  },
+  "dimensions": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  },
+  "ai": {
+   "ok": true,
+   "time": "2026-12-24T01:26+00:00"
+  }
+ }
+}
