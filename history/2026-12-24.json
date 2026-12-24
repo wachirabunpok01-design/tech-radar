@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:26+00:00",
+ "updated": "2026-12-24T10:17+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -11,37 +11,38 @@
   "themes": [
    "Multimodal",
    "AI Agents / Tool use",
+   "Coding assistants",
    "Open-weight / Local models",
-   "Coding assistants"
+   "Security / Exploit awareness"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
    "webdev:GPT-6.3 Astra (Max)",
    "agent:Claude Fable 5.2 (Max)",
-   "vision:Claude Fable 5 (High)",
+   "vision:GPT-6.3 Astra (Max)",
    "search:Amazon-Web-Search-Agent",
    "factual:GPT-6.3 Astra (Max)",
-   "document:Claude Fable 5.1 (Max)",
+   "document:GPT-6.3 Astra (Max)",
    "image:GPT-Image-2.5 Sunburst"
   ],
   "or_top": [
+   "Tencent: Hy4.1 flash",
    "OpenAI: GPT-6.2 Cyber",
    "Anthropic: Claude Opus 5.6",
    "Anthropic: Claude Opus 5.6 (batch)",
-   "Anthropic: Claude Sonnet 5.6",
-   "Anthropic: Claude Sonnet 5.6 (batch)"
+   "Anthropic: Claude Sonnet 5.6"
   ],
   "hn_top": [
-   "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "We are entering the software singularity",
+   "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
    "Shellvetica",
-   "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-   "I Stand with ASML"
+   "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+   "We are entering the software singularity",
+   "New Inkling Interaction Model"
   ]
  },
  "trends": {
   "year": 2026,
-  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Open-weight / Local models. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
+  "blurb": "ปี 2026 ตอนนี้ความสนใจกระจุกที่: Multimodal, AI Agents / Tool use, Coding assistants. ใช้คำแนะนำด้านล่างเป็นจุดเริ่ม แล้วทดสอบกับงานจริงก่อนล็อกสแตก",
   "themes": [
    {
     "name": "Multimodal",
@@ -66,15 +67,6 @@
     "heat": 100
    },
    {
-    "name": "Open-weight / Local models",
-    "score": 6,
-    "hits": [
-     "deepseek",
-     "qwen"
-    ],
-    "heat": 72
-   },
-   {
     "name": "Coding assistants",
     "score": 5,
     "hits": [
@@ -83,6 +75,23 @@
      "ide"
     ],
     "heat": 60
+   },
+   {
+    "name": "Open-weight / Local models",
+    "score": 5,
+    "hits": [
+     "deepseek",
+     "qwen"
+    ],
+    "heat": 60
+   },
+   {
+    "name": "Security / Exploit awareness",
+    "score": 1,
+    "hits": [
+     "cve"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -118,11 +127,11 @@
    },
    {
     "tier": "watch",
-    "title": "Claude Fable 5 (High) · Vision",
+    "title": "GPT-6.3 Astra (Max) · Vision",
     "why": "อันดับ 1 บน LMArena · Vision — เหมาะงาน: อ่านรูป, screenshot, UI review",
     "tags": [
      "Vision",
-     "anthropic",
+     "openai",
      "อ่านรูป, screenshot, UI review"
     ]
    },
@@ -156,15 +165,6 @@
     ]
    },
    {
-    "tier": "watch",
-    "title": "Open-weight / local models",
-    "why": "สัญญาณจาก HN/HF/GitHub ชี้ว่า open-weight กำลังร้อน — ลองถ้าต้องการคุมข้อมูลหรือต้นทุน",
-    "tags": [
-     "open-weight",
-     "local"
-    ]
-   },
-   {
     "tier": "use",
     "title": "Coding assistants / IDE agents",
     "why": "ธีม coding กำลังร้อนในแหล่งสด — คุ้มลงทุนเวลาเทียบเครื่องมือช่วยเขียนโค้ดกับ workflow ปัจจุบันของคุณ",
@@ -188,56 +188,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00",
+   "time": "2026-12-24T10:17+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-24T01:26+00:00"
+   "time": "2026-12-24T10:17+00:00"
   }
  }
 }
