@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:18+00:00",
+ "updated": "2026-12-25T10:26+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -34,10 +34,10 @@
   ],
   "hn_top": [
    "Open-source AI backers are organizing for a Washington fight",
+   "Opus had silently removed full protein sequences from our mutation SFT data",
    "Getting Started with Open Models",
-   "Backdoor in upstream anacron since Dec 2025",
-   "A full 0-click AirDrop chain from a TLS bug",
-   "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+   "What's New in Ruby 4.1",
+   "Backdoor in upstream anacron since Dec 2025"
   ]
  },
  "trends": {
@@ -69,13 +69,13 @@
    },
    {
     "name": "Coding assistants",
-    "score": 6,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 72
+    "heat": 84
    },
    {
     "name": "Open-weight / Local models",
@@ -190,56 +190,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00",
+   "time": "2026-12-25T10:26+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-25T01:18+00:00"
+   "time": "2026-12-25T10:26+00:00"
   }
  }
 }
