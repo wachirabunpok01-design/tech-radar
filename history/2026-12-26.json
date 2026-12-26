@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:09+00:00",
+ "updated": "2026-12-26T09:54+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -28,16 +28,16 @@
   "or_top": [
    "MoonshotAI: Kimi K3.2 Flash",
    "Tencent: Hy4.1 flash",
+   "Tencent: Hy4.1 flash (TEE)",
    "OpenAI: GPT-6.2 Cyber",
-   "Anthropic: Claude Opus 5.6",
-   "Anthropic: Claude Opus 5.6 (batch)"
+   "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
    "Freenet 1.0",
    "Ask HN: What fiction books have you been reading in 2026?",
-   "150 Years of the Telephone",
-   "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "Inference Cooperative"
+   "Happy Eyeballs v3 in Firefox",
+   "Abandonment of safe medical advice by LLMs under patient resistance",
+   "End of an Era"
   ]
  },
  "trends": {
@@ -46,18 +46,17 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -69,14 +68,14 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 72
    },
    {
     "name": "Open-weight / Local models",
@@ -190,56 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00",
+   "time": "2026-12-26T09:54+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   }
  }
 }

@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-26T01:09+00:00",
+ "updated": "2026-12-26T09:54+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00",
+   "time": "2026-12-26T09:54+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-26T01:09+00:00"
+   "time": "2026-12-26T09:54+00:00"
   }
  },
  "tables": [
@@ -324,6 +324,11 @@
     "2026-12-24 · context 1,048,576 · $0.04 / $0.14 ต่อล้าน tokens"
    ],
    [
+    "Tencent: Hy4.1 flash (TEE)",
+    "https://openrouter.ai/tencent/hy4.1-flash:tee",
+    "2026-12-24 · context 1,048,576 · $0.15 / $0.60 ต่อล้าน tokens"
+   ],
+   [
     "OpenAI: GPT-6.2 Cyber",
     "https://openrouter.ai/openai/gpt-6.2-cyber",
     "2026-12-21 · context 1,050,000 · $40.00 / $200.00 ต่อล้าน tokens"
@@ -357,73 +362,68 @@
     "Prime Intellect: INTELLECT-4",
     "https://openrouter.ai/prime-intellect/intellect-4",
     "2026-12-19 · context 1,048,576 · $0.10 / $0.40 ต่อล้าน tokens"
-   ],
-   [
-    "Prime Intellect: INTELLECT-4 (free)",
-    "https://openrouter.ai/prime-intellect/intellect-4:free",
-    "2026-12-19 · context 1,048,576 · $0.00 / $0.00 ต่อล้าน tokens"
    ]
   ],
   "hn": [
    [
     "Freenet 1.0",
     "https://freenet.org/about/news/freenet-1-0/",
-    "695 คะแนน"
+    "1106 คะแนน"
    ],
    [
     "Ask HN: What fiction books have you been reading in 2026?",
     "https://news.ycombinator.com/item?id=51053147",
-    "135 คะแนน"
+    "412 คะแนน"
    ],
    [
-    "150 Years of the Telephone",
-    "https://spectrum.ieee.org/ieee-150-years-telephone",
-    "41 คะแนน"
+    "Happy Eyeballs v3 in Firefox",
+    "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "29 คะแนน"
    ],
    [
-    "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-    "116 คะแนน"
+    "Abandonment of safe medical advice by LLMs under patient resistance",
+    "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "37 คะแนน"
+   ],
+   [
+    "End of an Era",
+    "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "413 คะแนน"
+   ],
+   [
+    "Bookworm is a 3D PDF reader",
+    "https://github.com/resarytrew/bookworm",
+    "22 คะแนน"
+   ],
+   [
+    "Thin NbP wires outperform copper in computer chips",
+    "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "80 คะแนน"
    ],
    [
     "Inference Cooperative",
     "https://docs.inference.coop/",
-    "285 คะแนน"
+    "371 คะแนน"
    ],
    [
-    "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "https://github.com/daedlock/hyperbox",
-    "105 คะแนน"
+    "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "180 คะแนน"
    ],
    [
-    "I Built a Ruby Compiler",
-    "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-    "89 คะแนน"
-   ],
-   [
-    "World's largest telescope dome perform its first half-turn",
-    "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-    "70 คะแนน"
-   ],
-   [
-    "Bash is the only tool a coding agent needs",
-    "https://ytimesy.com/blog/bash-only",
-    "4 คะแนน"
+    "A proposal for a new KDE design system",
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "204 คะแนน"
    ],
    [
     "The Grug Brained Developer (2022)",
     "https://grugbrain.dev/",
-    "572 คะแนน"
+    "662 คะแนน"
    ],
    [
-    "Challenging projects every programmer should try (2019)",
-    "https://austinhenley.com/blog/challengingprojects.html",
-    "124 คะแนน"
-   ],
-   [
-    "Evil Attractor States in LLMs",
-    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "16 คะแนน"
+    "150 Years of the Telephone",
+    "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "98 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "yetone/alma",
      "https://github.com/yetone/alma",
-     "★4,894 Go"
+     "★5,636 Go"
     ],
     [
      "21ar/open-ui",
      "https://github.com/21ar/open-ui",
-     "★4,649 Python"
+     "★4,787 Python"
     ],
     [
      "fursonek/smooth",
      "https://github.com/fursonek/smooth",
-     "★2,835 Rust"
-    ],
-    [
-     "cvhris144/uncensored-ai-photo-video-generators",
-     "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-     "★2,578 "
+     "★4,160 Rust"
     ],
     [
      "vunokfertoas/codex-jailbreak",
      "https://github.com/vunokfertoas/codex-jailbreak",
-     "★1,579 Python"
-    ],
-    [
-     "adaptyteam/paywall-expert",
-     "https://github.com/adaptyteam/paywall-expert",
-     "★1,202 Python"
+     "★1,586 Python"
     ],
     [
      "whstudio123/ChipCell",
      "https://github.com/whstudio123/ChipCell",
-     "★1,199 C"
+     "★1,211 C"
+    ],
+    [
+     "adaptyteam/paywall-expert",
+     "https://github.com/adaptyteam/paywall-expert",
+     "★1,208 Python"
+    ],
+    [
+     "anomalyco/bloodshot",
+     "https://github.com/anomalyco/bloodshot",
+     "★1,197 C"
     ],
     [
      "khang99kl/ai-pentest",
      "https://github.com/khang99kl/ai-pentest",
-     "★1,177 Python"
+     "★1,193 Python"
     ],
     [
      "qybaihe/skyphone",
      "https://github.com/qybaihe/skyphone",
-     "★1,158 Rust"
+     "★1,183 Rust"
     ],
     [
-     "thom-heinrich/piratecontextprotocol",
-     "https://github.com/thom-heinrich/piratecontextprotocol",
-     "★935 Python"
+     "pingdotgg/t3os",
+     "https://github.com/pingdotgg/t3os",
+     "★1,015 Python"
     ]
    ],
    "by_lang": {
@@ -484,44 +484,44 @@
      [
       "21ar/open-ui",
       "https://github.com/21ar/open-ui",
-      "★4,649"
+      "★4,787"
      ],
      [
       "vunokfertoas/codex-jailbreak",
       "https://github.com/vunokfertoas/codex-jailbreak",
-      "★1,579"
+      "★1,586"
      ],
      [
       "adaptyteam/paywall-expert",
       "https://github.com/adaptyteam/paywall-expert",
-      "★1,202"
+      "★1,208"
      ],
      [
       "khang99kl/ai-pentest",
       "https://github.com/khang99kl/ai-pentest",
-      "★1,177"
+      "★1,193"
      ],
      [
-      "thom-heinrich/piratecontextprotocol",
-      "https://github.com/thom-heinrich/piratecontextprotocol",
-      "★935"
+      "pingdotgg/t3os",
+      "https://github.com/pingdotgg/t3os",
+      "★1,015"
      ]
     ],
     "TypeScript": [
      [
       "nyosegawa/muse-talk",
       "https://github.com/nyosegawa/muse-talk",
-      "★371"
-     ],
-     [
-      "ComposioHQ/botstack",
-      "https://github.com/ComposioHQ/botstack",
-      "★301"
+      "★393"
      ],
      [
       "erkamyaman/blood-native",
       "https://github.com/erkamyaman/blood-native",
-      "★278"
+      "★314"
+     ],
+     [
+      "ComposioHQ/botstack",
+      "https://github.com/ComposioHQ/botstack",
+      "★309"
      ],
      [
       "yaojingang/AIChat",
@@ -531,68 +531,73 @@
      [
       "atharvamhaske/viral-hook-launch",
       "https://github.com/atharvamhaske/viral-hook-launch",
-      "★203"
+      "★219"
      ]
     ],
     "Rust": [
      [
       "fursonek/smooth",
       "https://github.com/fursonek/smooth",
-      "★2,835"
+      "★4,160"
      ],
      [
       "qybaihe/skyphone",
       "https://github.com/qybaihe/skyphone",
-      "★1,158"
+      "★1,183"
      ],
      [
       "Sujalx77/Rustyrar",
       "https://github.com/Sujalx77/Rustyrar",
-      "★924"
+      "★952"
      ],
      [
       "erfanzar/inferrax",
       "https://github.com/erfanzar/inferrax",
-      "★798"
+      "★813"
      ],
      [
       "ehmo/imsg",
       "https://github.com/ehmo/imsg",
-      "★501"
+      "★520"
      ]
     ],
     "Go": [
      [
       "yetone/alma",
       "https://github.com/yetone/alma",
-      "★4,894"
+      "★5,636"
      ],
      [
       "imetn/homelab-os",
       "https://github.com/imetn/homelab-os",
-      "★689"
+      "★729"
      ],
      [
       "Reukix/Reloc2",
       "https://github.com/Reukix/Reloc2",
-      "★644"
+      "★664"
      ],
      [
       "taisuii/cve-2026-114015-capture",
       "https://github.com/taisuii/cve-2026-114015-capture",
-      "★370"
+      "★374"
      ],
      [
       "boracomet/gocker",
       "https://github.com/boracomet/gocker",
-      "★229"
+      "★234"
      ]
     ],
     "Swift": [
      [
       "zidhuship/silvex",
       "https://github.com/zidhuship/silvex",
-      "★585"
+      "★597"
+     ],
+     [
+      "brocketdesign/cat-cursor",
+      "https://github.com/brocketdesign/cat-cursor",
+      "★501"
      ],
      [
       "adhikary97/RingScope",
@@ -602,17 +607,12 @@
      [
       "missuo/MitmCat",
       "https://github.com/missuo/MitmCat",
-      "★378"
-     ],
-     [
-      "brocketdesign/cat-cursor",
-      "https://github.com/brocketdesign/cat-cursor",
-      "★349"
+      "★387"
      ],
      [
       "huami1314/mloc",
       "https://github.com/huami1314/mloc",
-      "★302"
+      "★311"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "meta-models/Muse-Glimmer-1.5-30B",
     "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥1929"
+    "♥1956"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥2779"
-   ],
-   [
-    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "♥1092"
+    "♥2793"
    ],
    [
     "zai-org/GLM-5.4",
     "https://huggingface.co/zai-org/GLM-5.4",
-    "♥858"
+    "♥883"
    ],
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥5106"
+    "♥5126"
+   ],
+   [
+    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "♥1103"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥11728"
+    "♥11755"
    ],
    [
     "unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-    "♥961"
+    "♥975"
    ],
    [
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "♥1102"
+    "♥1122"
    ],
    [
     "FermionResearch/Neutrino-2",
     "https://huggingface.co/FermionResearch/Neutrino-2",
-    "♥433"
+    "♥461"
    ],
    [
-    "apple/FLiTo",
-    "https://huggingface.co/apple/FLiTo",
-    "♥1025"
+    "Lightricks/LTX-2.5",
+    "https://huggingface.co/Lightricks/LTX-2.5",
+    "♥17315"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "296,044,206 /สัปดาห์"
+    "287,473,146 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "28,288,774 /สัปดาห์"
+    "26,868,075 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,480,089 /สัปดาห์"
+    "11,133,062 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "13,767,118 /สัปดาห์"
+    "13,196,416 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "8,402,072 /สัปดาห์"
+    "7,669,065 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "97,596,829 /สัปดาห์"
+    "95,409,330 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "318,704,645 /สัปดาห์"
+    "308,861,517 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "483,773,692 /สัปดาห์"
+    "466,411,488 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,112,780 /สัปดาห์"
+    "2,053,519 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "49,772,894 /สัปดาห์"
+    "47,219,577 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -833,18 +833,17 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 14,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -856,14 +855,14 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 72
    },
    {
     "name": "Open-weight / Local models",
@@ -987,7 +986,7 @@
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: 150 Years of the Telephone"
+    "text": "HN ใหม่ในท็อป: Happy Eyeballs v3 in Firefox"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1021,16 +1020,16 @@
    "or_top": [
     "MoonshotAI: Kimi K3.2 Flash",
     "Tencent: Hy4.1 flash",
+    "Tencent: Hy4.1 flash (TEE)",
     "OpenAI: GPT-6.2 Cyber",
-    "Anthropic: Claude Opus 5.6",
-    "Anthropic: Claude Opus 5.6 (batch)"
+    "Anthropic: Claude Opus 5.6"
    ],
    "hn_top": [
     "Freenet 1.0",
     "Ask HN: What fiction books have you been reading in 2026?",
-    "150 Years of the Telephone",
-    "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-    "Inference Cooperative"
+    "Happy Eyeballs v3 in Firefox",
+    "Abandonment of safe medical advice by LLMs under patient resistance",
+    "End of an Era"
    ]
   },
   "year": 2026,
