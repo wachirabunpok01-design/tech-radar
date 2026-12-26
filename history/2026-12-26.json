@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:39+00:00",
+ "updated": "2026-12-26T21:46+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -34,10 +34,10 @@
   ],
   "hn_top": [
    "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "Everyone is building something and no one is using anything",
-   "Global Blackboard service outage due to security incident",
-   "Using Opus 5.6? Check your projects/skills with another provider immediately",
-   "We are investigating a security incident affecting the Gem platform"
+   "UK Pirate Radio – Archive of British pirate radio stations",
+   "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "Tell HN: Everyone is building something and no one is using anything",
+   "C/C++: Faster Than Light Compiler"
   ]
  },
  "trends": {
@@ -69,23 +69,23 @@
    },
    {
     "name": "Coding assistants",
-    "score": 10,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 100
+    "heat": 84
    },
    {
     "name": "Open-weight / Local models",
-    "score": 5,
+    "score": 6,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 60
+    "heat": 72
    },
    {
     "name": "Security / Exploit awareness",
@@ -190,56 +190,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00",
+   "time": "2026-12-26T21:46+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-26T17:39+00:00"
+   "time": "2026-12-26T21:46+00:00"
   }
  }
 }
