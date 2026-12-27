@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:41+00:00",
+ "updated": "2026-12-27T13:12+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -33,11 +33,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
+   "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "Asahi Linux Progress Linux 7.4",
+   "Dav1d 1.6.0 Concorde",
    "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "New Model Decay",
-   "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-   "OSAI Defense: AI You Control, Not AI That Controls You"
+   "Filling arbitrary shapes with non-overlapping procedural floral patterns"
   ]
  },
  "trends": {
@@ -80,12 +80,12 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 6,
+    "score": 5,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 72
+    "heat": 60
    },
    {
     "name": "Security / Exploit awareness",
@@ -190,56 +190,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00",
+   "time": "2026-12-27T13:12+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-27T05:41+00:00"
+   "time": "2026-12-27T13:12+00:00"
   }
  }
 }
