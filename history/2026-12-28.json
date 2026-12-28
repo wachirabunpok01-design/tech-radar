@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:03+00:00",
+ "updated": "2026-12-28T11:25+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -33,11 +33,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
-   "Pulling Up the Ladder, Locking Down the Future",
-   "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "Everything I know about arithmetic tensor geometry",
-   "New Collision Attacks on SHA-512",
-   "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+   "I'm Exhausted",
+   "I Give Up on Games",
+   "Writing Leads to Thinking",
+   "M4 Max on Linux: up to 2.8× the battery life",
+   "Joining Thinking Machines"
   ]
  },
  "trends": {
@@ -69,23 +69,23 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 100
    },
    {
     "name": "Open-weight / Local models",
-    "score": 5,
+    "score": 6,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 60
+    "heat": 72
    },
    {
     "name": "Security / Exploit awareness",
@@ -190,56 +190,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00",
+   "time": "2026-12-28T11:25+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   }
  }
 }

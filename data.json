@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-28T01:03+00:00",
+ "updated": "2026-12-28T11:25+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00",
+   "time": "2026-12-28T11:25+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-28T01:03+00:00"
+   "time": "2026-12-28T11:25+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "Pulling Up the Ladder, Locking Down the Future",
+    "I'm Exhausted",
+    "https://news.ycombinator.com/item?id=51083345",
+    "683 คะแนน"
+   ],
+   [
+    "I Give Up on Games",
+    "https://ivysly.com/blog/i-give-up-on-games",
+    "29 คะแนน"
+   ],
+   [
+    "Writing Leads to Thinking",
+    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "459 คะแนน"
+   ],
+   [
+    "M4 Max on Linux: up to 2.8× the battery life",
+    "https://axxzywastaken.github.io/aurora-feed/",
+    "546 คะแนน"
+   ],
+   [
+    "Joining Thinking Machines",
+    "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "53 คะแนน"
+   ],
+   [
+    "Pulling up the ladder, locking down the future",
     "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "979 คะแนน"
+    "1515 คะแนน"
    ],
    [
-    "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "http://chunkofcoal.com/posts/gpu-json/",
-    "447 คะแนน"
+    "U.S. Has Launched Military Strike on Cuba",
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "286 คะแนน"
    ],
    [
-    "Everything I know about arithmetic tensor geometry",
-    "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-    "114 คะแนน"
+    "Playing Chess with Astra and Fable",
+    "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "69 คะแนน"
    ],
    [
-    "New Collision Attacks on SHA-512",
-    "https://eprint.iacr.org/2026/3595",
-    "543 คะแนน"
+    "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "https://twitter.com/addyosmani/status/2137276318526148657",
+    "1569 คะแนน"
    ],
    [
-    "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "346 คะแนน"
+    "University of Arizona Systems Down After Cybersecurity Incident",
+    "https://it.arizona.edu/incident",
+    "106 คะแนน"
    ],
    [
-    "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "https://tinyapps.org/",
-    "322 คะแนน"
+    "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "https://status.ansible.community",
+    "158 คะแนน"
    ],
    [
-    "Model_Citizens: 40th Chaos Communication Congress",
-    "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "221 คะแนน"
-   ],
-   [
-    "Everything Wrong With Anubis's default configuration",
-    "https://hackerdude.tech/vault/Anubis/",
-    "55 คะแนน"
-   ],
-   [
-    "Asahi Linux Progress Linux 7.4",
-    "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "448 คะแนน"
-   ],
-   [
-    "New stool test detects 90% of colorectal cancer cases",
-    "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "258 คะแนน"
-   ],
-   [
-    "Frequency Modulation Synthesis",
-    "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-    "37 คะแนน"
-   ],
-   [
-    "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-    "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-    "50 คะแนน"
+    "Ask HN: What are you building in your Christmas holidays?",
+    "https://news.ycombinator.com/item?id=51080177",
+    "136 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "fursonek/smooth",
      "https://github.com/fursonek/smooth",
-     "★8,770 Rust"
+     "★9,841 Rust"
     ],
     [
      "yetone/alma",
      "https://github.com/yetone/alma",
-     "★6,910 Go"
+     "★7,468 Go"
     ],
     [
      "anomalyco/bloodshot",
      "https://github.com/anomalyco/bloodshot",
-     "★4,611 C"
+     "★5,091 C"
     ],
     [
      "context-dot-dev/blood-browser",
      "https://github.com/context-dot-dev/blood-browser",
-     "★3,303 JavaScript"
+     "★3,775 JavaScript"
     ],
     [
      "arezoumarita2-spec/ai-image-video-generators-no-filter",
      "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-     "★2,966 "
+     "★3,206 "
     ],
     [
      "User-fpj/-NSFW-AI-Image-Video-Generator",
      "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-     "★2,614 "
+     "★2,615 "
     ],
     [
-     "jualatikah/rob",
-     "https://github.com/jualatikah/rob",
-     "★2,453 CSS"
+     "LiteLoaderCC/LiteloaderCC",
+     "https://github.com/LiteLoaderCC/LiteloaderCC",
+     "★1,973 JavaScript"
     ],
     [
-     "ThornMinister31/Lossless-Scaling-Desktop",
-     "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-     "★1,644 HTML"
+     "canaone-ca/canada-one",
+     "https://github.com/canaone-ca/canada-one",
+     "★1,939 JavaScript"
     ],
     [
      "rysana-os/ftlc",
      "https://github.com/rysana-os/ftlc",
-     "★1,638 C++"
+     "★1,806 C++"
     ],
     [
-     "cihataykas/talktofit-3d-exercises",
-     "https://github.com/cihataykas/talktofit-3d-exercises",
-     "★1,316 Python"
+     "ThornMinister31/Lossless-Scaling-Desktop",
+     "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+     "★1,645 HTML"
     ]
    ],
    "by_lang": {
@@ -484,7 +484,7 @@
      [
       "cihataykas/talktofit-3d-exercises",
       "https://github.com/cihataykas/talktofit-3d-exercises",
-      "★1,316"
+      "★1,412"
      ],
      [
       "khang99kl/ai-pentest",
@@ -494,125 +494,125 @@
      [
       "adaptyteam/paywall-expert",
       "https://github.com/adaptyteam/paywall-expert",
-      "★1,239"
+      "★1,245"
      ],
      [
       "Symbolia-Assurance/hybrid-cls-v2",
       "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "★1,082"
+      "★1,105"
      ],
      [
-      "context-dot-dev/slopsans",
-      "https://github.com/context-dot-dev/slopsans",
-      "★718"
+      "zeeekh35k/deepseek-pojia",
+      "https://github.com/zeeekh35k/deepseek-pojia",
+      "★938"
      ]
     ],
     "TypeScript": [
      [
       "andrewtdiz/anime-pilot",
       "https://github.com/andrewtdiz/anime-pilot",
-      "★618"
+      "★755"
      ],
      [
       "samyin999/busy-clawd",
       "https://github.com/samyin999/busy-clawd",
-      "★552"
+      "★600"
      ],
      [
       "realMatthewhsu/folkbench-mcp",
       "https://github.com/realMatthewhsu/folkbench-mcp",
-      "★490"
+      "★541"
      ],
      [
-      "nyosegawa/muse-talk",
-      "https://github.com/nyosegawa/muse-talk",
-      "★435"
+      "sherwinvishesh/bungee",
+      "https://github.com/sherwinvishesh/bungee",
+      "★473"
      ],
      [
       "erkamyaman/blood-native",
       "https://github.com/erkamyaman/blood-native",
-      "★420"
+      "★458"
      ]
     ],
     "Rust": [
      [
       "fursonek/smooth",
       "https://github.com/fursonek/smooth",
-      "★8,770"
+      "★9,841"
      ],
      [
       "erfanzar/inferrax",
       "https://github.com/erfanzar/inferrax",
-      "★958"
+      "★1,014"
      ],
      [
       "perfree/deskglaze",
       "https://github.com/perfree/deskglaze",
-      "★634"
+      "★765"
+     ],
+     [
+      "oy-ai/konyok",
+      "https://github.com/oy-ai/konyok",
+      "★498"
      ],
      [
       "ZackO2o/WenFeng",
       "https://github.com/ZackO2o/WenFeng",
-      "★479"
-     ],
-     [
-      "danielwh2/dormer",
-      "https://github.com/danielwh2/dormer",
-      "★470"
+      "★494"
      ]
     ],
     "Go": [
      [
       "yetone/alma",
       "https://github.com/yetone/alma",
-      "★6,910"
+      "★7,468"
      ],
      [
       "imetn/homelab-os",
       "https://github.com/imetn/homelab-os",
-      "★1,011"
+      "★1,063"
      ],
      [
       "Reukix/Reloc2",
       "https://github.com/Reukix/Reloc2",
-      "★687"
+      "★734"
      ],
      [
       "taisuii/cve-2026-114015-capture",
       "https://github.com/taisuii/cve-2026-114015-capture",
-      "★387"
+      "★394"
      ],
      [
       "boracomet/gocker",
       "https://github.com/boracomet/gocker",
-      "★256"
+      "★264"
      ]
     ],
     "Swift": [
      [
       "brocketdesign/cat-cursor",
       "https://github.com/brocketdesign/cat-cursor",
-      "★1,130"
+      "★1,369"
      ],
      [
       "zidhuship/silvex",
       "https://github.com/zidhuship/silvex",
-      "★665"
-     ],
-     [
-      "missuo/MitmCat",
-      "https://github.com/missuo/MitmCat",
-      "★407"
+      "★676"
      ],
      [
       "px86-dev/Encore-Lite",
       "https://github.com/px86-dev/Encore-Lite",
-      "★396"
+      "★455"
+     ],
+     [
+      "missuo/MitmCat",
+      "https://github.com/missuo/MitmCat",
+      "★413"
      ],
      [
       "huami1314/mloc",
       "https://github.com/huami1314/mloc",
-      "★328"
+      "★329"
      ]
     ]
    }
@@ -621,104 +621,104 @@
    [
     "zai-org/GLM-5.4",
     "https://huggingface.co/zai-org/GLM-5.4",
-    "♥1070"
+    "♥1125"
    ],
    [
     "meta-models/Muse-Glimmer-1.5-30B",
     "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥2180"
+    "♥2230"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥2967"
-   ],
-   [
-    "Qwen/Qwen4-35B-A3B",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥11975"
-   ],
-   [
-    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥5321"
-   ],
-   [
-    "FermionResearch/Neutrino-2",
-    "https://huggingface.co/FermionResearch/Neutrino-2",
-    "♥627"
-   ],
-   [
-    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "♥1228"
+    "♥3000"
    ],
    [
     "TelegramMessenger/TinyASR",
     "https://huggingface.co/TelegramMessenger/TinyASR",
-    "♥621"
+    "♥833"
+   ],
+   [
+    "Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "♥12039"
+   ],
+   [
+    "FermionResearch/Neutrino-2",
+    "https://huggingface.co/FermionResearch/Neutrino-2",
+    "♥657"
+   ],
+   [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "♥5365"
+   ],
+   [
+    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "♥1245"
    ],
    [
     "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-    "♥595"
+    "♥608"
    ],
    [
-    "inclusionAI/Ling-3.3-flash",
-    "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-    "♥448"
+    "tencent/Hy4.1-flash",
+    "https://huggingface.co/tencent/Hy4.1-flash",
+    "♥489"
    ]
   ],
   "npm": [
    [
     "react",
     "https://www.npmjs.com/package/react",
-    "291,280,280 /สัปดาห์"
+    "296,265,182 /สัปดาห์"
    ],
    [
     "vue",
     "https://www.npmjs.com/package/vue",
-    "26,956,590 /สัปดาห์"
+    "26,942,834 /สัปดาห์"
    ],
    [
     "svelte",
     "https://www.npmjs.com/package/svelte",
-    "11,292,212 /สัปดาห์"
+    "11,495,434 /สัปดาห์"
    ],
    [
     "solid-js",
     "https://www.npmjs.com/package/solid-js",
-    "13,381,440 /สัปดาห์"
+    "13,618,091 /สัปดาห์"
    ],
    [
     "@angular/core",
     "https://www.npmjs.com/package/@angular/core",
-    "7,696,609 /สัปดาห์"
+    "7,785,946 /สัปดาห์"
    ],
    [
     "next",
     "https://www.npmjs.com/package/next",
-    "96,874,116 /สัปดาห์"
+    "98,685,014 /สัปดาห์"
    ],
    [
     "vite",
     "https://www.npmjs.com/package/vite",
-    "312,484,658 /สัปดาห์"
+    "317,234,615 /สัปดาห์"
    ],
    [
     "typescript",
     "https://www.npmjs.com/package/typescript",
-    "472,523,959 /สัปดาห์"
+    "480,911,911 /สัปดาห์"
    ],
    [
     "@openai/agents",
     "https://www.npmjs.com/package/@openai/agents",
-    "2,095,737 /สัปดาห์"
+    "2,138,203 /สัปดาห์"
    ],
    [
     "ai",
     "https://www.npmjs.com/package/ai",
-    "47,328,119 /สัปดาห์"
+    "47,735,719 /สัปดาห์"
    ]
   ],
   "kev": [
@@ -856,23 +856,23 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 100
    },
    {
     "name": "Open-weight / Local models",
-    "score": 5,
+    "score": 6,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 60
+    "heat": 72
    },
    {
     "name": "Security / Exploit awareness",
@@ -979,10 +979,18 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Everything I know about arithmetic tensor geometry"
+    "text": "HN ใหม่ในท็อป: I'm Exhausted"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: I Give Up on Games"
+   },
+   {
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: Writing Leads to Thinking"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 1 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1018,11 +1026,11 @@
     "Anthropic: Claude Opus 5.6"
    ],
    "hn_top": [
-    "Pulling Up the Ladder, Locking Down the Future",
-    "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "Everything I know about arithmetic tensor geometry",
-    "New Collision Attacks on SHA-512",
-    "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+    "I'm Exhausted",
+    "I Give Up on Games",
+    "Writing Leads to Thinking",
+    "M4 Max on Linux: up to 2.8× the battery life",
+    "Joining Thinking Machines"
    ]
   },
   "year": 2026,
