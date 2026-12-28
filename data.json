@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-28T11:25+00:00",
+ "updated": "2026-12-28T22:25+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00",
+   "time": "2026-12-28T22:25+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-28T11:25+00:00"
+   "time": "2026-12-28T22:25+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
-    "I'm Exhausted",
-    "https://news.ycombinator.com/item?id=51083345",
-    "683 คะแนน"
+    "Time to DeClaude",
+    "https://de-claude.net/",
+    "547 คะแนน"
    ],
    [
-    "I Give Up on Games",
-    "https://ivysly.com/blog/i-give-up-on-games",
-    "29 คะแนน"
+    "Linux man-pages are no longer maintained due to lack of funding",
+    "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "360 คะแนน"
    ],
    [
-    "Writing Leads to Thinking",
-    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-    "459 คะแนน"
+    "Check if Claude's trojan ran on your device",
+    "https://github.com/LayoutXML/Umber-Finch-check",
+    "308 คะแนน"
    ],
    [
-    "M4 Max on Linux: up to 2.8× the battery life",
-    "https://axxzywastaken.github.io/aurora-feed/",
-    "546 คะแนน"
+    "What will enter the public domain in 2027?",
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "181 คะแนน"
    ],
    [
-    "Joining Thinking Machines",
-    "https://www.andyrdt.com/posts/joining-thinking-machines",
-    "53 คะแนน"
+    "Claymation with Three.js",
+    "https://github.com/fournarin/claymation",
+    "492 คะแนน"
    ],
    [
-    "Pulling up the ladder, locking down the future",
-    "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "1515 คะแนน"
+    "Major breach of Ansible's official registry",
+    "https://lava.security/blog/ansible-galaxy-compromise",
+    "351 คะแนน"
    ],
    [
-    "U.S. Has Launched Military Strike on Cuba",
-    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "286 คะแนน"
+    "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "https://lamaterial.com/p/x2-six-flags-investigation",
+    "59 คะแนน"
    ],
    [
-    "Playing Chess with Astra and Fable",
-    "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-    "69 คะแนน"
+    "The Mind of a DeepSeek Engineer",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "122 คะแนน"
    ],
    [
-    "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "https://twitter.com/addyosmani/status/2137276318526148657",
-    "1569 คะแนน"
+    "Mosquito biting preferences at a large music festival",
+    "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "62 คะแนน"
    ],
    [
-    "University of Arizona Systems Down After Cybersecurity Incident",
-    "https://it.arizona.edu/incident",
-    "106 คะแนน"
+    "Old cRPGs on a Cheap Plastic Handheld",
+    "https://max.engineer/miyoo-flip-crpgs",
+    "54 คะแนน"
    ],
    [
-    "Ansible Galaxy down over 24 hours, no ETA for recovery",
-    "https://status.ansible.community",
-    "158 คะแนน"
+    "OpenSSH 10.7",
+    "https://www.openssh.org/releasenotes.html",
+    "467 คะแนน"
    ],
    [
-    "Ask HN: What are you building in your Christmas holidays?",
-    "https://news.ycombinator.com/item?id=51080177",
-    "136 คะแนน"
+    "Fraude – Anthropic Wall of Shame",
+    "https://edison-land.github.io/fraude/?lang=en",
+    "27 คะแนน"
    ]
   ],
   "gh": {
@@ -431,52 +431,52 @@
     [
      "fursonek/smooth",
      "https://github.com/fursonek/smooth",
-     "★9,841 Rust"
+     "★10,563 Rust"
     ],
     [
      "yetone/alma",
      "https://github.com/yetone/alma",
-     "★7,468 Go"
+     "★7,657 Go"
     ],
     [
      "anomalyco/bloodshot",
      "https://github.com/anomalyco/bloodshot",
-     "★5,091 C"
+     "★5,812 C"
     ],
     [
      "context-dot-dev/blood-browser",
      "https://github.com/context-dot-dev/blood-browser",
-     "★3,775 JavaScript"
-    ],
-    [
-     "arezoumarita2-spec/ai-image-video-generators-no-filter",
-     "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-     "★3,206 "
+     "★4,216 JavaScript"
     ],
     [
      "User-fpj/-NSFW-AI-Image-Video-Generator",
      "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-     "★2,615 "
+     "★2,613 "
     ],
     [
      "LiteLoaderCC/LiteloaderCC",
      "https://github.com/LiteLoaderCC/LiteloaderCC",
-     "★1,973 JavaScript"
+     "★2,425 JavaScript"
     ],
     [
      "canaone-ca/canada-one",
      "https://github.com/canaone-ca/canada-one",
-     "★1,939 JavaScript"
+     "★1,960 JavaScript"
     ],
     [
      "rysana-os/ftlc",
      "https://github.com/rysana-os/ftlc",
-     "★1,806 C++"
+     "★1,909 C++"
     ],
     [
-     "ThornMinister31/Lossless-Scaling-Desktop",
-     "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-     "★1,645 HTML"
+     "everettjf/PocketNT",
+     "https://github.com/everettjf/PocketNT",
+     "★1,706 C++"
+    ],
+    [
+     "brocketdesign/cat-cursor",
+     "https://github.com/brocketdesign/cat-cursor",
+     "★1,473 Swift"
     ]
    ],
    "by_lang": {
@@ -484,135 +484,135 @@
      [
       "cihataykas/talktofit-3d-exercises",
       "https://github.com/cihataykas/talktofit-3d-exercises",
-      "★1,412"
-     ],
-     [
-      "khang99kl/ai-pentest",
-      "https://github.com/khang99kl/ai-pentest",
-      "★1,246"
+      "★1,473"
      ],
      [
       "adaptyteam/paywall-expert",
       "https://github.com/adaptyteam/paywall-expert",
-      "★1,245"
+      "★1,256"
+     ],
+     [
+      "khang99kl/ai-pentest",
+      "https://github.com/khang99kl/ai-pentest",
+      "★1,247"
      ],
      [
       "Symbolia-Assurance/hybrid-cls-v2",
       "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "★1,105"
+      "★1,115"
      ],
      [
       "zeeekh35k/deepseek-pojia",
       "https://github.com/zeeekh35k/deepseek-pojia",
-      "★938"
+      "★958"
      ]
     ],
     "TypeScript": [
      [
       "andrewtdiz/anime-pilot",
       "https://github.com/andrewtdiz/anime-pilot",
-      "★755"
-     ],
-     [
-      "samyin999/busy-clawd",
-      "https://github.com/samyin999/busy-clawd",
-      "★600"
-     ],
-     [
-      "realMatthewhsu/folkbench-mcp",
-      "https://github.com/realMatthewhsu/folkbench-mcp",
-      "★541"
+      "★882"
      ],
      [
       "sherwinvishesh/bungee",
       "https://github.com/sherwinvishesh/bungee",
-      "★473"
+      "★690"
      ],
      [
-      "erkamyaman/blood-native",
-      "https://github.com/erkamyaman/blood-native",
-      "★458"
+      "samyin999/busy-clawd",
+      "https://github.com/samyin999/busy-clawd",
+      "★645"
+     ],
+     [
+      "EddizEge/nobody",
+      "https://github.com/EddizEge/nobody",
+      "★579"
+     ],
+     [
+      "realMatthewhsu/folkbench-mcp",
+      "https://github.com/realMatthewhsu/folkbench-mcp",
+      "★576"
      ]
     ],
     "Rust": [
      [
       "fursonek/smooth",
       "https://github.com/fursonek/smooth",
-      "★9,841"
+      "★10,563"
      ],
      [
       "erfanzar/inferrax",
       "https://github.com/erfanzar/inferrax",
-      "★1,014"
+      "★1,043"
      ],
      [
       "perfree/deskglaze",
       "https://github.com/perfree/deskglaze",
-      "★765"
+      "★784"
      ],
      [
       "oy-ai/konyok",
       "https://github.com/oy-ai/konyok",
-      "★498"
+      "★715"
      ],
      [
-      "ZackO2o/WenFeng",
-      "https://github.com/ZackO2o/WenFeng",
-      "★494"
+      "AliSharjeell/BUADive",
+      "https://github.com/AliSharjeell/BUADive",
+      "★599"
      ]
     ],
     "Go": [
      [
       "yetone/alma",
       "https://github.com/yetone/alma",
-      "★7,468"
+      "★7,657"
      ],
      [
       "imetn/homelab-os",
       "https://github.com/imetn/homelab-os",
-      "★1,063"
+      "★1,131"
      ],
      [
       "Reukix/Reloc2",
       "https://github.com/Reukix/Reloc2",
-      "★734"
+      "★773"
      ],
      [
       "taisuii/cve-2026-114015-capture",
       "https://github.com/taisuii/cve-2026-114015-capture",
-      "★394"
+      "★395"
      ],
      [
       "boracomet/gocker",
       "https://github.com/boracomet/gocker",
-      "★264"
+      "★311"
      ]
     ],
     "Swift": [
      [
       "brocketdesign/cat-cursor",
       "https://github.com/brocketdesign/cat-cursor",
-      "★1,369"
+      "★1,473"
      ],
      [
       "zidhuship/silvex",
       "https://github.com/zidhuship/silvex",
-      "★676"
+      "★696"
      ],
      [
       "px86-dev/Encore-Lite",
       "https://github.com/px86-dev/Encore-Lite",
-      "★455"
+      "★494"
      ],
      [
       "missuo/MitmCat",
       "https://github.com/missuo/MitmCat",
-      "★413"
+      "★414"
      ],
      [
-      "huami1314/mloc",
-      "https://github.com/huami1314/mloc",
-      "★329"
+      "ashhart/Orbit",
+      "https://github.com/ashhart/Orbit",
+      "★398"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "zai-org/GLM-5.4",
     "https://huggingface.co/zai-org/GLM-5.4",
-    "♥1125"
-   ],
-   [
-    "meta-models/Muse-Glimmer-1.5-30B",
-    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥2230"
-   ],
-   [
-    "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥3000"
+    "♥1184"
    ],
    [
     "TelegramMessenger/TinyASR",
     "https://huggingface.co/TelegramMessenger/TinyASR",
-    "♥833"
+    "♥1075"
+   ],
+   [
+    "meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "♥2275"
+   ],
+   [
+    "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "♥3049"
    ],
    [
     "Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥12039"
+    "♥12126"
    ],
    [
     "FermionResearch/Neutrino-2",
     "https://huggingface.co/FermionResearch/Neutrino-2",
-    "♥657"
+    "♥693"
    ],
    [
     "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "♥5365"
-   ],
-   [
-    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "♥1245"
+    "♥5416"
    ],
    [
     "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-    "♥608"
+    "♥625"
    ],
    [
     "tencent/Hy4.1-flash",
     "https://huggingface.co/tencent/Hy4.1-flash",
-    "♥489"
+    "♥517"
+   ],
+   [
+    "inclusionAI/Ling-3.3-flash",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "♥499"
    ]
   ],
   "npm": [
@@ -723,6 +723,21 @@
   ],
   "kev": [
    [
+    "CVE-2026-152654 SonicWall SMA1000 Appliances",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "เพิ่มเมื่อ 2026-12-28"
+   ],
+   [
+    "CVE-2026-139968 Six Apart Movable Type",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+    "เพิ่มเมื่อ 2026-12-28"
+   ],
+   [
+    "CVE-2026-155261 Rocket Software Rocket Terminal Emulator",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "เพิ่มเมื่อ 2026-12-28"
+   ],
+   [
     "CVE-2026-156442 Quantum CatDV",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
     "เพิ่มเมื่อ 2026-12-23"
@@ -756,24 +771,24 @@
     "CVE-2026-152070 Acronis Acronis Backup",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
     "เพิ่มเมื่อ 2026-12-18"
-   ],
-   [
-    "CVE-2026-152079 Acronis Acronis Backup",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-    "เพิ่มเมื่อ 2026-12-18"
-   ],
-   [
-    "CVE-2026-146888 Mitel MiCollab",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-    "เพิ่มเมื่อ 2026-12-18"
-   ],
-   [
-    "CVE-2026-146879 Mitel MiCollab",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-    "เพิ่มเมื่อ 2026-12-18"
    ]
   ],
   "epss": [
+   [
+    "CVE-2027-20604",
+    "https://nvd.nist.gov/vuln/detail/CVE-2027-20604",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2027-20603",
+    "https://nvd.nist.gov/vuln/detail/CVE-2027-20603",
+    "EPSS 0.003"
+   ],
+   [
+    "CVE-2027-20602",
+    "https://nvd.nist.gov/vuln/detail/CVE-2027-20602",
+    "EPSS 0.003"
+   ],
    [
     "CVE-2027-20601",
     "https://nvd.nist.gov/vuln/detail/CVE-2027-20601",
@@ -808,21 +823,6 @@
     "CVE-2027-20595",
     "https://nvd.nist.gov/vuln/detail/CVE-2027-20595",
     "EPSS 0.004"
-   ],
-   [
-    "CVE-2027-20594",
-    "https://nvd.nist.gov/vuln/detail/CVE-2027-20594",
-    "EPSS 0.005"
-   ],
-   [
-    "CVE-2027-20593",
-    "https://nvd.nist.gov/vuln/detail/CVE-2027-20593",
-    "EPSS 0.005"
-   ],
-   [
-    "CVE-2026-99999",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-99999",
-    "EPSS 0.008"
    ]
   ]
  },
@@ -833,7 +833,7 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 17,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
@@ -867,12 +867,12 @@
    },
    {
     "name": "Open-weight / Local models",
-    "score": 6,
+    "score": 7,
     "hits": [
      "deepseek",
      "qwen"
     ],
-    "heat": 72
+    "heat": 84
    },
    {
     "name": "Security / Exploit awareness",
@@ -964,7 +964,7 @@
    },
    {
     "tier": "caution",
-    "title": "CVE-2026-156442 Quantum CatDV",
+    "title": "CVE-2026-152654 SonicWall SMA1000 Appliances",
     "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
      "security",
@@ -979,15 +979,15 @@
   "items": [
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: I'm Exhausted"
+    "text": "HN ใหม่ในท็อป: Time to DeClaude"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: I Give Up on Games"
+    "text": "HN ใหม่ในท็อป: Linux man-pages are no longer maintained due to lack of funding"
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Writing Leads to Thinking"
+    "text": "HN ใหม่ในท็อป: Check if Claude's trojan ran on your device"
    }
   ],
   "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
@@ -1026,11 +1026,11 @@
     "Anthropic: Claude Opus 5.6"
    ],
    "hn_top": [
-    "I'm Exhausted",
-    "I Give Up on Games",
-    "Writing Leads to Thinking",
-    "M4 Max on Linux: up to 2.8× the battery life",
-    "Joining Thinking Machines"
+    "Time to DeClaude",
+    "Linux man-pages are no longer maintained due to lack of funding",
+    "Check if Claude's trojan ran on your device",
+    "What will enter the public domain in 2027?",
+    "Claymation with Three.js"
    ]
   },
   "year": 2026,
