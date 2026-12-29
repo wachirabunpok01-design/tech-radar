@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:02+00:00",
+ "updated": "2026-12-29T17:14+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -33,11 +33,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
-   "Removing a fraud prevention test from Claude",
-   "AI Is Making Everything Sound the Same",
-   "rm -rf /usr (2011)",
-   "OpenRouter for Uncensored Models",
-   "Claymation with Three.js"
+   "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "Building language models from scratch [video]",
+   "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
   ]
  },
  "trends": {
@@ -46,7 +46,7 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 16,
     "hits": [
      "multimodal",
      "vision",
@@ -57,7 +57,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -69,19 +69,20 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 100
    },
    {
     "name": "Open-weight / Local models",
     "score": 7,
     "hits": [
+     "open-source",
      "deepseek",
      "qwen"
     ],
@@ -190,56 +191,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00",
+   "time": "2026-12-29T17:14+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-29T07:02+00:00"
+   "time": "2026-12-29T17:14+00:00"
   }
  }
 }
