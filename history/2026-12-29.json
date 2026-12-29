@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:14+00:00",
+ "updated": "2026-12-29T23:35+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -33,11 +33,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
-   "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "Building language models from scratch [video]",
-   "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
+   "A 26-year-old glibc bug that gives you root without a password",
+   "Ask HN: Best short but information dense books?",
+   "Unauthorized exfiltration from a testing environment",
+   "Why is everyone making the same game?",
+   "Europe's Electricity, Live"
   ]
  },
  "trends": {
@@ -46,7 +46,7 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 16,
+    "score": 14,
     "hits": [
      "multimodal",
      "vision",
@@ -57,7 +57,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -69,24 +69,23 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 7,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 100
+    "heat": 84
    },
    {
     "name": "Open-weight / Local models",
-    "score": 7,
+    "score": 6,
     "hits": [
-     "open-source",
      "deepseek",
      "qwen"
     ],
-    "heat": 84
+    "heat": 72
    },
    {
     "name": "Security / Exploit awareness",
@@ -178,7 +177,7 @@
    },
    {
     "tier": "caution",
-    "title": "CVE-2026-152654 SonicWall SMA1000 Appliances",
+    "title": "CVE-2026-161211 Validator Nu.Validator",
     "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
      "security",
@@ -191,56 +190,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00",
+   "time": "2026-12-29T23:35+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-29T17:14+00:00"
+   "time": "2026-12-29T23:35+00:00"
   }
  }
 }
