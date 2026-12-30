@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:58+00:00",
+ "updated": "2026-12-30T23:36+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -12,8 +12,7 @@
    "Multimodal",
    "AI Agents / Tool use",
    "Coding assistants",
-   "Open-weight / Local models",
-   "Infra / Platforms"
+   "Open-weight / Local models"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
@@ -33,11 +32,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
+   "NIST – Cryptographic Algorithm Transitions",
    "Ladybird is now available for Windows",
-   "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "Show HN: Websites that closed for the holidays for security reasons",
-   "Debunking the cats vs. snakes response time myth",
-   "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]"
+   "How LLMs work, an intuitive and visual guide",
+   "Cryptography's Main-Character-Syndrome Problem",
+   "BBB(3, 3) > 10 ↑↑↑ 3"
   ]
  },
  "trends": {
@@ -46,18 +45,17 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 14,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -69,14 +67,14 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 8,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 100
+    "heat": 96
    },
    {
     "name": "Open-weight / Local models",
@@ -85,14 +83,6 @@
      "qwen"
     ],
     "heat": 36
-   },
-   {
-    "name": "Infra / Platforms",
-    "score": 1,
-    "hits": [
-     "wasm"
-    ],
-    "heat": 12
    }
   ],
   "recommendations": [
@@ -189,56 +179,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00",
+   "time": "2026-12-30T23:36+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   }
  }
 }

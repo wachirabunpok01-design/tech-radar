@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-30T16:58+00:00",
+ "updated": "2026-12-30T23:36+00:00",
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00",
+   "time": "2026-12-30T23:36+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-30T16:58+00:00"
+   "time": "2026-12-30T23:36+00:00"
   }
  },
  "tables": [
@@ -366,64 +366,64 @@
   ],
   "hn": [
    [
+    "NIST – Cryptographic Algorithm Transitions",
+    "https://csrc.nist.gov/projects/crypto-transitions",
+    "106 คะแนน"
+   ],
+   [
     "Ladybird is now available for Windows",
     "https://ladybird.org/posts/windows-alpha/",
-    "41 คะแนน"
+    "823 คะแนน"
    ],
    [
-    "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "https://news.ycombinator.com/item?id=51090202",
-    "848 คะแนน"
+    "How LLMs work, an intuitive and visual guide",
+    "https://www.jonathanlhuang.com/llms/",
+    "634 คะแนน"
    ],
    [
-    "Show HN: Websites that closed for the holidays for security reasons",
-    "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-    "257 คะแนน"
+    "Cryptography's Main-Character-Syndrome Problem",
+    "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "85 คะแนน"
    ],
    [
-    "Debunking the cats vs. snakes response time myth",
-    "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-    "52 คะแนน"
+    "BBB(3, 3) > 10 ↑↑↑ 3",
+    "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "56 คะแนน"
    ],
    [
-    "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-    "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-    "92 คะแนน"
+    "How to Install Anubis on SteamOS",
+    "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "22 คะแนน"
    ],
    [
-    "Who Gets the Moon's Radio Spectrum?",
-    "https://spectrum.ieee.org/moon-radio-spectrum",
-    "29 คะแนน"
+    "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "https://arxiv.org/abs/2612.40127",
+    "32 คะแนน"
    ],
    [
-    "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-    "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-    "96 คะแนน"
+    "RSS is the best social media network/platform/protocol, here's why",
+    "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "259 คะแนน"
    ],
    [
-    "A 26-year-old glibc bug that gives you root without a password",
-    "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "1320 คะแนน"
+    "Down the USB-C rabbit hole",
+    "https://chuck.is/usb-c/",
+    "273 คะแนน"
    ],
    [
-    "SectorC: A C Compiler that fits in the 512 byte boot sector",
-    "https://github.com/xorvoid/sectorc",
-    "46 คะแนน"
+    "Shrooms.md – recreational drugs for your agent",
+    "https://github.com/xraymemory/shrooms.md",
+    "343 คะแนน"
    ],
    [
-    "'I'd like to speak to a human.' In California, that will soon be a right",
-    "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-    "145 คะแนน"
+    "Terminal Graphics Kit",
+    "https://www.tgk.dev/",
+    "76 คะแนน"
    ],
    [
-    "Ask HN: Best short but information dense books?",
-    "https://news.ycombinator.com/item?id=51109767",
-    "735 คะแนน"
-   ],
-   [
-    "A fast, formally verified, and trustworthy Wasm compiler",
-    "https://arxiv.org/abs/2612.42643",
-    "159 คะแนน"
+    "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "97 คะแนน"
    ]
   ],
   "gh": {
@@ -431,141 +431,141 @@
     [
      "fursonek/smooth",
      "https://github.com/fursonek/smooth",
-     "★12,983 Rust"
+     "★13,173 Rust"
     ],
     [
      "yetone/alma",
      "https://github.com/yetone/alma",
-     "★8,241 Go"
+     "★8,263 Go"
     ],
     [
      "anomalyco/bloodshot",
      "https://github.com/anomalyco/bloodshot",
-     "★7,468 C"
+     "★7,704 C"
     ],
     [
      "context-dot-dev/blood-browser",
      "https://github.com/context-dot-dev/blood-browser",
-     "★5,368 JavaScript"
+     "★5,513 JavaScript"
     ],
     [
      "zhinea/tinydroid",
      "https://github.com/zhinea/tinydroid",
-     "★3,414 Rust"
+     "★3,622 Rust"
     ],
     [
      "everettjf/PocketNT",
      "https://github.com/everettjf/PocketNT",
-     "★3,163 C++"
+     "★3,322 C++"
     ],
     [
      "NarYuki/Droidmony",
      "https://github.com/NarYuki/Droidmony",
-     "★2,517 Kotlin"
+     "★2,659 Kotlin"
     ],
     [
      "constantterm/gln",
      "https://github.com/constantterm/gln",
-     "★2,213 Lean"
+     "★2,458 Lean"
     ],
     [
      "rysana-os/ftlc",
      "https://github.com/rysana-os/ftlc",
-     "★2,122 C++"
+     "★2,138 C++"
     ],
     [
      "andrew-babo/gflow4ai",
      "https://github.com/andrew-babo/gflow4ai",
-     "★2,119 TypeScript"
+     "★2,125 TypeScript"
     ]
    ],
    "by_lang": {
     "Python": [
      [
+      "DeadInternetStudios/wet-pixels",
+      "https://github.com/DeadInternetStudios/wet-pixels",
+      "★1,763"
+     ],
+     [
       "adaptyteam/paywall-expert",
       "https://github.com/adaptyteam/paywall-expert",
-      "★1,276"
+      "★1,281"
      ],
      [
       "Symbolia-Assurance/hybrid-cls-v2",
       "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "★1,145"
+      "★1,151"
      ],
      [
       "ashhart/HKV",
       "https://github.com/ashhart/HKV",
-      "★828"
+      "★841"
      ],
      [
       "SandAI-org/MAGI-2",
       "https://github.com/SandAI-org/MAGI-2",
-      "★759"
-     ],
-     [
-      "Keven-Crick/esp32-space-observatory",
-      "https://github.com/Keven-Crick/esp32-space-observatory",
-      "★738"
+      "★760"
      ]
     ],
     "TypeScript": [
      [
       "andrew-babo/gflow4ai",
       "https://github.com/andrew-babo/gflow4ai",
-      "★2,119"
+      "★2,125"
      ],
      [
       "andrewtdiz/anime-pilot",
       "https://github.com/andrewtdiz/anime-pilot",
-      "★1,234"
+      "★1,245"
      ],
      [
       "EddizEge/nobody",
       "https://github.com/EddizEge/nobody",
-      "★1,104"
+      "★1,137"
      ],
      [
       "samyin999/busy-clawd",
       "https://github.com/samyin999/busy-clawd",
-      "★711"
+      "★717"
      ],
      [
       "erkamyaman/blood-native",
       "https://github.com/erkamyaman/blood-native",
-      "★641"
+      "★660"
      ]
     ],
     "Rust": [
      [
       "fursonek/smooth",
       "https://github.com/fursonek/smooth",
-      "★12,983"
+      "★13,173"
      ],
      [
       "zhinea/tinydroid",
       "https://github.com/zhinea/tinydroid",
-      "★3,414"
+      "★3,622"
      ],
      [
       "AliSharjeell/BUADive",
       "https://github.com/AliSharjeell/BUADive",
-      "★1,243"
+      "★1,295"
      ],
      [
       "perfree/deskglaze",
       "https://github.com/perfree/deskglaze",
-      "★1,000"
+      "★1,001"
      ],
      [
       "Angelydapeely56/Mystify",
       "https://github.com/Angelydapeely56/Mystify",
-      "★730"
+      "★770"
      ]
     ],
     "Go": [
      [
       "yetone/alma",
       "https://github.com/yetone/alma",
-      "★8,241"
+      "★8,263"
      ],
      [
       "ombrine/ombrine",
@@ -575,34 +575,34 @@
      [
       "majd/hermes",
       "https://github.com/majd/hermes",
-      "★121"
+      "★123"
+     ],
+     [
+      "JoasASantos/NeuroArtex",
+      "https://github.com/JoasASantos/NeuroArtex",
+      "★118"
      ],
      [
       "bi-box/nano-os",
       "https://github.com/bi-box/nano-os",
       "★115"
-     ],
-     [
-      "JoasASantos/NeuroArtex",
-      "https://github.com/JoasASantos/NeuroArtex",
-      "★114"
      ]
     ],
     "Swift": [
      [
       "brocketdesign/cat-cursor",
       "https://github.com/brocketdesign/cat-cursor",
-      "★1,726"
-     ],
-     [
-      "ashhart/Orbit",
-      "https://github.com/ashhart/Orbit",
-      "★462"
+      "★1,737"
      ],
      [
       "AffPapa/Kaban",
       "https://github.com/AffPapa/Kaban",
-      "★421"
+      "★733"
+     ],
+     [
+      "ashhart/Orbit",
+      "https://github.com/ashhart/Orbit",
+      "★467"
      ],
      [
       "SpaceX-Vision/CatCursor",
@@ -610,9 +610,9 @@
       "★305"
      ],
      [
-      "huami1314/Awe",
-      "https://github.com/huami1314/Awe",
-      "★201"
+      "shibten/SOLBE",
+      "https://github.com/shibten/SOLBE",
+      "★302"
      ]
     ]
    }
@@ -621,52 +621,52 @@
    [
     "TelegramMessenger/TinyASR",
     "https://huggingface.co/TelegramMessenger/TinyASR",
-    "♥2733"
-   ],
-   [
-    "zai-org/GLM-5.4",
-    "https://huggingface.co/zai-org/GLM-5.4",
-    "♥1389"
+    "♥3045"
    ],
    [
     "FermionResearch/Neutrino-2",
     "https://huggingface.co/FermionResearch/Neutrino-2",
-    "♥1091"
-   ],
-   [
-    "Qwen/Qwen4-35B-A3B",
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "♥12429"
-   ],
-   [
-    "meta-models/Muse-Glimmer-1.5-30B",
-    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "♥2471"
+    "♥1157"
    ],
    [
     "openbmb/MiniCPM-o-5_5",
     "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-    "♥625"
+    "♥718"
    ],
    [
-    "neuphonic/neutts-mini-1",
-    "https://huggingface.co/neuphonic/neutts-mini-1",
-    "♥877"
+    "zai-org/GLM-5.4",
+    "https://huggingface.co/zai-org/GLM-5.4",
+    "♥1418"
+   ],
+   [
+    "Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "♥12482"
+   ],
+   [
+    "meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "♥2525"
    ],
    [
     "sand-ai/MAGI-2",
     "https://huggingface.co/sand-ai/MAGI-2",
-    "♥574"
+    "♥616"
+   ],
+   [
+    "neuphonic/neutts-mini-1",
+    "https://huggingface.co/neuphonic/neutts-mini-1",
+    "♥909"
    ],
    [
     "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "♥3221"
+    "♥3252"
    ],
    [
     "tencent/Hy4.1-flash",
     "https://huggingface.co/tencent/Hy4.1-flash",
-    "♥710"
+    "♥731"
    ]
   ],
   "npm": [
@@ -833,18 +833,17 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 14,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 11,
+    "score": 12,
     "hits": [
      "agent",
      "agents",
@@ -856,14 +855,14 @@
    },
    {
     "name": "Coding assistants",
-    "score": 9,
+    "score": 8,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 100
+    "heat": 96
    },
    {
     "name": "Open-weight / Local models",
@@ -872,14 +871,6 @@
      "qwen"
     ],
     "heat": 36
-   },
-   {
-    "name": "Infra / Platforms",
-    "score": 1,
-    "hits": [
-     "wasm"
-    ],
-    "heat": 12
    }
   ],
   "recommendations": [
@@ -977,8 +968,8 @@
   "has_prev": true,
   "items": [
    {
-    "kind": "theme_up",
-    "text": "ธีมขึ้นแรง: Infra / Platforms"
+    "kind": "hn",
+    "text": "HN ใหม่ในท็อป: NIST – Cryptographic Algorithm Transitions"
    },
    {
     "kind": "hn",
@@ -986,14 +977,10 @@
    },
    {
     "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Ask HN: Is requiring Full Disk Access for a coding test normal now?"
-   },
-   {
-    "kind": "hn",
-    "text": "HN ใหม่ในท็อป: Show HN: Websites that closed for the holidays for security reasons"
+    "text": "HN ใหม่ในท็อป: How LLMs work, an intuitive and visual guide"
    }
   ],
-  "summary": "พบการเปลี่ยนแปลง 4 รายการจากรอบก่อน"
+  "summary": "พบการเปลี่ยนแปลง 3 รายการจากรอบก่อน"
  },
  "meta": {
   "previous_snapshot": {
@@ -1008,8 +995,7 @@
     "Multimodal",
     "AI Agents / Tool use",
     "Coding assistants",
-    "Open-weight / Local models",
-    "Infra / Platforms"
+    "Open-weight / Local models"
    ],
    "dim_leaders": [
     "text:GPT-6.3 Astra (Max)",
@@ -1029,11 +1015,11 @@
     "Anthropic: Claude Opus 5.6"
    ],
    "hn_top": [
+    "NIST – Cryptographic Algorithm Transitions",
     "Ladybird is now available for Windows",
-    "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "Show HN: Websites that closed for the holidays for security reasons",
-    "Debunking the cats vs. snakes response time myth",
-    "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]"
+    "How LLMs work, an intuitive and visual guide",
+    "Cryptography's Main-Character-Syndrome Problem",
+    "BBB(3, 3) > 10 ↑↑↑ 3"
    ]
   },
   "year": 2026,
