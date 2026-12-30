@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:19+00:00",
+ "updated": "2026-12-30T16:58+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -12,7 +12,8 @@
    "Multimodal",
    "AI Agents / Tool use",
    "Coding assistants",
-   "Open-weight / Local models"
+   "Open-weight / Local models",
+   "Infra / Platforms"
   ],
   "dim_leaders": [
    "text:GPT-6.3 Astra (Max)",
@@ -32,11 +33,11 @@
    "Anthropic: Claude Opus 5.6"
   ],
   "hn_top": [
-   "A 26-year-old glibc bug that gives you root without a password",
-   "Ask HN: Best short but information dense books?",
-   "France's National Assembly website defaced",
-   "Happy 17th Birthday to Krebsonsecurity.com",
-   "Europe's Electricity, Live"
+   "Ladybird is now available for Windows",
+   "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "Show HN: Websites that closed for the holidays for security reasons",
+   "Debunking the cats vs. snakes response time myth",
+   "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]"
   ]
  },
  "trends": {
@@ -68,14 +69,14 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 9,
     "hits": [
      "coding",
      "copilot",
      "cursor",
      "ide"
     ],
-    "heat": 96
+    "heat": 100
    },
    {
     "name": "Open-weight / Local models",
@@ -84,6 +85,14 @@
      "qwen"
     ],
     "heat": 36
+   },
+   {
+    "name": "Infra / Platforms",
+    "score": 1,
+    "hits": [
+     "wasm"
+    ],
+    "heat": 12
    }
   ],
   "recommendations": [
@@ -167,7 +176,7 @@
    },
    {
     "tier": "caution",
-    "title": "CVE-2026-161211 Validator Nu.Validator",
+    "title": "CVE-2026-107105 Trellix Trellix HX Console",
     "why": "อยู่ใน CISA KEV (ถูกโจมตีจริง) — ตรวจระบบที่เกี่ยวกับ vendor/product นี้ก่อน ไม่ใช่เทรนน่าลอง",
     "tags": [
      "security",
@@ -180,56 +189,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00",
+   "time": "2026-12-30T16:58+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2026-12-30T06:19+00:00"
+   "time": "2026-12-30T16:58+00:00"
   }
  }
 }
