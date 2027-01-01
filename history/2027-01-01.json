@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:50+00:00",
+ "updated": "2027-01-01T17:22+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -25,18 +25,18 @@
    "image:GPT-Image-2.5 Sunburst"
   ],
   "or_top": [
+   "River: River-1 Base",
    "MoonshotAI: Kimi K3.2 Flash",
    "Tencent: Hy4.1 flash",
    "Tencent: Hy4.1 flash (TEE)",
-   "OpenAI: GPT-6.2 Cyber",
-   "Anthropic: Claude Opus 5.6"
+   "OpenAI: GPT-6.2 Cyber"
   ],
   "hn_top": [
-   "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "River-1-Base: 2.66T-parameter open-weight model",
-   "Squid reveal a different evolutionary route to complex nervous systems",
-   "Bliss lies on the other side of boredom",
-   "Claude Sift Beacon Evidence"
+   "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "The frustrations of Show HN in the AI age",
+   "localhost has automatic subdomains",
+   "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "Chongqing on Cyberpunk 35mm"
   ]
  },
  "trends": {
@@ -45,12 +45,11 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 15,
+    "score": 13,
     "hits": [
      "multimodal",
      "vision",
-     "image",
-     "video"
+     "image"
     ],
     "heat": 100
    },
@@ -68,22 +67,21 @@
    },
    {
     "name": "Coding assistants",
-    "score": 8,
+    "score": 5,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 96
+    "heat": 60
    },
    {
     "name": "Open-weight / Local models",
-    "score": 5,
+    "score": 4,
     "hits": [
-     "open-weight",
      "qwen"
     ],
-    "heat": 60
+    "heat": 48
    }
   ],
   "recommendations": [
@@ -180,56 +178,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00",
+   "time": "2027-01-01T17:22+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2027-01-01T06:50+00:00"
+   "time": "2027-01-01T17:22+00:00"
   }
  }
 }
