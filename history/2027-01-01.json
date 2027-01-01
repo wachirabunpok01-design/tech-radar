@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:22+00:00",
+ "updated": "2027-01-01T23:34+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -32,11 +32,11 @@
    "OpenAI: GPT-6.2 Cyber"
   ],
   "hn_top": [
-   "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-   "The frustrations of Show HN in the AI age",
-   "localhost has automatic subdomains",
-   "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-   "Chongqing on Cyberpunk 35mm"
+   "TRELLIS.3",
+   "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "Ask HN: What tools are you using to avoid AI lock in?",
+   "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "Detecting speech without AI in just 18 KiB of C"
   ]
  },
  "trends": {
@@ -45,11 +45,13 @@
   "themes": [
    {
     "name": "Multimodal",
-    "score": 13,
+    "score": 15,
     "hits": [
      "multimodal",
      "vision",
-     "image"
+     "image",
+     "video",
+     "speech"
     ],
     "heat": 100
    },
@@ -67,21 +69,22 @@
    },
    {
     "name": "Coding assistants",
-    "score": 5,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 60
+    "heat": 72
    },
    {
     "name": "Open-weight / Local models",
-    "score": 4,
+    "score": 6,
     "hits": [
+     "deepseek",
      "qwen"
     ],
-    "heat": 48
+    "heat": 72
    }
   ],
   "recommendations": [
@@ -178,56 +181,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00",
+   "time": "2027-01-01T23:34+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2027-01-01T17:22+00:00"
+   "time": "2027-01-01T23:34+00:00"
   }
  }
 }
