@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:39+00:00",
+ "updated": "2027-01-02T19:58+00:00",
  "snapshot": {
   "ai_top": [
    "GPT-6.3 Astra (Max)",
@@ -32,11 +32,11 @@
    "OpenAI: GPT-6.2 Cyber"
   ],
   "hn_top": [
-   "Stewart Brand has died",
-   "Blood language: More sweat and tears than proper benchmarking",
+   "6 Years of Work Stolen with AI: Felt Like \"A Stab in the Chest\"",
+   "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
    "3D cutaway of the USS Enterprise (NCC-1701-D)",
    "CoMaps release 2026.12.27 – Indoor maps",
-   "Maple Mono 8: open-source rounded monospace font with variable weight"
+   "Secret messages in the New York Times"
   ]
  },
  "trends": {
@@ -56,7 +56,7 @@
    },
    {
     "name": "AI Agents / Tool use",
-    "score": 12,
+    "score": 11,
     "hits": [
      "agent",
      "agents",
@@ -68,22 +68,21 @@
    },
    {
     "name": "Coding assistants",
-    "score": 7,
+    "score": 6,
     "hits": [
      "coding",
      "copilot",
      "ide"
     ],
-    "heat": 84
+    "heat": 72
    },
    {
     "name": "Open-weight / Local models",
-    "score": 6,
+    "score": 4,
     "hits": [
-     "open-source",
      "qwen"
     ],
-    "heat": 72
+    "heat": 48
    }
   ],
   "recommendations": [
@@ -180,56 +179,56 @@
  "status": {
   "aa": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "lm": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "or": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "hn": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "gh": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "hf": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "npm": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "kev": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "epss": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "trends": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "dims": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00",
+   "time": "2027-01-02T19:58+00:00",
    "msg": "8 boards"
   },
   "dimensions": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   },
   "ai": {
    "ok": true,
-   "time": "2027-01-02T13:39+00:00"
+   "time": "2027-01-02T19:58+00:00"
   }
  }
 }
